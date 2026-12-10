@@ -12745,118 +12745,118 @@ ${r.message}`,
         }
     }
     const Sq = {
-            BACK: "Back",
-            CANCEL: "Cancel",
-            CLOSE: "Close",
-            CONFIRM: "Confirm",
-            CREATE: "Create",
-            DELETE: "Delete",
-            DONE: "Done",
-            EDIT: "Edit",
+            BACK: "Voltar",
+            CANCEL: "Cancelar",
+            CLOSE: "Fechar",
+            CONFIRM: "Confirmar",
+            CREATE: "Criar",
+            DELETE: "Excluir",
+            DONE: "Pronto",
+            EDIT: "Editar",
             OK: "OK",
-            NO: "No",
-            PLAY: "Play",
-            PUBLISH: "Publish",
-            REMOVE: "Remove",
-            RESET: "Reset",
-            SUBMIT: "Submit",
-            TRY_AGAIN: "Try Again",
-            UNDO: "Undo",
-            YES: "Yes"
+            NO: "Não",
+            PLAY: "Jogar",
+            PUBLISH: "Publicar",
+            REMOVE: "Remover",
+            RESET: "Redefinir",
+            SUBMIT: "Enviar",
+            TRY_AGAIN: "Tentar de novo",
+            UNDO: "Desfazer",
+            YES: "Sim"
         },
         Oq = {
             UGC: {
-                VISIBILITY_CONTROLLER_OFF: "prompts hidden on players\u2019 devices",
-                VISIBILITY_CONTROLLER_ON: "prompts shown on players\u2019 devices",
-                VISIBILITY_SCREEN_OFF: "prompts hidden on game screen",
-                VISIBILITY_SCREEN_ON: "prompts shown on game screen"
+                VISIBILITY_CONTROLLER_OFF: "prompts ocultos nos dispositivos dos jogadores",
+                VISIBILITY_CONTROLLER_ON: "prompts exibidos nos dispositivos dos jogadores",
+                VISIBILITY_SCREEN_OFF: "prompts ocultos na tela do jogo",
+                VISIBILITY_SCREEN_ON: "prompts exibidos na tela do jogo"
             }
         },
         wq = {
-            DISCONNECTED: "You have been disconnected.",
-            DRAWING_NOTHING: "You have to draw something!",
-            PLAYER_KICKED: "You have been kicked from the game by a moderator.",
-            ROOM_DESTROYED: "Thanks for playing!",
-            ROOM_DISCONNECTED: "Disconnected",
-            TEXT_NAUGHTY: "I\u2019m afraid you can\u2019t write that. Please be respectful of other players.",
-            TEXT_NOTHING: "You can\u2019t enter nothing!",
-            TITLE: "Error"
+            DISCONNECTED: "Você foi desconectado.",
+            DRAWING_NOTHING: "Você precisa desenhar alguma coisa!",
+            PLAYER_KICKED: "Você foi expulso do jogo por um moderador.",
+            ROOM_DESTROYED: "Obrigado por jogar!",
+            ROOM_DISCONNECTED: "Desconectado",
+            TEXT_NAUGHTY: "Sinto muito, mas você não pode escrever isso. Respeite os outros jogadores.",
+            TEXT_NOTHING: "Você não pode enviar em branco!",
+            TITLE: "Erro"
         },
-        Iq = "LOADING",
+        Iq = "CARREGANDO",
         $q = {
-            JOINED_COUNT: "{count} of {maxPlayers} players joined",
-            PLAYERS_NEEDED: "1 player needed to start | {count} players needed to start",
-            WAITING_FOR_VIP: "Waiting for {name} to start the game",
-            WAITING_FOR_GAMEPAD: "Waiting for the game to start",
-            GAME_STARTING: "Game is starting",
-            BUTTON_START: "Press to Start",
-            BUTTON_CANCEL: "Press to Cancel"
+            JOINED_COUNT: "{count} de {maxPlayers} jogadores entraram",
+            PLAYERS_NEEDED: "Falta 1 jogador para começar | Faltam {count} jogadores para começar",
+            WAITING_FOR_VIP: "Aguardando {name} iniciar o jogo",
+            WAITING_FOR_GAMEPAD: "Aguardando o início do jogo",
+            GAME_STARTING: "O jogo está começando",
+            BUTTON_START: "Toque para começar",
+            BUTTON_CANCEL: "Toque para cancelar"
         },
         Cq = {
-            GALLERY_LINK: "Visit the Gallery",
-            PLAY_AGAIN: "Play again?",
-            BUTTON_SAME_PLAYERS: "Same Players",
-            BUTTON_NEW_PLAYERS: "New Players"
+            GALLERY_LINK: "Visitar a Galeria",
+            PLAY_AGAIN: "Jogar de novo?",
+            BUTTON_SAME_PLAYERS: "Mesmos jogadores",
+            BUTTON_NEW_PLAYERS: "Novos jogadores"
         },
         Aq = {
-            AND: "AND",
-            OR: "OR"
+            AND: "E",
+            OR: "OU"
         },
         Nq = {
-            BUTTON_SKIP: "Skip",
-            BUTTON_NEXT: "Next",
-            BUTTON_DONE: "Let\u2019s Go!"
+            BUTTON_SKIP: "Pular",
+            BUTTON_NEXT: "Próximo",
+            BUTTON_DONE: "Vamos lá!"
         },
         Rq = {
-            NAME: "AUDIENCE"
+            NAME: "PLATEIA"
         },
         kq = {
-            EPISODE_REPORT: "Report Episode",
-            EPISODE_UNLOAD: "Unload Episode",
-            EPISODE_VIEW_AUTHOR: "View Author",
-            EPISODES_LOAD: "Load an episode by id:",
-            EPISODES_MENU: "Episodes Menu",
-            EPISODES_SELECT: "Or select an epsiode:",
-            EPISODES_WARNING: "Warning: user generated content is not rated",
+            EPISODE_REPORT: "Denunciar episódio",
+            EPISODE_UNLOAD: "Descarregar episódio",
+            EPISODE_VIEW_AUTHOR: "Ver autor",
+            EPISODES_LOAD: "Carregue um episódio pelo ID:",
+            EPISODES_MENU: "Menu de episódios",
+            EPISODES_SELECT: "Ou escolha um episódio:",
+            EPISODES_WARNING: "Aviso: conteúdo criado por usuários não tem classificação indicativa",
             INSTRUCTION: {
-                CREATE_TITLE: "first things first, enter a name for the episode that will contain all your prompts and hit create.",
-                LOAD: "create or load?",
-                PUBLISH: "publish your episode",
-                TITLE: "name your episode",
-                TOGGLE_VISIBILITY: "tap to show/hide prompts",
-                WRITE: "write your prompts"
+                CREATE_TITLE: "primeiro, dê um nome ao episódio que vai reunir todos os seus prompts e toque em criar.",
+                LOAD: "criar ou carregar?",
+                PUBLISH: "publique seu episódio",
+                TITLE: "dê um nome ao seu episódio",
+                TOGGLE_VISIBILITY: "toque para mostrar/ocultar os prompts",
+                WRITE: "escreva seus prompts"
             },
             WARNING: {
-                DELETE: "Are you sure you want to delete this episode?",
-                TOS: "By sharing content, you agree to our [tos]Terms of Service[/tos]",
-                TOS_AGREE: "agree and share"
+                DELETE: "Tem certeza de que quer excluir este episódio?",
+                TOS: "Ao compartilhar conteúdo, você concorda com nossos [tos]Termos de Serviço[/tos]",
+                TOS_AGREE: "concordar e compartilhar"
             },
-            BACK_TO_EPISODES: "back to episodes",
-            BACK_TO_MENU: "back to menu",
-            CREATE_NEW_EPISODE: "create a new episode",
-            PREVIOUS_EPISODES: "previous episodes",
-            PROMPT_ADD: "add prompt",
-            PROMPT_PLACEHOLDER: "enter a prompt",
-            PROMPTS_COUNT_HIDDEN: "({count} hidden)",
-            TITLE_PLACEHOLDER: "enter a title"
+            BACK_TO_EPISODES: "voltar aos episódios",
+            BACK_TO_MENU: "voltar ao menu",
+            CREATE_NEW_EPISODE: "criar um novo episódio",
+            PREVIOUS_EPISODES: "episódios anteriores",
+            PROMPT_ADD: "adicionar prompt",
+            PROMPT_PLACEHOLDER: "digite um prompt",
+            PROMPTS_COUNT_HIDDEN: "({count} ocultos)",
+            TITLE_PLACEHOLDER: "digite um título"
         },
         Pq = {
             BROADCASTER: {
-                SUBTEXT: "You have successfully connected your account to the Jackbox Audience Kit Twitch Extension.",
-                WARNING: "THIS ROOM DOESN'T HAVE THE AUDIENCE SETTING ENABLED"
+                SUBTEXT: "Você conectou sua conta à Extensão Jackbox Audience Kit da Twitch com sucesso.",
+                WARNING: "ESTA SALA NÃO TEM A OPÇÃO DE PLATEIA ATIVADA"
             },
             RECONNECTED: {
-                TEXT: "RECONNECTED",
-                SUBTEXT: "Have fun!"
+                TEXT: "RECONECTADO",
+                SUBTEXT: "Divirta-se!"
             },
             RECONNECTING: {
                 CONTROLLER: {
-                    TEXT: "CONNECTION INTERRUPTED",
-                    SUBTEXT: "Attempting to reconnect ({attempt} of 5)"
+                    TEXT: "CONEXÃO INTERROMPIDA",
+                    SUBTEXT: "Tentando reconectar ({attempt} de 5)"
                 },
                 GAME: {
-                    TEXT: "GAME CONNECTION INTERRUPTED",
-                    SUBTEXT: "Please wait while we attempt to reconnect"
+                    TEXT: "CONEXÃO DO JOGO INTERROMPIDA",
+                    SUBTEXT: "Aguarde enquanto tentamos reconectar"
                 }
             }
         },
@@ -23966,7 +23966,7 @@ Url: ${zu(e)}`), !0)
                     const e = (o = (s = (n = this.fatalError) == null ? void 0 : n.event) == null ? void 0 : s.event_id) != null ? o : "Unknown";
                     let t = "";
                     const r = (u = (c = this.fatalError) == null ? void 0 : c.hint) == null ? void 0 : u.originalException;
-                    return r ? typeof r == "string" ? t = r : t = r.message : t = "An unknown error occured", `Version:
+                    return r ? typeof r == "string" ? t = r : t = r.message : t = "Ocorreu um erro desconhecido", `Version:
 ${window.tv.manifest.loader.version}
 
 Event ID:
@@ -23999,9 +23999,9 @@ ${t}`
         kee = {
             class: "content"
         },
-        Pee = sc(() => K("h1", null, "Se ha producido un error", -1)),
-        Lee = sc(() => K("p", null, "¡Algo salió mal! Pero no te preocupes, puedes probar algunas cosas para seguir.", -1)),
-        xee = sc(() => K("ul", null, [K("li", null, "Refresh the page"), K("li", null, "Desactiva los bloqueadores de anuncios u otras extensiones del navegador."), K("li", null, "Comprueba tu conexión a Internet."), K("li", null, "Asegúrate de estar utilizando un navegador actualizado."), K("li", null, "Si eso no funciona, háznoslo saber.")], -1)),
+        Pee = sc(() => K("h1", null, "Ocorreu um erro", -1)),
+        Lee = sc(() => K("p", null, "Algo deu errado! Mas fique tranquilo: você pode tentar algumas coisas para continuar.", -1)),
+        xee = sc(() => K("ul", null, [K("li", null, "Atualize a página"), K("li", null, "Desative bloqueadores de anúncios ou outras extensões do navegador."), K("li", null, "Verifique sua conexão com a internet."), K("li", null, "Confira se você está usando um navegador atualizado."), K("li", null, "Se nada disso funcionar, avise a gente.")], -1)),
         Dee = sc(() => K("hr", null, null, -1)),
         Mee = {
             class: "error"
@@ -24010,7 +24010,7 @@ ${t}`
     function Fee(e, t, r, n, s, o) {
         return q(), Y("div", Aee, [K("div", Nee, [Ree, K("div", kee, [Pee, Lee, xee, K("button", {
             onClick: t[0] || (t[0] = (...c) => e.onFeedbackClick && e.onFeedbackClick(...c))
-        }, "Dinos qué pasó"), Dee, K("pre", Mee, it(e.message), 1)])])])
+        }, "Conte o que aconteceu"), Dee, K("pre", Mee, it(e.message), 1)])])])
     }
     const Uee = ct(Cee, [
             ["render", Fee],
@@ -27477,25 +27477,25 @@ ${t}`
             })
         },
         Dne = {
-            AUDIENCE_THANKS: "Thanks!"
+            AUDIENCE_THANKS: "Valeu!"
         },
         Mne = {
-            INFO: "Fact {current}/{max}",
-            PLACEHOLDER: "write here",
-            WRITE_SOMETHING: "You need to write something!",
-            FILTER_ERROR: "Your entry contains prohibited language. Try again!"
+            INFO: "Fato {current}/{max}",
+            PLACEHOLDER: "escreva aqui",
+            WRITE_SOMETHING: "Você precisa escrever alguma coisa!",
+            FILTER_ERROR: "Seu texto contém linguagem proibida. Tente de novo!"
         },
         Fne = {
-            AVATAR_SELECT_PROMPT: "Choose your accessory!",
-            PRESENTATION_CHOICE_YES: "Manually Present",
-            PRESENTATION_CHOICE_NO: "Auto-Present",
-            PRESENTATION_MODE: "Presentation Mode:",
-            PRESENTATION_PROMPT: "How does your group want to showcase their writing?",
-            ON: "On",
-            OFF: "Off"
+            AVATAR_SELECT_PROMPT: "Escolha seu acessório!",
+            PRESENTATION_CHOICE_YES: "Apresentar manualmente",
+            PRESENTATION_CHOICE_NO: "Apresentar automaticamente",
+            PRESENTATION_MODE: "Modo de apresentação:",
+            PRESENTATION_PROMPT: "Como o seu grupo quer mostrar o que escreveu?",
+            ON: "Ligado",
+            OFF: "Desligado"
         },
         Une = {
-            UP_NEXT: "Up next"
+            UP_NEXT: "A seguir"
         },
         Bne = {
             CHOOSING: Dne,
