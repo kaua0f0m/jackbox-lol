@@ -13016,118 +13016,118 @@ ${r.message}`,
         }
     }
     const UH = {
-            BACK: "Back",
-            CANCEL: "Cancel",
-            CLOSE: "Close",
-            CONFIRM: "Confirm",
-            CREATE: "Create",
-            DELETE: "Delete",
-            DONE: "Done",
-            EDIT: "Edit",
+            BACK: "Voltar",
+            CANCEL: "Cancelar",
+            CLOSE: "Fechar",
+            CONFIRM: "Confirmar",
+            CREATE: "Criar",
+            DELETE: "Excluir",
+            DONE: "Pronto",
+            EDIT: "Editar",
             OK: "OK",
-            NO: "No",
-            PLAY: "Play",
-            PUBLISH: "Publish",
-            REMOVE: "Remove",
-            RESET: "Reset",
-            SUBMIT: "Submit",
-            TRY_AGAIN: "Try Again",
-            UNDO: "Undo",
-            YES: "Yes"
+            NO: "Não",
+            PLAY: "Jogar",
+            PUBLISH: "Publicar",
+            REMOVE: "Remover",
+            RESET: "Redefinir",
+            SUBMIT: "Enviar",
+            TRY_AGAIN: "Tentar de novo",
+            UNDO: "Desfazer",
+            YES: "Sim"
         },
         BH = {
             UGC: {
-                VISIBILITY_CONTROLLER_OFF: "prompts hidden on players\u2019 devices",
-                VISIBILITY_CONTROLLER_ON: "prompts shown on players\u2019 devices",
-                VISIBILITY_SCREEN_OFF: "prompts hidden on game screen",
-                VISIBILITY_SCREEN_ON: "prompts shown on game screen"
+                VISIBILITY_CONTROLLER_OFF: "prompts ocultos nos dispositivos dos jogadores",
+                VISIBILITY_CONTROLLER_ON: "prompts exibidos nos dispositivos dos jogadores",
+                VISIBILITY_SCREEN_OFF: "prompts ocultos na tela do jogo",
+                VISIBILITY_SCREEN_ON: "prompts exibidos na tela do jogo"
             }
         },
         GH = {
-            DISCONNECTED: "You have been disconnected.",
-            DRAWING_NOTHING: "You have to draw something!",
-            PLAYER_KICKED: "You have been kicked from the game by a moderator.",
-            ROOM_DESTROYED: "Thanks for playing!",
-            ROOM_DISCONNECTED: "Disconnected",
-            TEXT_NAUGHTY: "I\u2019m afraid you can\u2019t write that. Please be respectful of other players.",
-            TEXT_NOTHING: "You can\u2019t enter nothing!",
-            TITLE: "Error"
+            DISCONNECTED: "Você foi desconectado.",
+            DRAWING_NOTHING: "Você precisa desenhar alguma coisa!",
+            PLAYER_KICKED: "Você foi expulso do jogo por um moderador.",
+            ROOM_DESTROYED: "Obrigado por jogar!",
+            ROOM_DISCONNECTED: "Desconectado",
+            TEXT_NAUGHTY: "Sinto muito, mas você não pode escrever isso. Respeite os outros jogadores.",
+            TEXT_NOTHING: "Você não pode enviar em branco!",
+            TITLE: "Erro"
         },
-        jH = "LOADING",
+        jH = "CARREGANDO",
         WH = {
-            JOINED_COUNT: "{count} of {maxPlayers} players joined",
-            PLAYERS_NEEDED: "1 player needed to start | {count} players needed to start",
-            WAITING_FOR_VIP: "Waiting for {name} to start the game",
-            WAITING_FOR_GAMEPAD: "Waiting for the game to start",
-            GAME_STARTING: "Game is starting",
-            BUTTON_START: "Press to Start",
-            BUTTON_CANCEL: "Press to Cancel"
+            JOINED_COUNT: "{count} de {maxPlayers} jogadores entraram",
+            PLAYERS_NEEDED: "Falta 1 jogador para começar | Faltam {count} jogadores para começar",
+            WAITING_FOR_VIP: "Aguardando {name} iniciar o jogo",
+            WAITING_FOR_GAMEPAD: "Aguardando o início do jogo",
+            GAME_STARTING: "O jogo está começando",
+            BUTTON_START: "Toque para começar",
+            BUTTON_CANCEL: "Toque para cancelar"
         },
         HH = {
-            GALLERY_LINK: "Visit the Gallery",
-            PLAY_AGAIN: "Play again?",
-            BUTTON_SAME_PLAYERS: "Same Players",
-            BUTTON_NEW_PLAYERS: "New Players"
+            GALLERY_LINK: "Visitar a Galeria",
+            PLAY_AGAIN: "Jogar de novo?",
+            BUTTON_SAME_PLAYERS: "Mesmos jogadores",
+            BUTTON_NEW_PLAYERS: "Novos jogadores"
         },
         KH = {
-            AND: "AND",
-            OR: "OR"
+            AND: "E",
+            OR: "OU"
         },
         VH = {
-            BUTTON_SKIP: "Skip",
-            BUTTON_NEXT: "Next",
-            BUTTON_DONE: "Let\u2019s Go!"
+            BUTTON_SKIP: "Pular",
+            BUTTON_NEXT: "Próximo",
+            BUTTON_DONE: "Vamos lá!"
         },
         qH = {
-            NAME: "AUDIENCE"
+            NAME: "PLATEIA"
         },
         YH = {
-            EPISODE_REPORT: "Report Episode",
-            EPISODE_UNLOAD: "Unload Episode",
-            EPISODE_VIEW_AUTHOR: "View Author",
-            EPISODES_LOAD: "Load an episode by id:",
-            EPISODES_MENU: "Episodes Menu",
-            EPISODES_SELECT: "Or select an epsiode:",
-            EPISODES_WARNING: "Warning: user generated content is not rated",
+            EPISODE_REPORT: "Denunciar episódio",
+            EPISODE_UNLOAD: "Descarregar episódio",
+            EPISODE_VIEW_AUTHOR: "Ver autor",
+            EPISODES_LOAD: "Carregue um episódio pelo ID:",
+            EPISODES_MENU: "Menu de episódios",
+            EPISODES_SELECT: "Ou escolha um episódio:",
+            EPISODES_WARNING: "Aviso: conteúdo criado por usuários não tem classificação indicativa",
             INSTRUCTION: {
-                CREATE_TITLE: "first things first, enter a name for the episode that will contain all your prompts and hit create.",
-                LOAD: "create or load?",
-                PUBLISH: "publish your episode",
-                TITLE: "name your episode",
-                TOGGLE_VISIBILITY: "tap to show/hide prompts",
-                WRITE: "write your prompts"
+                CREATE_TITLE: "primeiro, dê um nome ao episódio que vai reunir todos os seus prompts e toque em criar.",
+                LOAD: "criar ou carregar?",
+                PUBLISH: "publique seu episódio",
+                TITLE: "dê um nome ao seu episódio",
+                TOGGLE_VISIBILITY: "toque para mostrar/ocultar os prompts",
+                WRITE: "escreva seus prompts"
             },
             WARNING: {
-                DELETE: "Are you sure you want to delete this episode?",
-                TOS: "By sharing content, you agree to our [tos]Terms of Service[/tos]",
-                TOS_AGREE: "agree and share"
+                DELETE: "Tem certeza de que quer excluir este episódio?",
+                TOS: "Ao compartilhar conteúdo, você concorda com nossos [tos]Termos de Serviço[/tos]",
+                TOS_AGREE: "concordar e compartilhar"
             },
-            BACK_TO_EPISODES: "back to episodes",
-            BACK_TO_MENU: "back to menu",
-            CREATE_NEW_EPISODE: "create a new episode",
-            PREVIOUS_EPISODES: "previous episodes",
-            PROMPT_ADD: "add prompt",
-            PROMPT_PLACEHOLDER: "enter a prompt",
-            PROMPTS_COUNT_HIDDEN: "({count} hidden)",
-            TITLE_PLACEHOLDER: "enter a title"
+            BACK_TO_EPISODES: "voltar aos episódios",
+            BACK_TO_MENU: "voltar ao menu",
+            CREATE_NEW_EPISODE: "criar um novo episódio",
+            PREVIOUS_EPISODES: "episódios anteriores",
+            PROMPT_ADD: "adicionar prompt",
+            PROMPT_PLACEHOLDER: "digite um prompt",
+            PROMPTS_COUNT_HIDDEN: "({count} ocultos)",
+            TITLE_PLACEHOLDER: "digite um título"
         },
         zH = {
             BROADCASTER: {
-                SUBTEXT: "You have successfully connected your account to the Jackbox Audience Kit Twitch Extension.",
-                WARNING: "THIS ROOM DOESN'T HAVE THE AUDIENCE SETTING ENABLED"
+                SUBTEXT: "Você conectou sua conta à Extensão Jackbox Audience Kit da Twitch com sucesso.",
+                WARNING: "ESTA SALA NÃO TEM A OPÇÃO DE PLATEIA ATIVADA"
             },
             RECONNECTED: {
-                TEXT: "RECONNECTED",
-                SUBTEXT: "Have fun!"
+                TEXT: "RECONECTADO",
+                SUBTEXT: "Divirta-se!"
             },
             RECONNECTING: {
                 CONTROLLER: {
-                    TEXT: "CONNECTION INTERRUPTED",
-                    SUBTEXT: "Attempting to reconnect ({attempt} of 5)"
+                    TEXT: "CONEXÃO INTERROMPIDA",
+                    SUBTEXT: "Tentando reconectar ({attempt} de 5)"
                 },
                 GAME: {
-                    TEXT: "GAME CONNECTION INTERRUPTED",
-                    SUBTEXT: "Please wait while we attempt to reconnect"
+                    TEXT: "CONEXÃO DO JOGO INTERROMPIDA",
+                    SUBTEXT: "Aguarde enquanto tentamos reconectar"
                 }
             }
         },
@@ -24237,7 +24237,7 @@ Url: ${Lf(t)}`), !0)
                     const t = (s = (i = (n = this.fatalError) == null ? void 0 : n.event) == null ? void 0 : i.event_id) != null ? s : "Unknown";
                     let e = "";
                     const r = (c = (a = this.fatalError) == null ? void 0 : a.hint) == null ? void 0 : c.originalException;
-                    return r ? typeof r == "string" ? e = r : e = r.message : e = "An unknown error occured", `Version:
+                    return r ? typeof r == "string" ? e = r : e = r.message : e = "Ocorreu um erro desconhecido", `Version:
 ${window.tv.manifest.loader.version}
 
 Event ID:
@@ -24270,9 +24270,9 @@ ${e}`
         Yie = {
             class: "content"
         },
-        zie = Fu(() => ee("h1", null, "Se ha producido un error", -1)),
-        Xie = Fu(() => ee("p", null, "¡Algo salió mal! Pero no te preocupes, puedes probar algunas cosas para seguir.", -1)),
-        Jie = Fu(() => ee("ul", null, [ee("li", null, "Refresh the page"), ee("li", null, "Desactiva los bloqueadores de anuncios u otras extensiones del navegador."), ee("li", null, "Comprueba tu conexión a Internet."), ee("li", null, "Asegúrate de estar utilizando un navegador actualizado."), ee("li", null, "Si eso no funciona, háznoslo saber.")], -1)),
+        zie = Fu(() => ee("h1", null, "Ocorreu um erro", -1)),
+        Xie = Fu(() => ee("p", null, "Algo deu errado! Mas fique tranquilo: você pode tentar algumas coisas para continuar.", -1)),
+        Jie = Fu(() => ee("ul", null, [ee("li", null, "Atualize a página"), ee("li", null, "Desative bloqueadores de anúncios ou outras extensões do navegador."), ee("li", null, "Verifique sua conexão com a internet."), ee("li", null, "Confira se você está usando um navegador atualizado."), ee("li", null, "Se nada disso funcionar, avise a gente.")], -1)),
         Qie = Fu(() => ee("hr", null, null, -1)),
         Zie = {
             class: "error"
@@ -24281,7 +24281,7 @@ ${e}`
     function ese(t, e, r, n, i, s) {
         return te(), oe("div", Kie, [ee("div", Vie, [qie, ee("div", Yie, [zie, Xie, Jie, ee("button", {
             onClick: e[0] || (e[0] = (...a) => t.onFeedbackClick && t.onFeedbackClick(...a))
-        }, "Dinos qué pasó"), Qie, ee("pre", Zie, Et(t.message), 1)])])])
+        }, "Conte o que aconteceu"), Qie, ee("pre", Zie, Et(t.message), 1)])])])
     }
     const tse = rt(Hie, [
             ["render", ese],
@@ -27773,25 +27773,25 @@ ${e}`
             })
         },
         Zae = {
-            LOGO: "the Nonsensory logo"
+            LOGO: "o logotipo do Nonsensory"
         },
         ece = {
-            SYNC_THANKS: "Thank you for your time",
-            YOU_SELECTED: "You selected"
+            SYNC_THANKS: "Obrigado pelo seu tempo",
+            YOU_SELECTED: "Você escolheu"
         },
         tce = {
-            ADD: "Add Confidence?",
-            LOCKED: "Confidence Locked"
+            ADD: "Adicionar confiança?",
+            LOCKED: "Confiança travada"
         },
         rce = {
-            FEELINGS: "Tap an emote to share your feelings",
-            SOON: "You can emote again soon"
+            FEELINGS: "Toque num emote para compartilhar o que sente",
+            SOON: "Você poderá usar um emote de novo em breve"
         },
         nce = {
-            KEEP: "Keep holding...",
-            TAP: "Tap and hold"
+            KEEP: "Continue segurando...",
+            TAP: "Toque e segure"
         },
-        ice = "We didn't receive a guess from you",
+        ice = "Não recebemos um palpite seu",
         sce = {
             ALT: Zae,
             AUDIENCE: ece,
