@@ -12715,118 +12715,118 @@ ${r.message}`,
         }
     }
     const O6 = {
-            BACK: "Back",
-            CANCEL: "Cancel",
-            CLOSE: "Close",
-            CONFIRM: "Confirm",
-            CREATE: "Create",
-            DELETE: "Delete",
-            DONE: "Done",
-            EDIT: "Edit",
+            BACK: "Voltar",
+            CANCEL: "Cancelar",
+            CLOSE: "Fechar",
+            CONFIRM: "Confirmar",
+            CREATE: "Criar",
+            DELETE: "Excluir",
+            DONE: "Pronto",
+            EDIT: "Editar",
             OK: "OK",
-            NO: "No",
-            PLAY: "Play",
-            PUBLISH: "Publish",
-            REMOVE: "Remove",
-            RESET: "Reset",
-            SUBMIT: "Submit",
-            TRY_AGAIN: "Try Again",
-            UNDO: "Undo",
-            YES: "Yes"
+            NO: "Não",
+            PLAY: "Jogar",
+            PUBLISH: "Publicar",
+            REMOVE: "Remover",
+            RESET: "Redefinir",
+            SUBMIT: "Enviar",
+            TRY_AGAIN: "Tentar de novo",
+            UNDO: "Desfazer",
+            YES: "Sim"
         },
         A6 = {
             UGC: {
-                VISIBILITY_CONTROLLER_OFF: "prompts hidden on players\u2019 devices",
-                VISIBILITY_CONTROLLER_ON: "prompts shown on players\u2019 devices",
-                VISIBILITY_SCREEN_OFF: "prompts hidden on game screen",
-                VISIBILITY_SCREEN_ON: "prompts shown on game screen"
+                VISIBILITY_CONTROLLER_OFF: "prompts ocultos nos dispositivos dos jogadores",
+                VISIBILITY_CONTROLLER_ON: "prompts exibidos nos dispositivos dos jogadores",
+                VISIBILITY_SCREEN_OFF: "prompts ocultos na tela do jogo",
+                VISIBILITY_SCREEN_ON: "prompts exibidos na tela do jogo"
             }
         },
         I6 = {
-            DISCONNECTED: "You have been disconnected.",
-            DRAWING_NOTHING: "You have to draw something!",
-            PLAYER_KICKED: "You have been kicked from the game by a moderator.",
-            ROOM_DESTROYED: "Thanks for playing!",
-            ROOM_DISCONNECTED: "Disconnected",
-            TEXT_NAUGHTY: "I\u2019m afraid you can\u2019t write that. Please be respectful of other players.",
-            TEXT_NOTHING: "You can\u2019t enter nothing!",
-            TITLE: "Error"
+            DISCONNECTED: "Você foi desconectado.",
+            DRAWING_NOTHING: "Você precisa desenhar alguma coisa!",
+            PLAYER_KICKED: "Você foi expulso do jogo por um moderador.",
+            ROOM_DESTROYED: "Obrigado por jogar!",
+            ROOM_DISCONNECTED: "Desconectado",
+            TEXT_NAUGHTY: "Sinto muito, mas você não pode escrever isso. Respeite os outros jogadores.",
+            TEXT_NOTHING: "Você não pode enviar em branco!",
+            TITLE: "Erro"
         },
-        w6 = "LOADING",
+        w6 = "CARREGANDO",
         C6 = {
-            JOINED_COUNT: "{count} of {maxPlayers} players joined",
-            PLAYERS_NEEDED: "1 player needed to start | {count} players needed to start",
-            WAITING_FOR_VIP: "Waiting for {name} to start the game",
-            WAITING_FOR_GAMEPAD: "Waiting for the game to start",
-            GAME_STARTING: "Game is starting",
-            BUTTON_START: "Press to Start",
-            BUTTON_CANCEL: "Press to Cancel"
+            JOINED_COUNT: "{count} de {maxPlayers} jogadores entraram",
+            PLAYERS_NEEDED: "Falta 1 jogador para começar | Faltam {count} jogadores para começar",
+            WAITING_FOR_VIP: "Aguardando {name} iniciar o jogo",
+            WAITING_FOR_GAMEPAD: "Aguardando o início do jogo",
+            GAME_STARTING: "O jogo está começando",
+            BUTTON_START: "Toque para começar",
+            BUTTON_CANCEL: "Toque para cancelar"
         },
         N6 = {
-            GALLERY_LINK: "Visit the Gallery",
-            PLAY_AGAIN: "Play again?",
-            BUTTON_SAME_PLAYERS: "Same Players",
-            BUTTON_NEW_PLAYERS: "New Players"
+            GALLERY_LINK: "Visitar a Galeria",
+            PLAY_AGAIN: "Jogar de novo?",
+            BUTTON_SAME_PLAYERS: "Mesmos jogadores",
+            BUTTON_NEW_PLAYERS: "Novos jogadores"
         },
         $6 = {
-            AND: "AND",
-            OR: "OR"
+            AND: "E",
+            OR: "OU"
         },
         R6 = {
-            BUTTON_SKIP: "Skip",
-            BUTTON_NEXT: "Next",
-            BUTTON_DONE: "Let\u2019s Go!"
+            BUTTON_SKIP: "Pular",
+            BUTTON_NEXT: "Próximo",
+            BUTTON_DONE: "Vamos lá!"
         },
         L6 = {
-            NAME: "AUDIENCE"
+            NAME: "PLATEIA"
         },
         k6 = {
-            EPISODE_REPORT: "Report Episode",
-            EPISODE_UNLOAD: "Unload Episode",
-            EPISODE_VIEW_AUTHOR: "View Author",
-            EPISODES_LOAD: "Load an episode by id:",
-            EPISODES_MENU: "Episodes Menu",
-            EPISODES_SELECT: "Or select an epsiode:",
-            EPISODES_WARNING: "Warning: user generated content is not rated",
+            EPISODE_REPORT: "Denunciar episódio",
+            EPISODE_UNLOAD: "Descarregar episódio",
+            EPISODE_VIEW_AUTHOR: "Ver autor",
+            EPISODES_LOAD: "Carregue um episódio pelo ID:",
+            EPISODES_MENU: "Menu de episódios",
+            EPISODES_SELECT: "Ou escolha um episódio:",
+            EPISODES_WARNING: "Aviso: conteúdo criado por usuários não tem classificação indicativa",
             INSTRUCTION: {
-                CREATE_TITLE: "first things first, enter a name for the episode that will contain all your prompts and hit create.",
-                LOAD: "create or load?",
-                PUBLISH: "publish your episode",
-                TITLE: "name your episode",
-                TOGGLE_VISIBILITY: "tap to show/hide prompts",
-                WRITE: "write your prompts"
+                CREATE_TITLE: "primeiro, dê um nome ao episódio que vai reunir todos os seus prompts e toque em criar.",
+                LOAD: "criar ou carregar?",
+                PUBLISH: "publique seu episódio",
+                TITLE: "dê um nome ao seu episódio",
+                TOGGLE_VISIBILITY: "toque para mostrar/ocultar os prompts",
+                WRITE: "escreva seus prompts"
             },
             WARNING: {
-                DELETE: "Are you sure you want to delete this episode?",
-                TOS: "By sharing content, you agree to our [tos]Terms of Service[/tos]",
-                TOS_AGREE: "agree and share"
+                DELETE: "Tem certeza de que quer excluir este episódio?",
+                TOS: "Ao compartilhar conteúdo, você concorda com nossos [tos]Termos de Serviço[/tos]",
+                TOS_AGREE: "concordar e compartilhar"
             },
-            BACK_TO_EPISODES: "back to episodes",
-            BACK_TO_MENU: "back to menu",
-            CREATE_NEW_EPISODE: "create a new episode",
-            PREVIOUS_EPISODES: "previous episodes",
-            PROMPT_ADD: "add prompt",
-            PROMPT_PLACEHOLDER: "enter a prompt",
-            PROMPTS_COUNT_HIDDEN: "({count} hidden)",
-            TITLE_PLACEHOLDER: "enter a title"
+            BACK_TO_EPISODES: "voltar aos episódios",
+            BACK_TO_MENU: "voltar ao menu",
+            CREATE_NEW_EPISODE: "criar um novo episódio",
+            PREVIOUS_EPISODES: "episódios anteriores",
+            PROMPT_ADD: "adicionar prompt",
+            PROMPT_PLACEHOLDER: "digite um prompt",
+            PROMPTS_COUNT_HIDDEN: "({count} ocultos)",
+            TITLE_PLACEHOLDER: "digite um título"
         },
         P6 = {
             BROADCASTER: {
-                SUBTEXT: "You have successfully connected your account to the Jackbox Audience Kit Twitch Extension.",
-                WARNING: "THIS ROOM DOESN'T HAVE THE AUDIENCE SETTING ENABLED"
+                SUBTEXT: "Você conectou sua conta à Extensão Jackbox Audience Kit da Twitch com sucesso.",
+                WARNING: "ESTA SALA NÃO TEM A OPÇÃO DE PLATEIA ATIVADA"
             },
             RECONNECTED: {
-                TEXT: "RECONNECTED",
-                SUBTEXT: "Have fun!"
+                TEXT: "RECONECTADO",
+                SUBTEXT: "Divirta-se!"
             },
             RECONNECTING: {
                 CONTROLLER: {
-                    TEXT: "CONNECTION INTERRUPTED",
-                    SUBTEXT: "Attempting to reconnect ({attempt} of 5)"
+                    TEXT: "CONEXÃO INTERROMPIDA",
+                    SUBTEXT: "Tentando reconectar ({attempt} de 5)"
                 },
                 GAME: {
-                    TEXT: "GAME CONNECTION INTERRUPTED",
-                    SUBTEXT: "Please wait while we attempt to reconnect"
+                    TEXT: "CONEXÃO DO JOGO INTERROMPIDA",
+                    SUBTEXT: "Aguarde enquanto tentamos reconectar"
                 }
             }
         },
@@ -23949,7 +23949,7 @@ Url: ${Hl(e)}`), !0)
                     const e = (a = (s = (n = this.fatalError) == null ? void 0 : n.event) == null ? void 0 : s.event_id) != null ? a : "Unknown";
                     let t = "";
                     const r = (l = (c = this.fatalError) == null ? void 0 : c.hint) == null ? void 0 : l.originalException;
-                    return r ? typeof r == "string" ? t = r : t = r.message : t = "An unknown error occured", `Version:
+                    return r ? typeof r == "string" ? t = r : t = r.message : t = "Ocorreu um erro desconhecido", `Version:
 ${window.tv.manifest.loader.version}
 
 Event ID:
@@ -23982,9 +23982,9 @@ ${t}`
         Mee = {
             class: "content"
         },
-        Uee = tc(() => Q("h1", null, "Se ha producido un error", -1)),
-        Fee = tc(() => Q("p", null, "¡Algo salió mal! Pero no te preocupes, puedes probar algunas cosas para seguir.", -1)),
-        Bee = tc(() => Q("ul", null, [Q("li", null, "Refresh the page"), Q("li", null, "Desactiva los bloqueadores de anuncios u otras extensiones del navegador."), Q("li", null, "Comprueba tu conexión a Internet."), Q("li", null, "Asegúrate de estar utilizando un navegador actualizado."), Q("li", null, "Si eso no funciona, háznoslo saber.")], -1)),
+        Uee = tc(() => Q("h1", null, "Ocorreu um erro", -1)),
+        Fee = tc(() => Q("p", null, "Algo deu errado! Mas fique tranquilo: você pode tentar algumas coisas para continuar.", -1)),
+        Bee = tc(() => Q("ul", null, [Q("li", null, "Atualize a página"), Q("li", null, "Desative bloqueadores de anúncios ou outras extensões do navegador."), Q("li", null, "Verifique sua conexão com a internet."), Q("li", null, "Confira se você está usando um navegador atualizado."), Q("li", null, "Se nada disso funcionar, avise a gente.")], -1)),
         Gee = tc(() => Q("hr", null, null, -1)),
         jee = {
             class: "error"
@@ -23993,7 +23993,7 @@ ${t}`
     function Wee(e, t, r, n, s, a) {
         return H(), X("div", Pee, [Q("div", xee, [Dee, Q("div", Mee, [Uee, Fee, Bee, Q("button", {
             onClick: t[0] || (t[0] = (...c) => e.onFeedbackClick && e.onFeedbackClick(...c))
-        }, "Dinos qué pasó"), Gee, Q("pre", jee, At(e.message), 1)])])])
+        }, "Conte o que aconteceu"), Gee, Q("pre", jee, At(e.message), 1)])])])
     }
     const Vee = Ze(kee, [
             ["render", Wee],
@@ -27460,58 +27460,58 @@ ${t}`
             })
         },
         Gne = {
-            AVATAR0_OFF: "hedgehog snail avatar - unavailable",
-            AVATAR0_ON: "hedgehog snail avatar - available",
-            AVATAR1_OFF: "tortise goose avatar - unavailable",
-            AVATAR1_ON: "tortise goose avatar - available",
-            AVATAR2_OFF: "cat skull avatar - unavailable",
-            AVATAR2_ON: "cat skull avatar - available",
-            AVATAR3_OFF: "crab moth avatar - unavailable",
-            AVATAR3_ON: "crab moth avatar - available",
-            AVATAR4_OFF: "bird pufferfish avatar - unavailable",
-            AVATAR4_ON: "bird pufferfish avatar - available",
-            AVATAR5_OFF: "shoebill stork cat avatar - unavailable",
-            AVATAR5_ON: "shoebill stork cat avatar - available",
-            AVATAR6_OFF: "frog bat avatar - unavailable",
-            AVATAR6_ON: "frot bat avatar - available",
-            AVATAR7_OFF: "eyeball avatar - unavailable",
-            AVATAR7_ON: "eyeball avatar - available",
-            CHAMELEON: "a furitive-looking chameleon",
-            RABBIT: "an image of manmade horrors beyond comprehension"
+            AVATAR0_OFF: "avatar de ouriço-caracol - indisponível",
+            AVATAR0_ON: "avatar de ouriço-caracol - disponível",
+            AVATAR1_OFF: "avatar de tartaruga-ganso - indisponível",
+            AVATAR1_ON: "avatar de tartaruga-ganso - disponível",
+            AVATAR2_OFF: "avatar de gato-caveira - indisponível",
+            AVATAR2_ON: "avatar de gato-caveira - disponível",
+            AVATAR3_OFF: "avatar de caranguejo-mariposa - indisponível",
+            AVATAR3_ON: "avatar de caranguejo-mariposa - disponível",
+            AVATAR4_OFF: "avatar de pássaro-baiacu - indisponível",
+            AVATAR4_ON: "avatar de pássaro-baiacu - disponível",
+            AVATAR5_OFF: "avatar de bico-de-sapato-cegonha-gato - indisponível",
+            AVATAR5_ON: "avatar de bico-de-sapato-cegonha-gato - disponível",
+            AVATAR6_OFF: "avatar de sapo-morcego - indisponível",
+            AVATAR6_ON: "avatar de sapo-morcego - disponível",
+            AVATAR7_OFF: "avatar de globo ocular - indisponível",
+            AVATAR7_ON: "avatar de globo ocular - disponível",
+            CHAMELEON: "um camaleão de aparência furtiva",
+            RABBIT: "uma imagem de horrores artificiais além da compreensão"
         },
         jne = {
-            CHOICE_BUTTON: "choice button",
-            LIE_BUTTON: "lie for me button",
-            LIE_INPUT_1: "lie entry box",
-            LIE_INPUT_2: "second lie entry box",
-            NAME_ENTRY: "name entry box",
-            NAME_SUBMIT: "name submit button",
-            SUBMIT_BUTTON: "submit button"
+            CHOICE_BUTTON: "botão de escolha",
+            LIE_BUTTON: "botão minta por mim",
+            LIE_INPUT_1: "caixa para digitar a mentira",
+            LIE_INPUT_2: "segunda caixa para digitar a mentira",
+            NAME_ENTRY: "caixa para digitar o nome",
+            NAME_SUBMIT: "botão de enviar nome",
+            SUBMIT_BUTTON: "botão de enviar"
         },
         Wne = {
-            AVATAR_INSTRUCTION: "PICK YOUR CREATURE",
-            PLAYER_NAME_INSTRUCTION: "Fibbage Enough About You works best if you use your real name. Feel free to change it here.",
-            SUBMIT_NAME: "SUBMIT NAME",
-            START_TEXT: "START THE GAME"
+            AVATAR_INSTRUCTION: "ESCOLHA SUA CRIATURA",
+            PLAYER_NAME_INSTRUCTION: "O Fibbage: Chega de Falar de Você funciona melhor se você usar seu nome verdadeiro. Fique à vontade para mudá-lo aqui.",
+            SUBMIT_NAME: "ENVIAR NOME",
+            START_TEXT: "COMEÇAR O JOGO"
         },
         Vne = {
-            SINGLE_INSTRUCTION: "ENTER A LIE",
-            DOUBLE_INSTRUCTION: "ENTER A LIE FOR EACH",
-            FINALROUND_INSTRUCTION: "ENTER A LIE THAT FITS BOTH",
-            LIE_FOR_ME_INSTRUCTION: "PICK A LIE",
-            LIE_FOR_ME: "LIE FOR ME",
+            SINGLE_INSTRUCTION: "ESCREVA UMA MENTIRA",
+            DOUBLE_INSTRUCTION: "ESCREVA UMA MENTIRA PARA CADA",
+            FINALROUND_INSTRUCTION: "ESCREVA UMA MENTIRA QUE SIRVA PARA OS DOIS",
+            LIE_FOR_ME_INSTRUCTION: "ESCOLHA UMA MENTIRA",
+            LIE_FOR_ME: "MINTA POR MIM",
             SEPARATOR: "&",
-            PROHIBITED_LANGUAGE: "Your entry contains prohibited language. Try again!"
+            PROHIBITED_LANGUAGE: "Seu texto contém linguagem proibida. Tente de novo!"
         },
         Hne = {
-            PICK_TRUTH: "PICK THE TRUTH",
-            PICK_CATEGORY: "PICK A CATEGORY",
-            AWARD_LIKES: "AWARD LIKES"
+            PICK_TRUTH: "ESCOLHA A VERDADE",
+            PICK_CATEGORY: "ESCOLHA UMA CATEGORIA",
+            AWARD_LIKES: "DÊ CURTIDAS"
         },
-        Kne = "WAITING",
+        Kne = "AGUARDANDO",
         qne = {
-            VOTE_INSTRUCTION: "VOTE FOR YOUR FAVORITE",
-            LIKE_INSTRUCTION: "AWARD A LIKE"
+            VOTE_INSTRUCTION: "VOTE NO SEU FAVORITO",
+            LIKE_INSTRUCTION: "DÊ UMA CURTIDA"
         },
         Yne = {
             ALT: Gne,
