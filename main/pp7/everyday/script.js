@@ -13876,7 +13876,7 @@ var P1 = {
                 confirmButtonText: "OK",
                 confirmButtonAriaLabel: "",
                 confirmButtonColor: void 0,
-                denyButtonText: "No",
+                denyButtonText: "Não",
                 denyButtonAriaLabel: "",
                 denyButtonColor: void 0,
                 cancelButtonText: "Cancelar",
@@ -15501,16 +15501,16 @@ const $9 = `<div class="canvasContainer">\r
                     this.currentStream = i, this.video.srcObject = i, await this.video.play(), this.gotDevices(o)
                 } catch (i) {
                     console.error(i), Qt.show("alert", {
-                        titleText: "No se pudo acceder a la cámara",
-                        text: `Parece que no tenemos acceso a la cámara de tu dispositivo. Puedes refrescar y volver a intentarlo, o elegir la opción de ${t} en su lugar.`,
+                        titleText: "Não foi possível acessar a câmera",
+                        text: `Parece que não temos acesso à câmera do seu dispositivo. Você pode atualizar a página e tentar de novo, ou escolher a opção de ${t}.`,
                         willClose: () => {
                             this.cameraAccessDenied()
                         }
                     })
                 }
             } else Qt.show("alert", {
-                titleText: "No hay acceso a la cámara",
-                text: `Parece que el acceso a la cámara no está disponible desde este navegador. Prueba la opción de ${t} en su lugar.`,
+                titleText: "Sem acesso à câmera",
+                text: `Parece que o acesso à câmera não está disponível neste navegador. Tente a opção de ${t}.`,
                 willClose: () => {
                     this.cameraAccessDenied()
                 }
@@ -16321,9 +16321,9 @@ const AC = `<canvas id="fullLayer" class="sketchpad fullLayer" width='480' heigh
             disabled: !1,
             debug: !1,
             strings: {
-                drawing_empty: "¡Tienes que dibujar algo!",
+                drawing_empty: "Você precisa desenhar alguma coisa!",
                 submit: "enviar",
-                ERROR_REJECTED_OBJECT: "Eso no está permitido, ¡ingresa otra cosa!"
+                ERROR_REJECTED_OBJECT: "Isso não é permitido, digite outra coisa!"
             }
         }
     }),
@@ -16545,8 +16545,8 @@ const AC = `<canvas id="fullLayer" class="sketchpad fullLayer" width='480' heigh
             inlineSubmitText: "Enviar",
             error: "",
             strings: {
-                ERROR_NOTHING_ENTERED: "¡Tienes que ingresar algo!",
-                ERROR_REJECTED_TEXT: "¡Eso no está permitido, ingresa otra cosa! (Puedes cambiar el nivel del filtro en el menú de ajustes del juego)"
+                ERROR_NOTHING_ENTERED: "Você precisa digitar alguma coisa!",
+                ERROR_REJECTED_TEXT: "Isso não é permitido, digite outra coisa! (Você pode mudar o nível do filtro no menu de ajustes do jogo)"
             }
         }
     }),
@@ -16772,7 +16772,7 @@ je.View.extend({
     },
     showTwitchBroadcasterDialog(t) {
         let e = `<div class='icon-${this.client.roles.broadcaster.platform}'>${this.client.roles.broadcaster.name}</div>`;
-        e += "<div class='success'>Has conectado correctamente tu cuenta a la Extensión de Twitch del Kit de Público de Jackbox.</div>", this.lacksAudience ? e += "<div class='warning'>ESTE JUEGO NO TIENE FUNCIÓN DE PÚBLICO</div>" : this.client.roomInfo.audienceEnabled || (e += "<div class='warning'>ESTA SALA NO TIENE LA OPCIÓN DE PÚBLICO HABILITADA</div>"), Qt.show("custom", {
+        e += "<div class='success'>Você conectou sua conta à Extensão da Twitch do Kit de Plateia da Jackbox.</div>", this.lacksAudience ? e += "<div class='warning'>ESTE JOGO NÃO TEM MODO PLATEIA</div>" : this.client.roomInfo.audienceEnabled || (e += "<div class='warning'>ESTA SALA NÃO TEM A OPÇÃO DE PLATEIA ATIVADA</div>"), Qt.show("custom", {
             html: e,
             position: "bottom",
             timer: t,
@@ -16812,7 +16812,7 @@ je.View.extend({
     onRoomWasDestroyed() {
         Jt.remove("roomCode"), Jt.remove("reconnect"), Qt.show("error", {
             titleText: "Desconectado",
-            text: "¡Gracias por jugar!",
+            text: "Obrigado por jogar!",
             willClose: () => {
                 window.location.reload(!0)
             }
@@ -16821,7 +16821,7 @@ je.View.extend({
     onDisconnected() {
         Qt.show("error", {
             titleText: "Desconectado",
-            text: "Has sido desconectado.",
+            text: "Você foi desconectado.",
             willClose: () => {
                 window.location.reload(!0)
             }
@@ -16856,7 +16856,7 @@ const qC = `<div id="controller" class="state-controller controller-content">
         <div id="characters" class="charactersContainer"></div>
     </div>
     <div id="artifactId" class="artifactContainer text">
-        <a id="artifactLink" aria-label="Visita la galería" class="artifactLink" target="_blank">
+        <a id="artifactLink" aria-label="Visite a galeria" class="artifactLink" target="_blank">
             <button id="artifactButton" class="artifactButton"></button>
         </a>
     </div>
@@ -16890,28 +16890,28 @@ const qC = `<div id="controller" class="state-controller controller-content">
             formattedActiveContentId: null,
             isLocal: !1,
             strings: {
-                wait: "¡Siéntate y relájate!",
-                vip_waiting: "Esperando a que todos los jugadores se unan",
-                vip_canStart: "Pulsa este botón cuando todos se hayan unido",
-                vip_cancel: "Pulsa este botón para cancelar el inicio de la partida",
-                vip_postgame: "¿Qué quieres hacer ahora?",
-                vip_episodes_menu: "Menú de episodios",
-                vip_episodes_unload: "Retirar episodio",
-                vip_episodes_report: "Reportar episodio",
-                vip_episodes_warning: "Aviso: El contenido de los usuarios no tiene clasificación de edad",
-                vip_episodes_load: "Cargar un episodio por id:",
-                vip_episodes_select: "O selecciona un episodio:",
-                vip_episodes_back: "Atrás",
+                wait: "Sente e relaxe!",
+                vip_waiting: "Esperando todos os jogadores entrarem",
+                vip_canStart: "Aperte este botão quando todo mundo tiver entrado",
+                vip_cancel: "Aperte este botão para cancelar o início da partida",
+                vip_postgame: "O que você quer fazer agora?",
+                vip_episodes_menu: "Menu de episódios",
+                vip_episodes_unload: "Retirar episódio",
+                vip_episodes_report: "Denunciar episódio",
+                vip_episodes_warning: "Aviso: o conteúdo criado por usuários não tem classificação indicativa",
+                vip_episodes_load: "Carregar um episódio pelo ID:",
+                vip_episodes_select: "Ou escolha um episódio:",
+                vip_episodes_back: "Voltar",
                 vip_episodes_submit: "ENVIAR",
                 vip_episodes_view_author: "Ver autor",
-                button_start: "Estamos todos",
+                button_start: "Estamos todos aqui",
                 button_cancel: "Cancelar",
-                button_changename: "Cambiar el nombre",
-                button_sameplayers: "Mismos jugadores",
-                button_newplayers: "Nuevos jugadores",
-                prompt_entername: "Ingresa tu nombre",
-                prompt_choosecharacter: "Selecciona tu personaje",
-                button_censorOptions: "Opciones de censura",
+                button_changename: "Mudar o nome",
+                button_sameplayers: "Mesmos jogadores",
+                button_newplayers: "Novos jogadores",
+                prompt_entername: "Digite seu nome",
+                prompt_choosecharacter: "Escolha seu personagem",
+                button_censorOptions: "Opções de censura",
                 censor_prompt: ""
             }
         }
@@ -17136,7 +17136,7 @@ const qC = `<div id="controller" class="state-controller controller-content">
                             inputAttributes: {
                                 maxlength: 12
                             },
-                            inputValidator: r => r ? r.length > 12 ? "Límite de 12 caracteres" : null : "¡Tienes que escribir algo!"
+                            inputValidator: r => r ? r.length > 12 ? "Limite de 12 caracteres" : null : "Você precisa escrever alguma coisa!"
                         });
                         if (o.dismiss) return;
                         this.triggerMethod("client:message", {
@@ -17260,7 +17260,7 @@ const qC = `<div id="controller" class="state-controller controller-content">
 <div id="message" class="message"><h2 class="messageText"></h2></div>
 <div id="action" class="action"></div>
 <div id="artifactId" class="artifactContainer text">
-    <a id="artifactLink" aria-label="Visita la galería" class="artifactLink" target="_blank">
+    <a id="artifactLink" aria-label="Visite a galeria" class="artifactLink" target="_blank">
         <button id="artifactButton" class="artifactButton"></button>
     </a>
 </div>
@@ -17346,16 +17346,16 @@ const qC = `<div id="controller" class="state-controller controller-content">
     fl = {
         en: {
             LANGUAGE_NAME: "English",
-            SUPPORTED_LANGUAGES: ["English", "Fran\xE7ais", "Italiano", "Deutsch", "Espa\xF1ol"],
+            SUPPORTED_LANGUAGES: ["English", "Fran\xE7ais", "Italiano", "Deutsch", "Português"],
             SUPPORTED_LOCALES: ["en", "fr", "it", "de", "es"],
             LANGUAGE: "Idioma",
-            LOGIN: "Iniciar sesi\xF3n",
+            LOGIN: "Entrar",
             STRING_ERROR_SERVER_ROOM_DISCONNECTED: "Desconectado",
-            STRING_ERROR_SERVER_ROOM_DESTROYED: "¡Gracias por jugar!"
+            STRING_ERROR_SERVER_ROOM_DESTROYED: "Obrigado por jogar!"
         },
         fr: {
             LANGUAGE_NAME: "Fran\xE7ais",
-            SUPPORTED_LANGUAGES: ["English", "Fran\xE7ais", "Italiano", "Deutsch", "Espa\xF1ol"],
+            SUPPORTED_LANGUAGES: ["English", "Fran\xE7ais", "Italiano", "Deutsch", "Português"],
             SUPPORTED_LOCALES: ["en", "fr", "it", "de", "es"],
             LANGUAGE: "Langue",
             LOGIN: "Connexion",
@@ -17364,7 +17364,7 @@ const qC = `<div id="controller" class="state-controller controller-content">
         },
         it: {
             LANGUAGE_NAME: "Italiano",
-            SUPPORTED_LANGUAGES: ["English", "Fran\xE7ais", "Italiano", "Deutsch", "Espa\xF1ol"],
+            SUPPORTED_LANGUAGES: ["English", "Fran\xE7ais", "Italiano", "Deutsch", "Português"],
             SUPPORTED_LOCALES: ["en", "fr", "it", "de", "es"],
             LANGUAGE: "Lingua",
             LOGIN: "Accesso",
@@ -17373,7 +17373,7 @@ const qC = `<div id="controller" class="state-controller controller-content">
         },
         de: {
             LANGUAGE_NAME: "Deutsche",
-            SUPPORTED_LANGUAGES: ["English", "Fran\xE7ais", "Italiano", "Deutsch", "Espa\xF1ol"],
+            SUPPORTED_LANGUAGES: ["English", "Fran\xE7ais", "Italiano", "Deutsch", "Português"],
             SUPPORTED_LOCALES: ["en", "fr", "it", "de", "es"],
             LANGUAGE: "Sprache",
             LOGIN: "Login",
@@ -17381,11 +17381,11 @@ const qC = `<div id="controller" class="state-controller controller-content">
             STRING_ERROR_SERVER_ROOM_DESTROYED: "Getrennt"
         },
         es: {
-            LANGUAGE_NAME: "Espa\xF1ol",
-            SUPPORTED_LANGUAGES: ["English", "Fran\xE7ais", "Italiano", "Deutsch", "Espa\xF1ol"],
+            LANGUAGE_NAME: "Português",
+            SUPPORTED_LANGUAGES: ["English", "Fran\xE7ais", "Italiano", "Deutsch", "Português"],
             SUPPORTED_LOCALES: ["en", "fr", "it", "de", "es"],
             LANGUAGE: "idioma",
-            LOGIN: "Iniciar sesi\xF3n",
+            LOGIN: "Entrar",
             STRING_ERROR_SERVER_ROOM_DISCONNECTED: "Desconectado",
             STRING_ERROR_SERVER_ROOM_DESTROYED: "Desconectado"
         }
@@ -17471,10 +17471,10 @@ const qC = `<div id="controller" class="state-controller controller-content">
             announcePrompt: !1,
             countGroupName: null,
             strings: {
-                your_choice: "Gracias. Tu elección: ",
-                censor_prompt: "¿Censurar esto?",
-                censor_confirm: "¡Sí, censurarlo!",
-                censor_cancel: "¡No!"
+                your_choice: "Valeu. Sua escolha: ",
+                censor_prompt: "Censurar isto?",
+                censor_confirm: "Sim, censurar!",
+                censor_cancel: "Não!"
             }
         }
     }),
@@ -17613,7 +17613,7 @@ const qC = `<div id="controller" class="state-controller controller-content">
             })), !1
         },
         displayAudienceChoice(t) {
-            let e = "Gracias.";
+            let e = "Valeu.";
             const n = t.map(o => {
                 const r = this.choicesList.children.find(V => V.model.get("index") === o);
                 return r ? r.model.get("html") || r.model.get("text") : ""
@@ -19082,10 +19082,10 @@ const tR = `<div id="controller" class="state-controller controller-content">\r
             doneText: {},
             announcePrompt: !1,
             strings: {
-                your_choice: "Gracias. Tu elección: ",
-                censor_prompt: "¿Censurar esto?",
-                censor_confirm: "¡Sí, censurarlo!",
-                censor_cancel: "¡No!"
+                your_choice: "Valeu. Sua escolha: ",
+                censor_prompt: "Censurar isto?",
+                censor_confirm: "Sim, censurar!",
+                censor_cancel: "Não!"
             }
         }
     }),
@@ -19120,7 +19120,7 @@ const tR = `<div id="controller" class="state-controller controller-content">\r
         className: "SorterView",
         template: ke.template(`
         <div id="rankedChoicesRegion"></div>
-        <div class="instructions">Elige dónde se posiciona este artículo:</div>
+        <div class="instructions">Escolha onde este item fica:</div>
         <div id="unrankedChoicesRegion"></div>
         <div id="lockInRegion"></div>
     `),
@@ -19324,29 +19324,29 @@ const tR = `<div id="controller" class="state-controller controller-content">\r
             text: "",
             validActions: [],
             strings: {
-                tos_warning: "Al compartir contenido, aceptas nuestros Términos de servicio",
-                tos_warning_agree: "aceptar y compartir",
-                tos_warning_back: "volver al menú",
-                create_new_episode: "crear un nuevo episodio",
-                create_new_name_prompt: "primero lo primero, ingresa un nombre para el episodio que contendrá todos tus enunciados y pulsa crear.",
+                tos_warning: "Ao compartilhar conteúdo, você aceita os nossos Termos de Serviço",
+                tos_warning_agree: "aceitar e compartilhar",
+                tos_warning_back: "voltar ao menu",
+                create_new_episode: "criar um novo episódio",
+                create_new_name_prompt: "primeiro, digite um nome para o episódio que vai reunir todos os seus enunciados e aperte criar.",
                 create_new_button: "crear",
-                button_back_to_episodes: "volver a los episodios",
-                button_back_to_menu: "volver al menú",
-                previous_episodes: "episodios anteriores:",
-                toggle_prompts_prompt: "toca para mostrar/ocultar los enunciados",
+                button_back_to_episodes: "voltar aos episódios",
+                button_back_to_menu: "voltar ao menu",
+                previous_episodes: "episódios anteriores:",
+                toggle_prompts_prompt: "toque para mostrar/ocultar os enunciados",
                 button_close: "cerrar",
                 button_done: "listo",
-                button_add: "añadir enunciado",
-                input_placeholder: "ingresa un enunciado",
+                button_add: "adicionar enunciado",
+                input_placeholder: "digite um enunciado",
                 label_hidden: "oculto",
                 button_edit: "editar",
                 button_save: "guardar",
                 button_publish: "publicar",
                 button_play: "jugar",
                 button_delete: "borrar",
-                delete_warning: "¿Seguro que quieres eliminar este episodio?",
-                delete_warning_confirm: "Sí",
-                delete_warning_cancel: "No"
+                delete_warning: "Tem certeza de que quer excluir este episódio?",
+                delete_warning_confirm: "Sim",
+                delete_warning_cancel: "Não"
             }
         }
     }),
@@ -20422,8 +20422,8 @@ const Ho = je.View.extend({
             </div>`;
         e += `
             <div class='success'>
-                Has conectado correctamente tu cuenta a la Extensión de Twitch del Kit de Público de Jackbox.
-            </div>`, this.lacksAudience ? e += "<div class='warning'>ESTE JUEGO NO TIENE FUNCIÓN DE PÚBLICO</div>" : this.client.roomInfo.audienceEnabled || (e += "<div class='warning'>ESTA SALA NO TIENE LA OPCIÓN DE PÚBLICO HABILITADA</div>"), Qt.show("custom", {
+                Você conectou sua conta à Extensão da Twitch do Kit de Plateia da Jackbox.
+            </div>`, this.lacksAudience ? e += "<div class='warning'>ESTE JOGO NÃO TEM MODO PLATEIA</div>" : this.client.roomInfo.audienceEnabled || (e += "<div class='warning'>ESTA SALA NÃO TEM A OPÇÃO DE PLATEIA ATIVADA</div>"), Qt.show("custom", {
             html: e,
             position: "bottom",
             timer: t,
@@ -21076,7 +21076,7 @@ const fR = je.View.extend({
                 alertText: e.text,
                 alertAvatars: e.avatars,
                 alertColor: e.color,
-                infoRole: "NECESITA AYUDA",
+                infoRole: "PRECISA DE AJUDA",
                 alertPoints: e.points
             })
         }
@@ -21273,66 +21273,66 @@ class vR {
     parseEmergencyData(e) {
         e.playerThatCausedEmergency || (e.playerThatCausedEmergency = {
             avatar: "Audience",
-            name: "El gato"
-        }), this.update.infoColor = this.update.playerColor, this.update.infoAvatars = [e.playerThatCausedEmergency.avatar], this.update.infoText = `CULPA A ${e.playerThatCausedEmergency.name}`, this.update.infoRole = "HIZO ESTO"
+            name: "O gato"
+        }), this.update.infoColor = this.update.playerColor, this.update.infoAvatars = [e.playerThatCausedEmergency.avatar], this.update.infoText = `CULPE ${e.playerThatCausedEmergency.name}`, this.update.infoRole = "FOI VOCÊ"
     }
     parseCancelerData(e) {
         const n = e.captain || {};
-        this.update.infoColor = this.update.playerColor, this.update.infoAvatars = [n.avatar], this.update.infoText = `DETENIENDO A ${n.name}`, this.update.infoRole = "EGOÍSTA"
+        this.update.infoColor = this.update.playerColor, this.update.infoAvatars = [n.avatar], this.update.infoText = `IMPEDINDO ${n.name}`, this.update.infoRole = "EGOÍSTA"
     }
     parseCanceledByData(e) {
         const n = e.captain || {};
-        this.update.infoColor = n.avatar, this.update.infoAvatars = [n.avatar], this.update.infoText = `${n.name} TE ESTÁ REGAÑANDO`, this.update.infoRole = "AGUAFIESTAS"
+        this.update.infoColor = n.avatar, this.update.infoAvatars = [n.avatar], this.update.infoText = `${n.name} ESTÁ DANDO BRONCA EM VOCÊ`, this.update.infoRole = "ESTRAGA-PRAZERES"
     }
     parseAllCollabData(e) {
         const n = this.otherParticipants;
-        this.update.infoColor = this.update.playerColor, this.update.infoAvatars = n.map(i => i.avatar), e.waitingFor ? e.waitingFor.length === 1 ? this.update.infoText = "ESPERANDO A UNO MÁS" : (this.update.infoText = `ESPERANDO A ${e.waitingFor.length} MÁS`, this.update.infoRole = "LA FAMILIA") : this.update.infoText = "TODOS ESTÁN AQUÍ"
+        this.update.infoColor = this.update.playerColor, this.update.infoAvatars = n.map(i => i.avatar), e.waitingFor ? e.waitingFor.length === 1 ? this.update.infoText = "ESPERANDO MAIS UM" : (this.update.infoText = `ESPERANDO MAIS ${e.waitingFor.length}`, this.update.infoRole = "A FAMÍLIA") : this.update.infoText = "TODOS ESTÃO AQUI"
     }
     parseOpenCollabData(e) {
         const n = e.captain,
             i = this.participants,
             o = this.otherParticipants;
         if (e.state === "WaitingForAny") {
-            this.update.infoColor = this.update.playerColor, this.update.infoAvatars = [], this.update.infoText = "ESPERANDO AYUDANTES";
+            this.update.infoColor = this.update.playerColor, this.update.infoAvatars = [], this.update.infoText = "ESPERANDO AJUDANTES";
             return
         }
         if (!n) {
-            this.update.infoColor = this.update.playerColor, this.update.infoAvatars = [], this.update.infoText = "EL CAPITÁN SE HA IDO";
+            this.update.infoColor = this.update.playerColor, this.update.infoAvatars = [], this.update.infoText = "O CAPITÃO SUMIU";
             return
         }
         if (this.isCaptain) {
-            this.update.infoColor = this.update.playerColor, this.update.infoAvatars = i.map(r => r.avatar), this.update.infoRole = this.parseContextualParticipantRole(e.state), this.update.playerRole = this.parseContextualCaptainRole(e.state), i.length === 1 ? this.update.infoText = `${i[0].name} ESTÁ AYUDANDO` : this.update.infoText = `TIENES ${i.length} AYUDANTES`;
+            this.update.infoColor = this.update.playerColor, this.update.infoAvatars = i.map(r => r.avatar), this.update.infoRole = this.parseContextualParticipantRole(e.state), this.update.playerRole = this.parseContextualCaptainRole(e.state), i.length === 1 ? this.update.infoText = `${i[0].name} ESTÁ AJUDANDO` : this.update.infoText = `VOCÊ TEM ${i.length} AJUDANTES`;
             return
         }
-        this.update.infoColor = n.avatar, this.update.infoAvatars = [n.avatar], this.update.infoRole = this.parseContextualParticipantRole(e.state), o.forEach(r => this.update.infoAvatars.push(r.avatar)), o.length === 0 ? this.update.infoText = `AYUDANDO A ${n.name}` : this.update.infoText = `${n.name} TIENE ${i.length} AYUDANTES`
+        this.update.infoColor = n.avatar, this.update.infoAvatars = [n.avatar], this.update.infoRole = this.parseContextualParticipantRole(e.state), o.forEach(r => this.update.infoAvatars.push(r.avatar)), o.length === 0 ? this.update.infoText = `AYUDANDO A ${n.name}` : this.update.infoText = `${n.name} TEM ${i.length} AJUDANTES`
     }
     parseHelpCollabData(e) {
         const n = e.captain,
             i = this.participants;
         if (this.isCaptain) {
-            this.update.infoColor = i[0].avatar, this.update.infoAvatars = [i[0].avatar], this.update.infoText = `TRABAJANDO CON ${i[0].name}`, this.update.infoRole = this.parseContextualCaptainRole(e.state), this.update.playerRole = this.parseContextualParticipantRole(e.state);
+            this.update.infoColor = i[0].avatar, this.update.infoAvatars = [i[0].avatar], this.update.infoText = `TRABALHANDO COM ${i[0].name}`, this.update.infoRole = this.parseContextualCaptainRole(e.state), this.update.playerRole = this.parseContextualParticipantRole(e.state);
             return
         }
-        this.update.infoColor = n.avatar, this.update.infoAvatars = [n.avatar], this.update.infoText = `TRABAJANDO CON ${n.name}`, this.update.infoRole = this.parseContextualParticipantRole(e.state), this.update.playerRole = this.parseContextualCaptainRole(e.state)
+        this.update.infoColor = n.avatar, this.update.infoAvatars = [n.avatar], this.update.infoText = `TRABALHANDO COM ${n.name}`, this.update.infoRole = this.parseContextualParticipantRole(e.state), this.update.playerRole = this.parseContextualCaptainRole(e.state)
     }
     parseContextualCaptainRole(e) {
         switch (e = e.replace("Participant", "").replace("Captain", ""), e) {
             case "FindMechanic":
-                return "DESCRIPTOR";
+                return "DESCRITOR";
             case "GatherMechanic":
-                return "INSTRUCTOR";
+                return "INSTRUTOR";
             case "GizmosMechanic":
-                return "INSTRUCTOR";
+                return "INSTRUTOR";
             case "InstructionsMechanic":
-                return "ASISTENTE";
+                return "ASSISTENTE";
             case "SearchMechanic":
                 return "BUSCADOR";
             case "TextMechanic":
-                return "LECTOR";
+                return "LEITOR";
             case "TravelMechanic":
                 return "NAVEGADOR";
             default:
-                return "AYUDANTE"
+                return "AJUDANTE"
         }
     }
     parseContextualParticipantRole(e) {
@@ -21340,19 +21340,19 @@ class vR {
             case "FindMechanic":
                 return "BUSCADOR";
             case "GatherMechanic":
-                return "RECOLECTORES";
+                return "COLETORES";
             case "GizmosMechanic":
                 return "OPERADOR";
             case "InstructionsMechanic":
-                return "INSTRUCTOR";
+                return "INSTRUTOR";
             case "SearchMechanic":
                 return "BUSCADORES";
             case "TextMechanic":
-                return "ESCRITOR";
+                return "ESCRIBA";
             case "TravelMechanic":
-                return "CONDUCTOR";
+                return "MOTORISTA";
             default:
-                return "SUMINISTRADOR"
+                return "FORNECEDOR"
         }
     }
     parseAlerts(e, n) {
@@ -21361,7 +21361,7 @@ class vR {
             const o = n.find(r => r.id === i.task.id);
             return {
                 id: i.task.id,
-                text: `${i.player.name} necesita ayuda`,
+                text: `${i.player.name} precisa de ajuda`,
                 avatars: [i.player.avatar],
                 color: i.player.avatar,
                 points: o ? o.participationPoints : 0
@@ -21441,7 +21441,7 @@ const wR = je.View.extend({
                 observe: ["status", "alert"],
                 updateMethod: "html",
                 onGet([t, e]) {
-                    return this.model.isAvailableOpenOrAll() || t === "CAN_ASK_FOR_HELP" ? "PEDIR AYUDA" : t === "WAITING_FOR_HELP" ? "ESPERANDO AYUDA" : e && this.model.needsHelp() ? `
+                    return this.model.isAvailableOpenOrAll() || t === "CAN_ASK_FOR_HELP" ? "PEDIR AJUDA" : t === "WAITING_FOR_HELP" ? "ESPERANDO AJUDA" : e && this.model.needsHelp() ? `
                             <div class="avatar head ${e.player.avatar}"></div>
                             <span>AYUDAR A</span> ${e.player.name}
                         ` : ""
@@ -21599,13 +21599,13 @@ const wR = je.View.extend({
             ".title": {
                 observe: "playerInfo",
                 onGet(t) {
-                    return `TAREAS DE ${ t.role.id === "ADULT" ? "ADULTO" : t.role.id === "TEEN" ? "JOVEN" : "NIÑO"}`
+                    return `TAREFAS DE ${ t.role.id === "ADULT" ? "ADULTO" : t.role.id === "TEEN" ? "JOVEM" : "CRIANÇA"}`
                 }
             },
             ".empty": {
                 observe: "playerInfo",
                 onGet(t) {
-                    return `Calma... no hay tareas disponibles de ${t.role.id === "ADULT" ? "adulto" : t.role.id === "TEEN" ? "joven" : "niño"}`
+                    return `Calma... não há tarefas de ${t.role.id === "ADULT" ? "adulto" : t.role.id === "TEEN" ? "jovem" : "criança"} disponíveis`
                 }
             },
             ".success": {
@@ -21660,7 +21660,7 @@ const wR = je.View.extend({
                 if (t.wasCanceled && t.playerThatCanceled) {
                     this.triggerMethod("result", {
                         type: "fail",
-                        message: `${t.playerThatCanceled.name}<br/>TE</br>DETUVO`
+                        message: `${t.playerThatCanceled.name}<br/>TE</br>IMPEDIU`
                     });
                     return
                 }
@@ -21688,26 +21688,26 @@ const wR = je.View.extend({
         model: new ze.Model,
         hideTimer: null,
         countUpInterval: null,
-        failText: ["QUÉ<br/>MAL", "NO ES<br/>BUENO", "NO MUY<br/>BIEN", "PULGAR<br/>ABAJO"],
-        emergencyText: ["CRISIS<br/>EVITADA", "¡FIU!", "¡PIEDAD!", "SALVASTE<br/>EL DÍA", "ESTUVO<br/>MUY<br/>CERCA", "SALVADA<br/>HERÓICA", "GRACIAS A<br/>HADES"],
-        selfishText: ["DIABÓLICO", "¡PEQUEÑO<br/>DEMONIO!", "¡FURTIVO!", "ESPERO<br/>QUE<br/>ESTÉS FELIZ", "DEMONÍACO", "TE SALISTE CON LA TUYA", "DIABÓLICO", "INFERNAL", "RETORCIDO", "DIABLO ASTUTO", "NADIE LO VIO", "¿A QUÉ<br/>COSTO?"],
-        cancelerText: ["HÉROE DE<br/>LA FAMILIA", "¡ASÍ<br/>SE HACE!", "ESTA ES<br/>TU<br/>CASA", "ORDEN<br/>RESTAURADO", "DIVERSIÓN<br/>CANCELADA", "ALEGRÍA<br/>EVITADA", "REGLAS<br/>SON<br/>REGLAS", "TÚ ERES<br/>LA LEY", "¡KAPOW!"],
-        successText: ["BIEN<br/>HECHO", "LO<br/>TIENES", "BUEN<br/>TRABAJO", "GRAN<br/>TRABAJO", "MUY<br/>BIEN", "GENIAL", "BIEN<br/>POR TÍ", "HERMOSO", "LO<br/>HICISTE", "ESTUPENDO", "VAS<br/>BIEN", "VERY<br/>GOOD", "MAGNÍFICO", "SIGUE<br/>ASÍ", "MUY BIEN<br/>HECHO", "BUENOS<br/>MOVIMIENTOS", "DIABLOS,<br/>SÍ", "NADA<br/>MAL", "DECEEECENTE", "BRAVO"],
-        storyText: ["¡GUAU!", "SANTO<br/>DIABLO", "MUCHOS<br/>PUNTOS", "TREMENDO", "QUÉ GENIAL", "TRIUNFO<br/>ENORME", "MARAVILLOSO", "PICANTE", "DING<br/>DING", "SÍ<br/>POR FAVOR", "PUNTO DE<br/>LA TRAMA"],
+        failText: ["QUE<br/>PENA", "NÃO<br/>É BOM", "NÃO FOI<br/>BEM", "POLEGAR<br/>PARA BAIXO"],
+        emergencyText: ["CRISE<br/>EVITADA", "UFA!", "MISERICÓRDIA!", "SALVOU<br/>O DIA", "FOI<br/>POR<br/>POUCO", "SALVAMENTO<br/>HEROICO", "GRAÇAS<br/>A HADES"],
+        selfishText: ["DIABÓLICO", "DEMÔNIO<br/>ZINHO!", "FURTIVO!", "ESPERO<br/>QUE<br/>ESTEJA FELIZ", "DEMONÍACO", "SE DEU BEM", "DIABÓLICO", "INFERNAL", "RETORCIDO", "DIABO ESPERTO", "NINGUÉM VIU", "A QUE<br/>CUSTO?"],
+        cancelerText: ["HERÓI DA<br/>FAMÍLIA", "É ASSIM<br/>QUE SE FAZ!", "ESSA É<br/>A SUA<br/>CASA", "ORDEM<br/>RESTAURADA", "DIVERSÃO<br/>CANCELADA", "ALEGRIA<br/>EVITADA", "REGRA<br/>É<br/>REGRA", "VOCÊ<br/>É A LEI", "KAPOW!"],
+        successText: ["BEM<br/>FEITO", "VOCÊ<br/>CONSEGUE", "BOM<br/>TRABALHO", "ÓTIMO<br/>TRABALHO", "MUITO<br/>BEM", "DEMAIS", "BOA,<br/>VOCÊ", "LINDO", "VOCÊ<br/>FEZ", "ESTUPENDO", "VAI<br/>BEM", "MUITO<br/>BOM", "MAGNÍFICO", "CONTINUE<br/>ASSIM", "MUITO BEM<br/>FEITO", "BONS<br/>MOVIMENTOS", "CARAMBA,<br/>SIM", "NADA<br/>MAU", "DECEEENTE", "BRAVO"],
+        storyText: ["UAU!", "SANTO<br/>DIABO", "MUITOS<br/>PONTOS", "TREMENDO", "QUE LEGAL", "TRIUNFO<br/>ENORME", "MARAVILHOSO", "PICANTE", "DING<br/>DING", "SIM,<br/>POR FAVOR", "PONTO DA<br/>TRAMA"],
         messages: {
-            EAT_BUGS: "¡Rico!<br/>¡Mastica más!",
-            POSE_FOR_PIC: "¡Adorable!<br/>¡Sigue así!",
-            SHOW_BELLY: "¡Qué pancita!<br/>¡Otro panzazo!",
-            SHOW_CLAWS: "¡Genial!<br/>¡Sigue sosteniendo!",
-            FIGHT_VACUUM: "¡Bien!<br/>¡Sigue luchando!",
-            DESTROY_LITTER: "¡Buen desorden!<br/>¡Otra vez!",
-            LAY_ON_LAPTOP: "¡Genial!<br/>¡Quédate<br/>ahí!",
-            VOMIT: "¡Ya casi!<br/>¡Sigue vomitando!",
-            DART_OUT: "¡Astuto!<br/>¡Otra vez!",
-            SCRATCH_CHAIR: "¡Genial!<br/>¡Rasguña otra vez!",
-            KNOCK_ITEMS: "¡Bien!<br/>¡Sigue<br/>golpeando!",
-            PAW_WATER: "¡Refrescante!<br/>¡Otra vez!",
-            SHOW_BELLY_TRAP: "¡Qué pancita!<br/>¡Otro panzazo!"
+            EAT_BUGS: "Delícia!<br/>Mastigue mais!",
+            POSE_FOR_PIC: "Fofo!<br/>Continue assim!",
+            SHOW_BELLY: "Que barriguinha!<br/>Mais uma!",
+            SHOW_CLAWS: "Demais!<br/>Continue segurando!",
+            FIGHT_VACUUM: "Boa!<br/>Continue lutando!",
+            DESTROY_LITTER: "Que bagunça!<br/>De novo!",
+            LAY_ON_LAPTOP: "Demais!<br/>Fique<br/>aí!",
+            VOMIT: "Quase lá!<br/>Continue vomitando!",
+            DART_OUT: "Esperto!<br/>De novo!",
+            SCRATCH_CHAIR: "Demais!<br/>Arranhe de novo!",
+            KNOCK_ITEMS: "Boa!<br/>Continue<br/>derrubando!",
+            PAW_WATER: "Refrescante!<br/>De novo!",
+            SHOW_BELLY_TRAP: "Que barriguinha!<br/>Mais uma!"
         },
         bindings: {
             ":el": {
@@ -21790,7 +21790,7 @@ const wR = je.View.extend({
         }
     }),
     MR = `<div class="clamp">
-    <p class="info">Esta tarea no puede comenzar sin ayudantes. Grítale a tu familia para que se una a ti.</br>O puedes abandonar esta tarea tocando la X.</p>
+    <p class="info">Esta tarefa não pode começar sem ajudantes. Grite para a sua família entrar com você.</br>Ou você pode abandonar esta tarefa tocando no X.</p>
 </div>
 <button class="leave"></button>
 <div class="instructions-container">
@@ -21834,10 +21834,10 @@ const wR = je.View.extend({
     }),
     IR = `<div class="scrollable">
     <div class="clamp">
-        <div class="info">Esta tarea no puede comenzar hasta que todos estén aquí.</div>
+        <div class="info">Esta tarefa não pode começar até que todos estejam aqui.</div>
         <div class="waiting">Esperando a:</div>
         <div class="players"></div>
-        <div class="info">¡Culpa a estos miembros de la familia para que se unan!</div>
+        <div class="info">Culpe estes membros da família para eles entrarem!</div>
     </div>
 </div>
 <button class="leave"></button>
@@ -21891,7 +21891,7 @@ const wR = je.View.extend({
             })
         }
     }),
-    UR = `<p>¡LA CASA ESTÁ EN LLAMAS!</p>
+    UR = `<p>A CASA ESTÁ PEGANDO FOGO!</p>
 <div class="starter"></div>
 <div class="fixer"></div>`,
     FR = je.View.extend({
@@ -21902,13 +21902,13 @@ const wR = je.View.extend({
             ".starter": {
                 observe: "playerThatCausedEmergency",
                 onGet(t) {
-                    return t ? `La acción egoísta de ${t.name} lo causó` : "BUG: NINGÚN JUGADOR CAUSÓ ESTO, ¿POR QUÉ?"
+                    return t ? `A ação egoísta de ${t.name} causou isso` : "BUG: NENHUM JOGADOR CAUSOU ISSO, POR QUÊ?"
                 }
             },
             ".fixer": {
                 observe: "captain",
                 onGet(t) {
-                    return `${t.name} tiene que arreglarlo`
+                    return `${t.name} precisa consertar`
                 }
             }
         },
@@ -23944,119 +23944,119 @@ const Jy = {
             tapsRequired: 25,
             waitInMs: 450,
             scene: "AudienceSpawnEatBugs",
-            successTitle: "¡Qué útil!",
-            successText: "Te mereces un delicioso manjar"
+            successTitle: "Que útil!",
+            successText: "Você merece uma comidinha deliciosa"
         },
         POSE_FOR_PIC: {
             state: "HoldMechanic",
             durationInMs: 1e4,
             scene: "AudienceSpawnPoseForPic",
-            successTitle: "¡Qué tierno!",
-            successText: "Alguien tiene que publicar estas fotos"
+            successTitle: "Que fofo!",
+            successText: "Alguém precisa postar essas fotos"
         },
         SHOW_BELLY: {
             state: "RotateMechanic",
             direction: "CLOCKWISE",
             rotationsInDeg: 9e3,
             scene: "AudienceSpawnShowBelly",
-            successTitle: "¡Qué esponjoso!",
-            successText: "Te ganaste un buen masaje en la barriga"
+            successTitle: "Que fofinho!",
+            successText: "Você ganhou uma boa coçada na barriga"
         },
         SHOW_CLAWS: {
             state: "HoldMechanic",
             durationInMs: 1e4,
             scene: "AudienceSpawnShowClaws",
-            successTitle: "¡Qué paciente!",
-            successText: "Ahora la familia puede cortarte las garras"
+            successTitle: "Que paciente!",
+            successText: "Agora a família pode cortar as suas garras"
         },
         FIGHT_VACUUM: {
             state: "TapResultingMechanic",
             tapsRequired: 25,
             waitInMs: 450,
             scene: "AudienceSpawnFightVacuum",
-            successTitle: "¡Rompiste la aspiradora!",
-            successText: "Ahora alguien tiene que arreglarla"
+            successTitle: "Você quebrou o aspirador!",
+            successText: "Agora alguém precisa consertar"
         },
         DESTROY_LITTER: {
             state: "TapResultingMechanic",
             tapsRequired: 35,
             waitInMs: 250,
             scene: "AudienceSpawnDestroyLitter",
-            successTitle: "¡Qué desastre!",
-            successText: "Ahora alguien tiene que barrerlo"
+            successTitle: "Que desastre!",
+            successText: "Agora alguém precisa varrer"
         },
         LAY_ON_LAPTOP: {
             state: "HoldMechanic",
             durationInMs: 1e4,
             scene: "AudienceSpawnLayOnLaptop",
-            successTitle: "¡Reclamaste la computadora portátil!",
-            successText: "Se necesitará un fuerte empujón para moverte"
+            successTitle: "Você tomou conta do notebook!",
+            successText: "Vai precisar de um empurrão e tanto para te tirar daí"
         },
         VOMIT: {
             state: "TapResultingMechanic",
             tapsRequired: 35,
             waitInMs: 250,
             scene: "AudienceSpawnVomit",
-            successTitle: "¡Vomitaste!",
-            successText: "Ahora alguien tiene que limpiarlo"
+            successTitle: "Você vomitou!",
+            successText: "Agora alguém precisa limpar"
         },
         DART_OUT: {
             state: "TapResultingMechanic",
             tapsRequired: 35,
             waitInMs: 250,
             scene: "AudienceSpawnDartOut",
-            successTitle: "¡Escapaste!",
-            successText: "Ahora la familia tiene que encontrarte"
+            successTitle: "Você escapou!",
+            successText: "Agora a família precisa te encontrar"
         },
         SCRATCH_CHAIR: {
             state: "TapResultingMechanic",
             tapsRequired: 35,
             waitInMs: 250,
             scene: "AudienceSpawnScratchChair",
-            successTitle: "¡Silla arruinada!",
-            successText: "Alguien definitivamente te va a regañar por esto"
+            successTitle: "Cadeira arruinada!",
+            successText: "Com certeza alguém vai te dar bronca por isso"
         },
         KNOCK_ITEMS: {
             state: "TapResultingMechanic",
             tapsRequired: 35,
             waitInMs: 250,
             scene: "AudienceSpawnKnockItems",
-            successTitle: "¡Le mostraste a esa cosa quién manda!",
-            successText: "Ahora alguien tiene que levantar tu desorden"
+            successTitle: "Você mostrou pra essa coisa quem manda!",
+            successText: "Agora alguém precisa arrumar a sua bagunça"
         },
         PAW_WATER: {
             state: "HoldMechanic",
             durationInMs: 1e4,
             scene: "AudienceSpawnPawWater",
-            successTitle: "¡Es tu agua ahora!",
-            successText: "Alguien tiene que llenar un vaso nuevo si quiere el suyo"
+            successTitle: "Agora a água é sua!",
+            successText: "Alguém precisa encher um copo novo se quiser o dele"
         },
         SHOW_BELLY_TRAP: {
             state: "RotateMechanic",
             direction: "CLOCKWISE",
             rotationsInDeg: 9e3,
             scene: "AudienceSpawnShowBelly",
-            successTitle: "¡Tu trampa está puesta!",
-            successText: "Cuando la familia intente acariciarte, recibirán un rasguño sorpresa"
+            successTitle: "Sua armadilha está armada!",
+            successText: "Quando a família tentar te fazer carinho, vai levar um arranhão surpresa"
         }
     },
     JD = {
         ADULT: {
             state: "ScrubMechanic",
-            instructions: "Quéjate de <NAME> por ser egoísta",
+            instructions: "Reclame de <NAME> por ser egoísta",
             distance: "LONG",
             scene: "CancelerAdult"
         },
         TEEN: {
             state: "RotateMechanic",
-            instructions: "Fija la mirada en <NAME> para hacerlo sentir mal",
+            instructions: "Encare <NAME> até a pessoa se sentir mal",
             direction: "CLOCKWISE",
             rotationsInDeg: 6480,
             scene: "CancelerTeen"
         },
         CHILD: {
             state: "TapResultingMechanic",
-            instructions: "Haz un berrinche porque <NAME> está siendo egoísta",
+            instructions: "Faça birra porque <NAME> está sendo egoísta",
             tapsRequired: 20,
             waitInMs: 250,
             scene: "CancelerChild"
@@ -24098,7 +24098,7 @@ const Jy = {
         className: "audience-success",
         template: ke.template(ZD),
         model: new ze.Model,
-        waitingText: ["Esperando a<br/>la siguiente<br/>oprrrtunidad", "Tomando una pequeña<br/>siesta gatuna", "Nada que hacer<br/>de miaumento", "La maldad<br/>está en una<br/>patausa temporal", "Esperando un<br/>momento gatuno", "Más tareas<br/>están a<br/>un bigote de llegar"],
+        waitingText: ["Esperando a<br/>próxima<br/>oprrrtunidade", "Tirando uma<br/>soneca<br/>de gato", "Nada para fazer<br/>no miaumento", "A maldade<br/>está numa<br/>patapausa<br/>temporária", "Esperando um<br/>momento de gato", "Mais tarefas<br/>estão a<br/>um bigode<br/>de chegar"],
         bindings: {
             ".waiting": {
                 observe: "waitingText",
@@ -24149,8 +24149,8 @@ const Jy = {
             }, 5);
             const t = this.model.get("taskResult"),
                 e = Jy[t.id] || {
-                    successTitle: "¡Lo hiciste!",
-                    successText: "Ahora la familia tiene que lidiar con tus travesuras."
+                    successTitle: "Você conseguiu!",
+                    successText: "Agora a família precisa lidar com as suas travessuras."
                 };
             this.model.set({
                 waitingText: ke.sample(this.waitingText),
@@ -24160,7 +24160,7 @@ const Jy = {
         }
     }),
     $D = `
-<p class="prompt">El desafío de esta semana</p>
+<p class="prompt">O desafio desta semana</p>
 <div class="stone-panel">
     <div class="grade"></div>
     <p class="title title-outline"></p>
@@ -24271,7 +24271,7 @@ const Jy = {
         <div id="characters" class="charactersContainer"></div>
     </div>
     <div id="artifactId" class="artifactContainer text">
-        <a id="artifactLink" aria-label="Visitar la galería" class="artifactLink" target="_blank">
+        <a id="artifactLink" aria-label="Visitar a galeria" class="artifactLink" target="_blank">
             <button id="artifactButton" class="artifactButton"></button>
         </a>
     </div>
@@ -24374,341 +24374,341 @@ const Jy = {
 </div>
 <div class="phonebook">
     <div class="listings">
-        <h2>La agenda de la ciudad</h2>
+        <h2>A agenda da cidade</h2>
         <h3>A</h3>
+        <dl class="listing"><dt>A Fonte de Chili</dt><dd>789-0001</dd></dl>
         <dl class="listing"><dt>Abram Vorman</dt><dd>791-9666</dd></dl>
-        <dl class="listing"><dt>Actúa como si hubieras estado: escuela de teatro</dt><dd>979-5678</dd></dl>
-        <dl class="listing"><dt>Administración Nacional de Aeronáutica y el Espacio (NASA)</dt><dd>567-5642</dd></dl>
-        <dl class="listing"><dt>Agatha Taud</dt><dd>718-6543</dd></dl>
-        <dl class="listing"><dt>Agente Especial Vecino Normal</dt><dd>272-4422</dd></dl>
-        <dl class="listing"><dt>Agnes Culargo</dt><dd>666-9898</dd></dl>
-        <dl class="listing"><dt>Ahorros y préstamos Fortaleza Inversa</dt><dd>333-9988</dd></dl>
-        <dl class="listing"><dt>Aileen Charlatana</dt><dd>431-9426</dd></dl>
-        <dl class="listing"><dt>Al Hilo de lo Imposible</dt><dd>935-5511</dd></dl>
-        <dl class="listing"><dt>Alejandra Chocopasas</dt><dd>929-1066</dd></dl>
-        <dl class="listing"><dt>Alfombrillas de baño veganas de Jen</dt><dd>469-5599</dd></dl>
-        <dl class="listing"><dt>Almacén Escombros del Porche</dt><dd>444-5389</dd></dl>
-        <dl class="listing"><dt>Amelia Fundezorrería</dt><dd>606-5678</dd></dl>
-        <dl class="listing"><dt>Ana y la casa de sus llaves</dt><dd>981-2681</dd></dl>
-        <dl class="listing"><dt>Antón Tinn</dt><dd>222-2288</dd></dl>
-        <dl class="listing"><dt>Armando Quijote</dt><dd>543-3421</dd></dl>
-        <dl class="listing"><dt>Arturo Cliqueador</dt><dd>266-6789</dd></dl>
-        <dl class="listing"><dt>Ashok Kumaravilla</dt><dd>310-1983</dd></dl>
+        <dl class="listing"><dt>Administração Nacional da Aeronáutica e do Espaço</dt><dd>567-5642</dd></dl>
+        <dl class="listing"><dt>Adrian Goof</dt><dd>222-2288</dd></dl>
+        <dl class="listing"><dt>Agatha Coffin</dt><dd>718-6543</dd></dl>
+        <dl class="listing"><dt>Agência de Viagens Fuga Rápida</dt><dd>693-3399</dd></dl>
+        <dl class="listing"><dt>Agência dos Correios Alfredo J. Caronte</dt><dd>642-3217</dd></dl>
+        <dl class="listing"><dt>Agência dos Correios em Memória de Zippy Zip</dt><dd>987-6551</dd></dl>
+        <dl class="listing"><dt>Agnes Longbottom</dt><dd>666-9898</dd></dl>
+        <dl class="listing"><dt>Aileen Twaddle</dt><dd>431-9426</dd></dl>
+        <dl class="listing"><dt>Ajay Gilderoy, MD</dt><dd>537-6976</dd></dl>
+        <dl class="listing"><dt>Alejandra Raisinette</dt><dd>929-1066</dd></dl>
+        <dl class="listing"><dt>Amelia Smelting-Foxery</dt><dd>606-5678</dd></dl>
+        <dl class="listing"><dt>Armando Quixote</dt><dd>543-3421</dd></dl>
+        <dl class="listing"><dt>Armazém de Entulho de Varanda</dt><dd>444-5389</dd></dl>
+        <dl class="listing"><dt>Artie Clickman</dt><dd>266-6789</dd></dl>
+        <dl class="listing"><dt>Ashok Kumarvelous</dt><dd>310-1983</dd></dl>
+        <dl class="listing"><dt>Asilo Acres Sinistros</dt><dd>527-5550</dd></dl>
         <dl class="listing"><dt>Aspen Fantismo</dt><dd>210-2223</dd></dl>
-        <dl class="listing"><dt>Asuntos infernales</dt><dd>722-1333</dd></dl>
-        <dl class="listing"><dt>Automóviles de un solo uso de Bob Robson</dt><dd>789-5432</dd></dl>
-        <dl class="listing"><dt>Autos (un poco) Robados</dt><dd>992-0005</dd></dl>
-        <dl class="listing"><dt>Autos inestables Melodía Achispada</dt><dd>456-6229</dd></dl>
-        <dl class="listing"><dt>Autos Superfluos Rob Camitti</dt><dd>367-7154</dd></dl>
-        <dl class="listing"><dt>Ayuntamiento</dt><dd>987-6543</dd></dl>
+        <dl class="listing"><dt>Assuntos Infernais</dt><dd>722-1333</dd></dl>
+        <dl class="listing"><dt>Ateliê de Velas Cuide da Sua Cera</dt><dd>712-8889</dd></dl>
+        <dl class="listing"><dt>Aulas de Canto Cuidado, Coral</dt><dd>376-4440</dd></dl>
+        <dl class="listing"><dt>Aulas de Piano em Conta do Fergunson</dt><dd>444-0123</dd></dl>
+        <dl class="listing"><dt>Aulas de Trompete da Brenda Metaleira</dt><dd>363-5678</dd></dl>
+        <dl class="listing"><dt>Aulas de Violão Instinto Baixo</dt><dd>456-6229</dd></dl>
+        <dl class="listing"><dt>Aunt Flemm</dt><dd>881-5432</dd></dl>
+        <dl class="listing"><dt>Aunt Hecuba</dt><dd>210-5999</dd></dl>
+        <dl class="listing"><dt>Autos Cambaleantes do Tipsy Tune</dt><dd>456-6229</dd></dl>
+        <dl class="listing"><dt>Autos Descartáveis do Bob Robson</dt><dd>789-5432</dd></dl>
         <h3>B</h3>
-        <dl class="listing"><dt>Bacalao Descongelado</dt><dd>277-2227</dd></dl>
-        <dl class="listing"><dt>Banco del Río</dt><dd>274-7722</dd></dl>
-        <dl class="listing"><dt>Bebidas de Parayeva para llevar</dt><dd>333-0777</dd></dl>
+        <dl class="listing"><dt>Bacalhau Já Descongelado e Desossado do Stad</dt><dd>277-2227</dd></dl>
+        <dl class="listing"><dt>Banco das Margens</dt><dd>274-7722</dd></dl>
+        <dl class="listing"><dt>Barbeie-se</dt><dd>981-2681</dd></dl>
+        <dl class="listing"><dt>Beijos de Pistache do Kiss Pista</dt><dd>959-3456</dd></dl>
+        <dl class="listing"><dt>Bem-vindo a Lanlândia</dt><dd>935-5511</dd></dl>
         <dl class="listing"><dt>Ben Jacobs</dt><dd>210-7822</dd></dl>
-        <dl class="listing"><dt>Bencina & Sushi</dt><dd>565-4443</dd></dl>
-        <dl class="listing"><dt>Bernardo Fabuloso</dt><dd>973-5040</dd></dl>
-        <dl class="listing"><dt>Bicicleta Sinamigos</dt><dd>464-8769</dd></dl>
-        <dl class="listing"><dt>Bobo’s: hogar de los kebabs arrojados</dt><dd>987-8484</dd></dl>
-        <dl class="listing"><dt>Bodega de Pasas Antiguas</dt><dd>234-3444</dd></dl>
-        <dl class="listing"><dt>Bodega Sarcástica</dt><dd>738-1234</dd></dl>
-        <dl class="listing"><dt>Bolígrafos y Taquígrafos</dt><dd>949-5454</dd></dl>
-        <dl class="listing"><dt>Bonifacio Cheebles</dt><dd>738-4666</dd></dl>
+        <dl class="listing"><dt>Berdie Fabble</dt><dd>973-5040</dd></dl>
+        <dl class="listing"><dt>Bike Milder</dt><dd>464-8769</dd></dl>
+        <dl class="listing"><dt>Bobo's: A Casa do Kebab Arremessado</dt><dd>987-8484</dd></dl>
+        <dl class="listing"><dt>Bolinhas de Melão</dt><dd>682-0000</dd></dl>
+        <dl class="listing"><dt>Bolo e Carregado</dt><dd>666-2345</dd></dl>
+        <dl class="listing"><dt>Boniface Cheebles</dt><dd>738-4666</dd></dl>
         <dl class="listing"><dt>Bonk Crockley</dt><dd>495-0123</dd></dl>
         <dl class="listing"><dt>Brenda Yanluo</dt><dd>571-5550</dd></dl>
-        <dl class="listing"><dt>Buffet por libra</dt><dd>678-4444</dd></dl>
-        <dl class="listing"><dt>Buffet vegano Intestino Feliz</dt><dd>765-5049</dd></dl>
+        <dl class="listing"><dt>Brinquedos Somos Nós</dt><dd>502-5678</dd></dl>
+        <dl class="listing"><dt>Bud Needletoes</dt><dd>432-0666</dd></dl>
+        <dl class="listing"><dt>Buffet a Quilo</dt><dd>678-4444</dd></dl>
+        <dl class="listing"><dt>Buffet Vegano Intestino Feliz</dt><dd>765-5049</dd></dl>
+        <dl class="listing"><dt>Burpie Hale</dt><dd>366-8934</dd></dl>
         <h3>C</h3>
-        <dl class="listing"><dt>Calendarios Caducados</dt><dd>242-3636</dd></dl>
-        <dl class="listing"><dt>Calgaria Carnadas</dt><dd>444-1234</dd></dl>
-        <dl class="listing"><dt>Calidad Magnífica Servicio Aceptable Philip el Místico</dt><dd>730-7774</dd></dl>
-        <dl class="listing"><dt>Cambia Oro (por semillas)</dt><dd>444-3894</dd></dl>
-        <dl class="listing"><dt>Camionetas de Cameron CamCam</dt><dd>293-5971</dd></dl>
-        <dl class="listing"><dt>Campos pequeños de liga pequeña</dt><dd>234-3333</dd></dl>
-        <dl class="listing"><dt>Canal de Enemigos Psíquicos</dt><dd>678-3131</dd></dl>
-        <dl class="listing"><dt>Capi-Tulo-Uno</dt><dd>543-2220</dd></dl>
-        <dl class="listing"><dt>Captura y Secuestro de Roedores S.A.</dt><dd>904-8444</dd></dl>
-        <dl class="listing"><dt>Caquitas Chiclitas</dt><dd>345-9933</dd></dl>
-        <dl class="listing"><dt>Cargado y Cenado</dt><dd>666-2345</dd></dl>
-        <dl class="listing"><dt>Carl Charlatán</dt><dd>938-8765</dd></dl>
-        <dl class="listing"><dt>Carmela Tosrronca</dt><dd>328-5184</dd></dl>
-        <dl class="listing"><dt>Carnaval Wilson</dt><dd>503-9666</dd></dl>
-        <dl class="listing"><dt>Casa de retiro Acres Inquietantes</dt><dd>527-5550</dd></dl>
-        <dl class="listing"><dt>Casiel Serafín</dt><dd>706-3456</dd></dl>
-        <dl class="listing"><dt>Cecilia Equipaje</dt><dd>234-2130</dd></dl>
-        <dl class="listing"><dt>Centeno Veloz: El pan más rápido de la ciudad</dt><dd>323-0444</dd></dl>
-        <dl class="listing"><dt>Centro de actividades de Cloverton</dt><dd>321-8666</dd></dl>
-        <dl class="listing"><dt>Cestas de Petirrojos</dt><dd>969-3587</dd></dl>
+        <dl class="listing"><dt>Cabbage Thompson Jr.</dt><dd>414-6555</dd></dl>
+        <dl class="listing"><dt>Calças Cargo em Conta do Dumpy</dt><dd>567-1356</dd></dl>
+        <dl class="listing"><dt>Calgary Chumprints</dt><dd>444-1234</dd></dl>
+        <dl class="listing"><dt>Campos da Liga Mirim Pequeno Lorde</dt><dd>234-3333</dd></dl>
+        <dl class="listing"><dt>Canetas em 1 Hora PensCrafters</dt><dd>949-5454</dd></dl>
+        <dl class="listing"><dt>Captura e Arrebatamento de Roedores</dt><dd>904-8444</dd></dl>
+        <dl class="listing"><dt>Carmella Whoopingcough</dt><dd>328-5184</dd></dl>
+        <dl class="listing"><dt>Carnival Wilson</dt><dd>503-9666</dd></dl>
+        <dl class="listing"><dt>Carros Levemente Roubados</dt><dd>992-0005</dd></dl>
+        <dl class="listing"><dt>Carros Supérfluos do Rob Camitti</dt><dd>367-7154</dd></dl>
+        <dl class="listing"><dt>Casa & Jardim Pretensiosos</dt><dd>350-0123</dd></dl>
+        <dl class="listing"><dt>Casa das Chaves da Ana</dt><dd>981-2681</dd></dl>
+        <dl class="listing"><dt>Cassiel Seraph</dt><dd>706-3456</dd></dl>
+        <dl class="listing"><dt>Caverna das Economias</dt><dd>432-1554</dd></dl>
+        <dl class="listing"><dt>Cecelia Baggage</dt><dd>234-2130</dd></dl>
+        <dl class="listing"><dt>Centro Recreativo Cloverton</dt><dd>321-8666</dd></dl>
+        <dl class="listing"><dt>Cestas de Pintarroxos</dt><dd>969-3587</dd></dl>
+        <dl class="listing"><dt>Chaleiras da Zuzu</dt><dd>248-4949</dd></dl>
         <dl class="listing"><dt>Chase McClure</dt><dd>939-5552</dd></dl>
-        <dl class="listing"><dt>Chib Escupidor</dt><dd>222-2226</dd></dl>
-        <dl class="listing"><dt>Choza de las Costillas</dt><dd>259-1112</dd></dl>
-        <dl class="listing"><dt>Cine Asientos Rotos</dt><dd>567-8888</dd></dl>
-        <dl class="listing"><dt>Cines Pantalones de Lujo</dt><dd>389-1450</dd></dl>
-        <dl class="listing"><dt>Cintura adolescente</dt><dd>654-5063</dd></dl>
-        <dl class="listing"><dt>Circular de los Nueve Círculos</dt><dd>636-6688</dd></dl>
-        <dl class="listing"><dt>Ciro McAtrapadas</dt><dd>780-8436</dd></dl>
-        <dl class="listing"><dt>Cirque du Lune</dt><dd>595-4554</dd></dl>
-        <dl class="listing"><dt>Clases de canto Cuidado con el Coro</dt><dd>376-4440</dd></dl>
-        <dl class="listing"><dt>Clases de guitarra Bajo Instinto</dt><dd>456-6229</dd></dl>
+        <dl class="listing"><dt>Chatty Carl</dt><dd>938-8765</dd></dl>
+        <dl class="listing"><dt>Chib Spittleton</dt><dd>222-2226</dd></dl>
+        <dl class="listing"><dt>Churrascaria Costela Qualquer</dt><dd>259-1112</dd></dl>
+        <dl class="listing"><dt>Cinemas Calça Chique</dt><dd>389-1450</dd></dl>
+        <dl class="listing"><dt>Cinemas Poltrona Quebrada</dt><dd>567-8888</dd></dl>
+        <dl class="listing"><dt>Cintura Adolescente</dt><dd>654-5063</dd></dl>
+        <dl class="listing"><dt>Circo da Esquilo</dt><dd>595-4554</dd></dl>
         <dl class="listing"><dt>Cliff Cholera</dt><dd>319-6057</dd></dl>
-        <dl class="listing"><dt>Clora Beza</dt><dd>982-0222</dd></dl>
-        <dl class="listing"><dt>Club de la carne seca en liquidación</dt><dd>787-7740</dd></dl>
-        <dl class="listing"><dt>Cobarde Manzanatón</dt><dd>446-4949</dd></dl>
-        <dl class="listing"><dt>Coches deportivos Crisis de mediana edad</dt><dd>333-0777</dd></dl>
-        <dl class="listing"><dt>Comcórtate</dt><dd>981-2681</dd></dl>
-        <dl class="listing"><dt>Come y Compra</dt><dd>863-1010</dd></dl>
-        <dl class="listing"><dt>Comer y Lanzar</dt><dd>577-5432</dd></dl>
-        <dl class="listing"><dt>Contenedor de Contenidos</dt><dd>765-2222</dd></dl>
-        <dl class="listing"><dt>Control de animales</dt><dd>885-6663</dd></dl>
+        <dl class="listing"><dt>Clínica Walken</dt><dd>567-0007</dd></dl>
+        <dl class="listing"><dt>Clora Head</dt><dd>982-0222</dd></dl>
+        <dl class="listing"><dt>Clube do Charque de Carne em Promoção</dt><dd>787-7740</dd></dl>
+        <dl class="listing"><dt>Colheres Somos Nós</dt><dd>345-3355</dd></dl>
+        <dl class="listing"><dt>Compre e Coma</dt><dd>863-1010</dd></dl>
+        <dl class="listing"><dt>Compro Ouro e Sementes por Menos</dt><dd>444-3894</dd></dl>
+        <dl class="listing"><dt>Conserto Bem Razoável</dt><dd>465-2222</dd></dl>
+        <dl class="listing"><dt>Conserto de Cães e Gatos</dt><dd>439-0000</dd></dl>
+        <dl class="listing"><dt>Conserto Rápido de Aspiradores</dt><dd>471-3210</dd></dl>
+        <dl class="listing"><dt>Construtora Já Está Resolvido</dt><dd>876-8765</dd></dl>
+        <dl class="listing"><dt>Contentamento em Recipientes</dt><dd>765-2222</dd></dl>
+        <dl class="listing"><dt>Controle de Animais</dt><dd>885-6663</dd></dl>
+        <dl class="listing"><dt>Controle de Pragas Quase Sem Mortes</dt><dd>540-2288</dd></dl>
+        <dl class="listing"><dt>Cooperativa de Táxi Me Leve para Passear</dt><dd>565-1333</dd></dl>
+        <dl class="listing"><dt>Copos Para Viagem do Yosup</dt><dd>333-0777</dd></dl>
         <dl class="listing"><dt>Corduroy P. Munke</dt><dd>321-8593</dd></dl>
+        <dl class="listing"><dt>Corky Zigzag, MD</dt><dd>987-0123</dd></dl>
+        <dl class="listing"><dt>Corncob McBilge</dt><dd>917-4751</dd></dl>
+        <dl class="listing"><dt>Cornwallace Stickle</dt><dd>750-1234</dd></dl>
+        <dl class="listing"><dt>Coward Appleton</dt><dd>446-4949</dd></dl>
         <dl class="listing"><dt>Coyo Kaleido</dt><dd>672-6868</dd></dl>
         <dl class="listing"><dt>Craig Jacobs</dt><dd>719-0044</dd></dl>
-        <dl class="listing"><dt>Creación de velas con cera de abeja de Abe</dt><dd>712-8889</dd></dl>
-        <dl class="listing"><dt>Cremería Huesos Viejos</dt><dd>987-7079</dd></dl>
-        <dl class="listing"><dt>Crimp Barbudo</dt><dd>406-8068</dd></dl>
-        <dl class="listing"><dt>Cucharas Si-Me-Escucharas</dt><dd>345-3355</dd></dl>
-        <dl class="listing"><dt>Cuidado (decente) para gatitos</dt><dd>937-4999</dd></dl>
-        <dl class="listing"><dt>Cáscaras de Pistacho</dt><dd>959-3456</dd></dl>
+        <dl class="listing"><dt>Crimp Beardbody</dt><dd>406-8068</dd></dl>
+        <dl class="listing"><dt>Cuidados Decentes para Gatinhos</dt><dd>937-4999</dd></dl>
+        <dl class="listing"><dt>Cyrus McNabbers</dt><dd>780-8436</dd></dl>
         <h3>D</h3>
-        <dl class="listing"><dt>Dafne Irascible</dt><dd>409-2876</dd></dl>
-        <dl class="listing"><dt>Daredare Sí</dt><dd>845-9876</dd></dl>
-        <dl class="listing"><dt>Decoración del hogar La Tía Fantástica</dt><dd>345-7018</dd></dl>
-        <dl class="listing"><dt>Delila Hucksuck</dt><dd>765-8451</dd></dl>
-        <dl class="listing"><dt>Dellbert Mentas</dt><dd>999-5552</dd></dl>
-        <dl class="listing"><dt>Demos una vuelta: Compañía de Transportes</dt><dd>565-1333</dd></dl>
-        <dl class="listing"><dt>Dentista Jim James Jonatheux</dt><dd>678-8281</dd></dl>
-        <dl class="listing"><dt>Dentista Kevin Pullman</dt><dd>979-7575</dd></dl>
-        <dl class="listing"><dt>Dentista Viviana Rigurosa</dt><dd>210-2555</dd></dl>
-        <dl class="listing"><dt>Dentistas E. Roy Finley</dt><dd>965-8104</dd></dl>
-        <dl class="listing"><dt>Descenso en Kayak</dt><dd>949-1112</dd></dl>
+        <dl class="listing"><dt>Daphne Ornery</dt><dd>409-2876</dd></dl>
+        <dl class="listing"><dt>Daredare Si</dt><dd>845-9876</dd></dl>
+        <dl class="listing"><dt>Decoração da Tia Cheia de Frescura</dt><dd>345-7018</dd></dl>
+        <dl class="listing"><dt>Dedetizadora Tchau-Tchau, Bichinhos</dt><dd>502-4242</dd></dl>
+        <dl class="listing"><dt>Delilah Hucksuckle</dt><dd>765-8451</dd></dl>
+        <dl class="listing"><dt>Dellbert Mints</dt><dd>999-5552</dd></dl>
+        <dl class="listing"><dt>Depósito de Halloween o Ano Todo</dt><dd>326-6190</dd></dl>
+        <dl class="listing"><dt>Diabrete Chique</dt><dd>444-7722</dd></dl>
+        <dl class="listing"><dt>Disque-Vidente da Madame Henriqueta</dt><dd>948-6565</dd></dl>
         <dl class="listing"><dt>DJ Mixmaster Max Mustermann</dt><dd>750-1116</dd></dl>
-        <dl class="listing"><dt>Dr. Ajay Gilderoy</dt><dd>537-6976</dd></dl>
-        <dl class="listing"><dt>Dr. Corky Zigzag</dt><dd>987-0123</dd></dl>
-        <dl class="listing"><dt>Dr. Frank Esponja</dt><dd>923-0001</dd></dl>
-        <dl class="listing"><dt>Dr. Zhang Pérez</dt><dd>841-6804</dd></dl>
+        <dl class="listing"><dt>Dr. Miauski, Veterinário</dt><dd>432-7069</dd></dl>
         <h3>E</h3>
-        <dl class="listing"><dt>Edith Cesta de Mimbre</dt><dd>898-2525</dd></dl>
-        <dl class="listing"><dt>El Abrevadero de Mantequilla</dt><dd>965-0000</dd></dl>
-        <dl class="listing"><dt>El Chalet de los Chalecos</dt><dd>787-1111</dd></dl>
-        <dl class="listing"><dt>El Coche Escorchado</dt><dd>320-3339</dd></dl>
-        <dl class="listing"><dt>El Granero del Tocino</dt><dd>567-6789</dd></dl>
-        <dl class="listing"><dt>El Louvre de los Palitos de Helado</dt><dd>626-6818</dd></dl>
-        <dl class="listing"><dt>El Lugar del Cartílago</dt><dd>939-1234</dd></dl>
-        <dl class="listing"><dt>El Mascoterinario</dt><dd>654-5555</dd></dl>
-        <dl class="listing"><dt>El Museo de los Banquillos</dt><dd>228-8909</dd></dl>
-        <dl class="listing"><dt>El Museo de “Arte”</dt><dd>910-5959</dd></dl>
-        <dl class="listing"><dt>El Museo Internacional de Perritos de Maíz</dt><dd>423-7676</dd></dl>
-        <dl class="listing"><dt>El Planetario de los Simios</dt><dd>567-7000</dd></dl>
-        <dl class="listing"><dt>El Tenedor Grasiento</dt><dd>262-5757</dd></dl>
+        <dl class="listing"><dt>E.Roy Finley, DDS</dt><dd>965-8104</dd></dl>
+        <dl class="listing"><dt>Edith Wickerbasket</dt><dd>898-2525</dd></dl>
         <dl class="listing"><dt>Elfrieda Mulberry</dt><dd>679-6870</dd></dl>
-        <dl class="listing"><dt>Eliminación de plagas (mayoritariamente) sin muerte</dt><dd>540-2288</dd></dl>
-        <dl class="listing"><dt>Emmanuel Morris</dt><dd>876-2220</dd></dl>
-        <dl class="listing"><dt>Enrique Panqueque</dt><dd>237-9000</dd></dl>
-        <dl class="listing"><dt>Eructitos Sanos</dt><dd>366-8934</dd></dl>
-        <dl class="listing"><dt>Escapada Rápida: Agencia de Viajes</dt><dd>693-3399</dd></dl>
-        <dl class="listing"><dt>Estación de trenes Aster Roth</dt><dd>987-3000</dd></dl>
-        <dl class="listing"><dt>Estanque Grandes Serpientes</dt><dd>252-2345</dd></dl>
-        <dl class="listing"><dt>Estudio de baile de Donna Chaffington</dt><dd>737-9876</dd></dl>
-        <dl class="listing"><dt>Estudios Omnipresentes</dt><dd>379-1444</dd></dl>
-        <dl class="listing"><dt>Exequiel Plumacaballo</dt><dd>543-4040</dd></dl>
-        <dl class="listing"><dt>Exterminadores A-di-os-Bichos</dt><dd>502-4242</dd></dl>
+        <dl class="listing"><dt>Emmaline Morris</dt><dd>876-2220</dd></dl>
+        <dl class="listing"><dt>Escola de Teatro Aja Como Se Já Estivesse Lá</dt><dd>979-5678</dd></dl>
+        <dl class="listing"><dt>Esportivos da Crise de Meia-Idade</dt><dd>333-0777</dd></dl>
+        <dl class="listing"><dt>Estação de Trem Aster Roth</dt><dd>987-3000</dd></dl>
+        <dl class="listing"><dt>Estoque de Sal e/ou Açúcar Mal Etiquetado</dt><dd>838-4422</dd></dl>
+        <dl class="listing"><dt>Estúdio de Dança da Donna Chaffington</dt><dd>737-9876</dd></dl>
+        <dl class="listing"><dt>Estúdios Onipresentes</dt><dd>379-1444</dd></dl>
+        <dl class="listing"><dt>Ezekiel Horsefeather</dt><dd>543-4040</dd></dl>
         <h3>F</h3>
-        <dl class="listing"><dt>Familia Infierno</dt><dd>552-9481</dd></dl>
-        <dl class="listing"><dt>Farmacia Ayuda Fina</dt><dd>795-5678</dd></dl>
-        <dl class="listing"><dt>Farmacia Por Detrás del Mostrador</dt><dd>637-3210</dd></dl>
+        <dl class="listing"><dt>Família Diabo</dt><dd>552-9481</dd></dl>
+        <dl class="listing"><dt>Farmácia Ajuda Boa</dt><dd>795-5678</dd></dl>
+        <dl class="listing"><dt>Farmácia Por Debaixo do Balcão</dt><dd>637-3210</dd></dl>
         <dl class="listing"><dt>Fedora Jenkins</dt><dd>317-9933</dd></dl>
-        <dl class="listing"><dt>Feliz Manipulación de Jamones</dt><dd>504-1333</dd></dl>
         <dl class="listing"><dt>Ferd Parkington</dt><dd>424-3076</dd></dl>
+        <dl class="listing"><dt>Financeira Fortaleza Investinal</dt><dd>333-9988</dd></dl>
         <dl class="listing"><dt>Flint Pemples</dt><dd>545-6543</dd></dl>
-        <dl class="listing"><dt>Florencio Culossé</dt><dd>321-3737</dd></dl>
-        <dl class="listing"><dt>Forrest Boquita</dt><dd>543-4321</dd></dl>
-        <dl class="listing"><dt>Fulano de Hierba Alta</dt><dd>678-6666</dd></dl>
+        <dl class="listing"><dt>Florence Butt</dt><dd>321-3737</dd></dl>
+        <dl class="listing"><dt>Folheto dos Nove Círculos</dt><dd>636-6688</dd></dl>
+        <dl class="listing"><dt>Forrest Smallmouth</dt><dd>543-4321</dd></dl>
+        <dl class="listing"><dt>Frango 4 Vc</dt><dd>678-8881</dd></dl>
+        <dl class="listing"><dt>Frank Spongeman, MD</dt><dd>923-0001</dd></dl>
+        <dl class="listing"><dt>Frutos do Mar Coral Jr.</dt><dd>712-1234</dd></dl>
+        <dl class="listing"><dt>Fulano de Tallgrass</dt><dd>678-6666</dd></dl>
         <h3>G</h3>
-        <dl class="listing"><dt>Gabriel Flordepedito</dt><dd>375-4539</dd></dl>
+        <dl class="listing"><dt>Gabriel Tootlebloom</dt><dd>375-4539</dd></dl>
         <dl class="listing"><dt>Gale Tiddlywinks</dt><dd>310-9876</dd></dl>
         <dl class="listing"><dt>Garland McRae</dt><dd>696-4449</dd></dl>
         <dl class="listing"><dt>Gary Tengu</dt><dd>456-4444</dd></dl>
-        <dl class="listing"><dt>Gemas ligeramente corruptas de Emily</dt><dd>777-0999</dd></dl>
-        <dl class="listing"><dt>Gertrudis Sureña</dt><dd>765-7744</dd></dl>
+        <dl class="listing"><dt>Gemas Levemente Corrompidas da Emily</dt><dd>777-0999</dd></dl>
+        <dl class="listing"><dt>Gertrude Dixie</dt><dd>765-7744</dd></dl>
         <dl class="listing"><dt>Gijs F Unas III</dt><dd>730-5749</dd></dl>
-        <dl class="listing"><dt>Ginny San Porras</dt><dd>777-0999</dd></dl>
+        <dl class="listing"><dt>Ginny St. Porridge</dt><dd>777-0999</dd></dl>
         <dl class="listing"><dt>Gnute Ipswitch</dt><dd>210-9292</dd></dl>
-        <dl class="listing"><dt>Gortnoy Maicito</dt><dd>486-3788</dd></dl>
+        <dl class="listing"><dt>Gortnoy Cornmedley</dt><dd>486-3788</dd></dl>
         <dl class="listing"><dt>Gretta Grisspiddler</dt><dd>323-0444</dd></dl>
-        <dl class="listing"><dt>Guantes Zurdos sin emparejar</dt><dd>567-4445</dd></dl>
-        <dl class="listing"><dt>Guía del adicto a la TV</dt><dd>338-5544</dd></dl>
+        <dl class="listing"><dt>Guia do Viciado em TV</dt><dd>338-5544</dd></dl>
         <h3>H</h3>
         <dl class="listing"><dt>Halley Jacobs</dt><dd>598-0404</dd></dl>
-        <dl class="listing"><dt>Harvey Nueces</dt><dd>627-9238</dd></dl>
-        <dl class="listing"><dt>Hiedra Tronadora</dt><dd>565-2226</dd></dl>
-        <dl class="listing"><dt>Holly T. Pequeña</dt><dd>931-2929</dd></dl>
-        <dl class="listing"><dt>Horacio Zoquete</dt><dd>213-6363</dd></dl>
+        <dl class="listing"><dt>Happy Hamsmanning</dt><dd>504-1333</dd></dl>
+        <dl class="listing"><dt>Harvey Nutts</dt><dd>627-9238</dd></dl>
+        <dl class="listing"><dt>Heck Pancake</dt><dd>237-9000</dd></dl>
+        <dl class="listing"><dt>Holly T. Small</dt><dd>931-2929</dd></dl>
+        <dl class="listing"><dt>Horace Oaf</dt><dd>213-6363</dd></dl>
+        <dl class="listing"><dt>Hortifrúti Levemente Usado</dt><dd>743-3535</dd></dl>
         <h3>I</h3>
-        <dl class="listing"><dt>Ignacio Incendiario</dt><dd>525-6008</dd></dl>
-        <dl class="listing"><dt>Isaac Jefcots</dt><dd>636-3333</dd></dl>
+        <dl class="listing"><dt>Ignacio Firestarter</dt><dd>525-6008</dd></dl>
+        <dl class="listing"><dt>Ioga e Isca do Dudu</dt><dd>432-8222</dd></dl>
+        <dl class="listing"><dt>Ioiôs do Jos Joskens</dt><dd>987-1111</dd></dl>
+        <dl class="listing"><dt>Isaac Jephcots</dt><dd>636-3333</dd></dl>
+        <dl class="listing"><dt>Ivy Trickle</dt><dd>565-2226</dd></dl>
         <h3>J</h3>
-        <dl class="listing"><dt>J. “Cebolla” Envoltura Entrepierna</dt><dd>909-2214</dd></dl>
-        <dl class="listing"><dt>Jamón al Pie</dt><dd>247-1082</dd></dl>
+        <dl class="listing"><dt>J. “Onion” Crotchswaddle</dt><dd>909-2214</dd></dl>
+        <dl class="listing"><dt>Janet Borgleman, DDS</dt><dd>321-8765</dd></dl>
+        <dl class="listing"><dt>Jean Duponte Cristo</dt><dd>222-9876</dd></dl>
         <dl class="listing"><dt>Jeff Hansen</dt><dd>764-9999</dd></dl>
+        <dl class="listing"><dt>Jeff “Geoff” Jefferstein</dt><dd>710-1111</dd></dl>
+        <dl class="listing"><dt>Jim James Jonatheux, DDS</dt><dd>678-8281</dd></dl>
         <dl class="listing"><dt>Jimminy Myron Crankenfitz</dt><dd>948-7779</dd></dl>
         <dl class="listing"><dt>Jimmy Duranto</dt><dd>343-4567</dd></dl>
-        <dl class="listing"><dt>John Aburrido</dt><dd>262-1010</dd></dl>
-        <dl class="listing"><dt>John Canguro</dt><dd>234-8270</dd></dl>
+        <dl class="listing"><dt>Joanna Custardio</dt><dd>888-4321</dd></dl>
+        <dl class="listing"><dt>John Boring</dt><dd>262-1010</dd></dl>
+        <dl class="listing"><dt>John Kangaroo</dt><dd>234-8270</dd></dl>
         <dl class="listing"><dt>Johnny Gumlately</dt><dd>876-9999</dd></dl>
-        <dl class="listing"><dt>Juan Duponte Cristo</dt><dd>222-9876</dd></dl>
-        <dl class="listing"><dt>Juana Custardio</dt><dd>888-4321</dd></dl>
         <h3>K</h3>
         <dl class="listing"><dt>Kate Stark</dt><dd>376-4440</dd></dl>
         <dl class="listing"><dt>Kayla Swift</dt><dd>210-2222</dd></dl>
         <dl class="listing"><dt>Kelly Paleczny</dt><dd>321-8666</dd></dl>
-        <dl class="listing"><dt>Kendo Leendo</dt><dd>876-2220</dd></dl>
+        <dl class="listing"><dt>Kendô Eu Consigo</dt><dd>876-2220</dd></dl>
+        <dl class="listing"><dt>Kevin Pullman, DDS</dt><dd>979-7575</dd></dl>
         <dl class="listing"><dt>Kip Ortiz</dt><dd>678-6789</dd></dl>
         <dl class="listing"><dt>Kurt I. Mukha</dt><dd>771-4441</dd></dl>
         <h3>L</h3>
-        <dl class="listing"><dt>La Cueva de los Descuentos</dt><dd>432-1554</dd></dl>
-        <dl class="listing"><dt>La Fuente de Chili</dt><dd>789-0001</dd></dl>
-        <dl class="listing"><dt>La Gabardina de Joey: ropa australiana para niños</dt><dd>789-6271</dd></dl>
-        <dl class="listing"><dt>La Reparación de la Construcción</dt><dd>876-8765</dd></dl>
-        <dl class="listing"><dt>Lavado de autos Rompe-Antenas</dt><dd>822-7788</dd></dl>
-        <dl class="listing"><dt>Lecciones de piano (con descuento) de Ferguson</dt><dd>444-0123</dd></dl>
-        <dl class="listing"><dt>Lecciones de trompeta de Brassy Brenda</dt><dd>363-5678</dd></dl>
-        <dl class="listing"><dt>Lem N. Porlolez</dt><dd>737-9876</dd></dl>
+        <dl class="listing"><dt>Lagoa da Cobra Grande</dt><dd>252-2345</dd></dl>
+        <dl class="listing"><dt>Lava-Rápido Arranca-Antenas</dt><dd>822-7788</dd></dl>
+        <dl class="listing"><dt>Lavanderia Sem Camisa Que Salve</dt><dd>345-0006</dd></dl>
+        <dl class="listing"><dt>Lem N. Forlolz</dt><dd>737-9876</dd></dl>
+        <dl class="listing"><dt>Leon Fishbucket</dt><dd>444-3335</dd></dl>
         <dl class="listing"><dt>Leroy Bowditch</dt><dd>313-7333</dd></dl>
-        <dl class="listing"><dt>León Peceras</dt><dd>444-3335</dd></dl>
         <dl class="listing"><dt>Li Kumari</dt><dd>454-4321</dd></dl>
+        <dl class="listing"><dt>Lil “Li’l Goober” Goober</dt><dd>288-4444</dd></dl>
         <dl class="listing"><dt>Logan Lee</dt><dd>204-6660</dd></dl>
-        <dl class="listing"><dt>Luana Mealacama</dt><dd>496-4567</dd></dl>
-        <dl class="listing"><dt>Lucas Cacapedito</dt><dd>660-8888</dd></dl>
-        <dl class="listing"><dt>Lujoso Diablillo</dt><dd>444-7722</dd></dl>
+        <dl class="listing"><dt>Loja de Bonecas Não Possuídas da Karen</dt><dd>663-8880</dd></dl>
+        <dl class="listing"><dt>Loja de Caixões Irregulares do João</dt><dd>555-1747</dd></dl>
+        <dl class="listing"><dt>Louvre de Palitos de Picolé</dt><dd>626-6818</dd></dl>
+        <dl class="listing"><dt>Luella Bedwetter</dt><dd>496-4567</dd></dl>
+        <dl class="listing"><dt>Luke Poodtootle</dt><dd>660-8888</dd></dl>
         <dl class="listing"><dt>Lulabelle Gertz-Smalley</dt><dd>432-9819</dd></dl>
-        <dl class="listing"><dt>Línea directa psíquica de Madame Harriet</dt><dd>948-6565</dd></dl>
+        <dl class="listing"><dt>Luvas Desparelhadas do Canhoto</dt><dd>567-4445</dd></dl>
         <h3>M</h3>
-        <dl class="listing"><dt>Mabel Cuboxidado</dt><dd>919-8789</dd></dl>
-        <dl class="listing"><dt>Maiciano Pegajoso</dt><dd>750-1234</dd></dl>
-        <dl class="listing"><dt>Mamá Padreman</dt><dd>757-6867</dd></dl>
+        <dl class="listing"><dt>Mabel Rustbucket</dt><dd>919-8789</dd></dl>
+        <dl class="listing"><dt>Man Vanderslice</dt><dd>965-8866</dd></dl>
         <dl class="listing"><dt>Manny Manananggal</dt><dd>484-3344</dd></dl>
-        <dl class="listing"><dt>Manteles y Vestidos de Lacey</dt><dd>765-7222</dd></dl>
-        <dl class="listing"><dt>Mariscos Coral Junior</dt><dd>712-1234</dd></dl>
-        <dl class="listing"><dt>Martín “Marty” Martínez</dt><dd>710-1111</dd></dl>
-        <dl class="listing"><dt>Marty y la radio de Fuzz Drive-Time</dt><dd>483-7654</dd></dl>
-        <dl class="listing"><dt>Matilda Piedelámpara</dt><dd>765-7779</dd></dl>
-        <dl class="listing"><dt>Mayor Humedad</dt><dd>734-7111</dd></dl>
-        <dl class="listing"><dt>Mazorca McSentina</dt><dd>917-4751</dd></dl>
-        <dl class="listing"><dt>Mecánico de chimpancés Tim Simian</dt><dd>603-4000</dd></dl>
-        <dl class="listing"><dt>Melones de baloncesto</dt><dd>682-0000</dd></dl>
+        <dl class="listing"><dt>Marjorie Humid</dt><dd>734-7111</dd></dl>
+        <dl class="listing"><dt>Materiais de Arte Branco Total</dt><dd>372-7799</dd></dl>
+        <dl class="listing"><dt>Matilda Lampfoot</dt><dd>765-7779</dd></dl>
         <dl class="listing"><dt>Mengano Wu</dt><dd>765-8882</dd></dl>
-        <dl class="listing"><dt>Mercado de descuentos: Pasa por los Pasillos</dt><dd>754-1152</dd></dl>
-        <dl class="listing"><dt>Montañas Rusas de pago por minutos</dt><dd>345-7711</dd></dl>
-        <dl class="listing"><dt>Montón de montón de montones</dt><dd>418-5000</dd></dl>
+        <dl class="listing"><dt>Mercado de Descontos Quilômetros de Corredores</dt><dd>754-1152</dd></dl>
+        <dl class="listing"><dt>Mercearia Sarcástica Do Prato ao Desdém</dt><dd>738-1234</dd></dl>
+        <dl class="listing"><dt>Mirante Panorâmico para Baixo</dt><dd>634-3355</dd></dl>
+        <dl class="listing"><dt>Moda Infantil O Canguru de Gabardine</dt><dd>789-6271</dd></dl>
+        <dl class="listing"><dt>Mom Fatherman</dt><dd>757-6867</dd></dl>
+        <dl class="listing"><dt>Montanhas-Russas Pague Por Minuto</dt><dd>345-7711</dd></dl>
+        <dl class="listing"><dt>Montes e Montes de Calhambeques</dt><dd>418-5000</dd></dl>
         <dl class="listing"><dt>Mordechai H. Sizzle</dt><dd>261-6543</dd></dl>
         <dl class="listing"><dt>Morten Menigmandible</dt><dd>631-5555</dd></dl>
-        <dl class="listing"><dt>Municipio del Partido</dt><dd>208-9494</dd></dl>
+        <dl class="listing"><dt>Mundo dos Coletes</dt><dd>787-1111</dd></dl>
+        <dl class="listing"><dt>Município da Festa</dt><dd>208-9494</dd></dl>
         <dl class="listing"><dt>Murry Bruin</dt><dd>886-3331</dd></dl>
-        <dl class="listing"><dt>Museo de Arte Contemporáneo para padres</dt><dd>984-1234</dd></dl>
-        <dl class="listing"><dt>Museo de Arte del Pavo de la Mano</dt><dd>934-7654</dd></dl>
-        <dl class="listing"><dt>Museo de la Ciencia y de Rumores</dt><dd>306-3333</dd></dl>
-        <dl class="listing"><dt>Museo de las Papas con forma de Cosas</dt><dd>880-3300</dd></dl>
-        <dl class="listing"><dt>Museo de Pegatinas de Autos Graciosas</dt><dd>345-9999</dd></dl>
-        <dl class="listing"><dt>Museo del Mordisqueo</dt><dd>567-0007</dd></dl>
-        <dl class="listing"><dt>Muñecas (no) Poseídas de Karen</dt><dd>663-8880</dd></dl>
+        <dl class="listing"><dt>Museu de Adesivos de Para-Choque Espertos</dt><dd>345-9999</dd></dl>
+        <dl class="listing"><dt>Museu de Arte Contemporânea para Pais</dt><dd>984-1234</dd></dl>
+        <dl class="listing"><dt>Museu de Arte Peru de Mão</dt><dd>934-7654</dd></dl>
+        <dl class="listing"><dt>Museu de Batatas Chips Que Parecem Coisas</dt><dd>880-3300</dd></dl>
+        <dl class="listing"><dt>Museu de Ciência e Disse-Me-Disse</dt><dd>306-3333</dd></dl>
+        <dl class="listing"><dt>Museu Internacional do Cachorro-Quente Empanado</dt><dd>423-7676</dd></dl>
         <h3>N</h3>
-        <dl class="listing"><dt>Nan D. Oso</dt><dd>966-2222</dd></dl>
+        <dl class="listing"><dt>Nan D. Bear</dt><dd>966-2222</dd></dl>
         <h3>O</h3>
-        <dl class="listing"><dt>Observatorio Astronómico Tremenda Piedra</dt><dd>222-5577</dd></dl>
-        <dl class="listing"><dt>Odontóloga Janet Muella</dt><dd>321-8765</dd></dl>
-        <dl class="listing"><dt>Oficina de correos Alfredo Loe Charon</dt><dd>642-3217</dd></dl>
+        <dl class="listing"><dt>O Celeiro do Bacon</dt><dd>567-6789</dd></dl>
+        <dl class="listing"><dt>O Cocho de Manteiga</dt><dd>965-0000</dd></dl>
+        <dl class="listing"><dt>O Garfo Gorduroso</dt><dd>262-5757</dd></dl>
+        <dl class="listing"><dt>O Lado do Carro</dt><dd>320-3339</dd></dl>
+        <dl class="listing"><dt>O Museu da “Arte”</dt><dd>910-5959</dd></dl>
+        <dl class="listing"><dt>O Museu dos Bancos de Praça</dt><dd>228-8909</dd></dl>
+        <dl class="listing"><dt>O Pet Vet</dt><dd>654-5555</dd></dl>
+        <dl class="listing"><dt>O Ponto da Cartilagem</dt><dd>939-1234</dd></dl>
+        <dl class="listing"><dt>Observatório Astronômico Pedra Grande</dt><dd>222-5577</dd></dl>
+        <dl class="listing"><dt>Oficina de Montar Sutiã</dt><dd>858-0099</dd></dl>
+        <dl class="listing"><dt>Oficina e Cervejaria Engrenagens e Cervejas</dt><dd>678-2512</dd></dl>
         <h3>P</h3>
-        <dl class="listing"><dt>Pánico Cerámico</dt><dd>931-2929</dd></dl>
-        <dl class="listing"><dt>Panorama Escénico</dt><dd>634-3355</dd></dl>
-        <dl class="listing"><dt>Pantalones con descuento de Dumpy</dt><dd>567-1356</dd></dl>
-        <dl class="listing"><dt>Parque de la Grieta Misteriosa</dt><dd>272-4237</dd></dl>
-        <dl class="listing"><dt>Parque Gansos Enojados</dt><dd>373-7322</dd></dl>
-        <dl class="listing"><dt>Parque Laguna en la Niebla</dt><dd>434-1234</dd></dl>
-        <dl class="listing"><dt>Parque Pila de Suciedad</dt><dd>543-3939</dd></dl>
-        <dl class="listing"><dt>Pasas por Aquí</dt><dd>696-0666</dd></dl>
-        <dl class="listing"><dt>Pastelería Pinco Pallino</dt><dd>656-4321</dd></dl>
-        <dl class="listing"><dt>Pedito Escalagas</dt><dd>678-1717</dd></dl>
+        <dl class="listing"><dt>Palácio de Doces do Pinco Pallino</dt><dd>656-4321</dd></dl>
+        <dl class="listing"><dt>Pânico de Cerâmica</dt><dd>931-2929</dd></dl>
+        <dl class="listing"><dt>Pão Ligeirinho: O Pão Mais Rápido da Cidade</dt><dd>323-0444</dd></dl>
+        <dl class="listing"><dt>Parque da Fenda Misteriosa</dt><dd>272-4237</dd></dl>
+        <dl class="listing"><dt>Parque da Lagoa Enevoada</dt><dd>434-1234</dd></dl>
+        <dl class="listing"><dt>Parque do Monte de Terra</dt><dd>543-3939</dd></dl>
+        <dl class="listing"><dt>Parque dos Gansos Bravos</dt><dd>373-7322</dd></dl>
+        <dl class="listing"><dt>Pátio de Vans do Vance VanVan</dt><dd>293-5971</dd></dl>
         <dl class="listing"><dt>Penny Plinkstein</dt><dd>937-3331</dd></dl>
         <dl class="listing"><dt>Pepa Z. Depa</dt><dd>579-1177</dd></dl>
-        <dl class="listing"><dt>Pizzería Divertida</dt><dd>678-8883</dd></dl>
-        <dl class="listing"><dt>Pollo Para Ti</dt><dd>678-8881</dd></dl>
-        <dl class="listing"><dt>Postalín Postal Oficina de correos</dt><dd>987-6551</dd></dl>
-        <dl class="listing"><dt>Pretenciosos: Hogar y Jardín</dt><dd>350-0123</dd></dl>
+        <dl class="listing"><dt>Pho-ra de Mim!</dt><dd>943-5432</dd></dl>
+        <dl class="listing"><dt>Pier Um Capa</dt><dd>543-2220</dd></dl>
+        <dl class="listing"><dt>Pizza Hora da Diversão</dt><dd>678-8883</dd></dl>
+        <dl class="listing"><dt>Pizzaria Vegana Pimentões Fingidos</dt><dd>646-5555</dd></dl>
+        <dl class="listing"><dt>Planetário dos Macacos</dt><dd>567-7000</dd></dl>
+        <dl class="listing"><dt>Poopsie Gumball</dt><dd>345-9933</dd></dl>
+        <dl class="listing"><dt>Posto e Sushi</dt><dd>565-4443</dd></dl>
+        <dl class="listing"><dt>Prefeitura</dt><dd>987-6543</dd></dl>
+        <dl class="listing"><dt>Presunto por Metro</dt><dd>247-1082</dd></dl>
         <dl class="listing"><dt>Priya Gildong</dt><dd>778-4466</dd></dl>
-        <dl class="listing"><dt>Productos de segunda mano</dt><dd>743-3535</dd></dl>
-        <dl class="listing"><dt>Programa de Radio Zack Parloteos AM</dt><dd>383-4222</dd></dl>
-        <dl class="listing"><dt>Pura Escarcha Helados</dt><dd>456-4567</dd></dl>
+        <dl class="listing"><dt>Programa de Rádio AM do Zeca Tagarela</dt><dd>383-4222</dd></dl>
+        <dl class="listing"><dt>Provedor de Internet BigBand</dt><dd>849-8765</dd></dl>
         <h3>R</h3>
+        <dl class="listing"><dt>Rádio Hora do Rush do Marty e a Felpa</dt><dd>483-7654</dd></dl>
+        <dl class="listing"><dt>Rafting Corredeira Tagarela</dt><dd>949-1112</dd></dl>
         <dl class="listing"><dt>Rebecca Impundulu</dt><dd>252-6694</dd></dl>
-        <dl class="listing"><dt>Reparaciones de Perros y Gatos</dt><dd>439-0000</dd></dl>
-        <dl class="listing"><dt>Reparaciones Rápidas</dt><dd>471-3210</dd></dl>
-        <dl class="listing"><dt>Reparaciones sin paragones</dt><dd>465-2222</dd></dl>
-        <dl class="listing"><dt>Repollo Thompson Jr.</dt><dd>414-6555</dd></dl>
-        <dl class="listing"><dt>Reptiles poco usados de Toad</dt><dd>678-2512</dd></dl>
-        <dl class="listing"><dt>Restaurante americano C.J. Balonoso</dt><dd>535-7777</dd></dl>
-        <dl class="listing"><dt>Ricardo Agujas</dt><dd>432-0666</dd></dl>
-        <dl class="listing"><dt>Riley Fénix</dt><dd>654-2555</dd></dl>
-        <dl class="listing"><dt>Ronald Taburete</dt><dd>456-1923</dd></dl>
+        <dl class="listing"><dt>Rede de Inimigos Psíquicos</dt><dd>678-3131</dd></dl>
+        <dl class="listing"><dt>Répteis Levemente Usados do Menino Sapo</dt><dd>678-2512</dd></dl>
+        <dl class="listing"><dt>Restaurante Americano do C.J. O'Ballyhoo</dt><dd>535-7777</dd></dl>
+        <dl class="listing"><dt>Riley Phoenix</dt><dd>654-2555</dd></dl>
+        <dl class="listing"><dt>Ronald Stoolback</dt><dd>456-1923</dd></dl>
+        <dl class="listing"><dt>Rosna & Vomita</dt><dd>577-5432</dd></dl>
         <dl class="listing"><dt>Ryan DiGiorgi</dt><dd>444-0123</dd></dl>
         <h3>S</h3>
-        <dl class="listing"><dt>Salas de escape de 3 minutos</dt><dd>654-9876</dd></dl>
-        <dl class="listing"><dt>Salón de Belleza (y peluquería)</dt><dd>432-1554</dd></dl>
-        <dl class="listing"><dt>Salón Escamas de Lagartija Felices</dt><dd>765-3210</dd></dl>
-        <dl class="listing"><dt>Samuel Lluviapedito</dt><dd>222-3335</dd></dl>
-        <dl class="listing"><dt>Santiago Limondedo</dt><dd>210-8898</dd></dl>
-        <dl class="listing"><dt>Sedanes Srednestatisticheskiy</dt><dd>210-4444</dd></dl>
-        <dl class="listing"><dt>Servicio de Internet AgrandaBanda</dt><dd>849-8765</dd></dl>
-        <dl class="listing"><dt>Servicio de mensaje con palomas Lento y Constante</dt><dd>976-0001</dd></dl>
-        <dl class="listing"><dt>Servicio de Taxi de Fragante Phil</dt><dd>987-2224</dd></dl>
-        <dl class="listing"><dt>Servicio de Taxi Súbete si Quieres</dt><dd>307-7555</dd></dl>
-        <dl class="listing"><dt>Servicio Telefónico \'Me olvidé\'</dt><dd>943-5432</dd></dl>
-        <dl class="listing"><dt>Servicios de Reubicación de Insectos</dt><dd>567-6999</dd></dl>
+        <dl class="listing"><dt>Salão de Lagartos Escamas Felizes</dt><dd>765-3210</dd></dl>
+        <dl class="listing"><dt>Salão E Cabelo-Bem</dt><dd>432-1554</dd></dl>
+        <dl class="listing"><dt>Salas de Fuga de Três Minutos</dt><dd>654-9876</dd></dl>
+        <dl class="listing"><dt>Samuel Raintoot</dt><dd>222-3335</dd></dl>
+        <dl class="listing"><dt>Santiago Lemontoe</dt><dd>210-8898</dd></dl>
+        <dl class="listing"><dt>Sedãs Srednestatisticheskiy</dt><dd>210-4444</dd></dl>
+        <dl class="listing"><dt>Serviço de Médium de Alta Qualidade do Místico Filipe</dt><dd>730-7774</dd></dl>
+        <dl class="listing"><dt>Serviço Lento e Constante de Pombos-Correio</dt><dd>976-0001</dd></dl>
+        <dl class="listing"><dt>Serviços de Realocação de Insetos</dt><dd>567-6999</dd></dl>
         <dl class="listing"><dt>Shelby Hoddle</dt><dd>790-8811</dd></dl>
-        <dl class="listing"><dt>Sherman Leinés</dt><dd>838-5559</dd></dl>
+        <dl class="listing"><dt>Sherman Lyness</dt><dd>838-5559</dd></dl>
         <dl class="listing"><dt>Sidney Hammockman</dt><dd>345-5111</dd></dl>
-        <dl class="listing"><dt>Silvestre Desalmuerzo</dt><dd>282-5222</dd></dl>
-        <dl class="listing"><dt>So-yun “Soy un cacahuate” Cacahuate</dt><dd>288-4444</dd></dl>
-        <dl class="listing"><dt>Solo Asientos de Inodoro</dt><dd>619-7878</dd></dl>
-        <dl class="listing"><dt>Somos Juguetes</dt><dd>502-5678</dd></dl>
-        <dl class="listing"><dt>Steve Flansby</dt><dd>386-5013</dd></dl>
-        <dl class="listing"><dt>Suministros de Arte: Dibujar en blanco</dt><dd>372-7799</dd></dl>
-        <dl class="listing"><dt>Suplementos mal etiquetados de Sal y/o azúcar</dt><dd>838-4422</dd></dl>
+        <dl class="listing"><dt>Só Assentos Sanitários</dt><dd>619-7878</dd></dl>
+        <dl class="listing"><dt>Só Calendários Antigos</dt><dd>242-3636</dd></dl>
+        <dl class="listing"><dt>Sorveteria Ossos Velhos</dt><dd>987-7079</dd></dl>
+        <dl class="listing"><dt>Sorvetes Tudo-É-Gelo</dt><dd>456-4567</dd></dl>
+        <dl class="listing"><dt>Special Agent Normal Neighborman</dt><dd>272-4422</dd></dl>
+        <dl class="listing"><dt>Steve Phlansby</dt><dd>386-5013</dd></dl>
+        <dl class="listing"><dt>Sylvester Brunch</dt><dd>282-5222</dd></dl>
         <h3>T</h3>
-        <dl class="listing"><dt>Tad Dibujos</dt><dd>252-9974</dd></dl>
-        <dl class="listing"><dt>Tadeo Guiverno</dt><dd>879-1234</dd></dl>
-        <dl class="listing"><dt>Taller Arma Tu Sostén</dt><dd>858-0099</dd></dl>
-        <dl class="listing"><dt>Teatro Demoledor</dt><dd>399-6444</dd></dl>
-        <dl class="listing"><dt>Teatro independiente a la miseria de Bill</dt><dd>955-6665</dd></dl>
-        <dl class="listing"><dt>Teleforégano Pizza Vegana</dt><dd>646-5555</dd></dl>
-        <dl class="listing"><dt>Tenn Pudín</dt><dd>424-6737</dd></dl>
-        <dl class="listing"><dt>Teteras de Zuzu</dt><dd>248-4949</dd></dl>
-        <dl class="listing"><dt>Thurman Nobuenito</dt><dd>939-5656</dd></dl>
-        <dl class="listing"><dt>Tía Flemm</dt><dd>881-5432</dd></dl>
-        <dl class="listing"><dt>Tía Hecuba</dt><dd>210-5999</dd></dl>
-        <dl class="listing"><dt>Tienda de ataúdes irregulares de John</dt><dd>555-1747</dd></dl>
-        <dl class="listing"><dt>Tienda de Halloween (Abierta todo el año)</dt><dd>326-6190</dd></dl>
-        <dl class="listing"><dt>Tintorería Camiseta Rota</dt><dd>345-0006</dd></dl>
-        <dl class="listing"><dt>Tipo Tiposo</dt><dd>965-8866</dd></dl>
+        <dl class="listing"><dt>Tad Thoodle</dt><dd>252-9974</dd></dl>
+        <dl class="listing"><dt>Tapetes de Banheiro Veganos da Jen</dt><dd>469-5599</dd></dl>
+        <dl class="listing"><dt>Táxi do Fragrante Fil</dt><dd>987-2224</dd></dl>
+        <dl class="listing"><dt>Táxi Vai ou Não Vai</dt><dd>307-7555</dd></dl>
+        <dl class="listing"><dt>Teatro Independente Falido do Bill</dt><dd>955-6665</dd></dl>
+        <dl class="listing"><dt>Teatro Trupe Destruidora</dt><dd>399-6444</dd></dl>
+        <dl class="listing"><dt>Teeds Wyvern</dt><dd>879-1234</dd></dl>
+        <dl class="listing"><dt>Thurman Nogood</dt><dd>939-5656</dd></dl>
+        <dl class="listing"><dt>Tim Símio, Mecânico Chimpanzé</dt><dd>603-4000</dd></dl>
+        <dl class="listing"><dt>Toalhas de Mesa e Vestidos da Lacey</dt><dd>765-7222</dd></dl>
+        <dl class="listing"><dt>Tom Pudding</dt><dd>424-6737</dd></dl>
+        <dl class="listing"><dt>Toot Pootladder</dt><dd>678-1717</dd></dl>
         <dl class="listing"><dt>Trent Jormbo</dt><dd>345-8886</dd></dl>
-        <dl class="listing"><dt>Tuercas y Cervezas: taller y cervecería</dt><dd>678-2512</dd></dl>
         <h3>U</h3>
         <dl class="listing"><dt>U. Xie</dt><dd>234-3333</dd></dl>
         <h3>V</h3>
         <dl class="listing"><dt>Vardenis Pavardenis</dt><dd>345-8333</dd></dl>
-        <dl class="listing"><dt>Veterinario Miawski</dt><dd>432-7069</dd></dl>
-        <dl class="listing"><dt>Vicente Comprobación de Precios</dt><dd>555-0003</dd></dl>
+        <dl class="listing"><dt>Vincent Pricecheck</dt><dd>555-0003</dd></dl>
+        <dl class="listing"><dt>Vinícola Uva Passa Velha</dt><dd>234-3444</dd></dl>
+        <dl class="listing"><dt>Vivian Stickler, DDS</dt><dd>210-2555</dd></dl>
         <h3>W</h3>
         <dl class="listing"><dt>Wang Zutano</dt><dd>242-4678</dd></dl>
         <dl class="listing"><dt>Waterdance</dt><dd>915-1508</dd></dl>
         <dl class="listing"><dt>Wilford O’Hicks</dt><dd>885-3434</dd></dl>
+        <dl class="listing"><dt>Wok Por Aqui</dt><dd>696-0666</dd></dl>
         <dl class="listing"><dt>Wylie Skidd</dt><dd>526-1947</dd></dl>
         <h3>Y</h3>
-        <dl class="listing"><dt>Yamada Depanal</dt><dd>277-2227</dd></dl>
-        <dl class="listing"><dt>Yoga y Cebo de Doug</dt><dd>432-8222</dd></dl>
-        <dl class="listing"><dt>Yoyós de Yolanda Yordanov</dt><dd>987-1111</dd></dl>
+        <dl class="listing"><dt>Yamada Honeycomb</dt><dd>277-2227</dd></dl>
         <h3>Z</h3>
         <dl class="listing"><dt>Zak Zakaryas</dt><dd>949-1112</dd></dl>
-        <dl class="listing"><dt>Zoológico de cerdos El Viejo Hambone</dt><dd>539-3555</dd></dl>
+        <dl class="listing"><dt>Zhang Pérez, MD</dt><dd>841-6804</dd></dl>
+        <dl class="listing"><dt>Zoológico de Carinho em Porcos do Velho Presunto</dt><dd>539-3555</dd></dl>
     </div>
 </div>
 <button class="leave"></button>
@@ -25907,13 +25907,13 @@ const aT = `
             name: "IMPULSO ALTO",
             path: "M0.32,137.5c13-11,43-40,88-40s59,36,95,36s110-126,317-126"
         }, {
-            name: "IMPULSO BAJO",
+            name: "IMPULSO BAIXO",
             path: "M0.32,4.5c109,0,165,100,283,100s104-63,217-63"
         }, {
-            name: "IMPUSLO MEDIO",
+            name: "IMPULSO MÉDIO",
             path: "M0.32,75.5c131,0,153-68,279-68s116,68,221,68"
         }, {
-            name: "HABLADO",
+            name: "FALADO",
             path: "M0.32,54.5c64,0,65,29,136,29c42,0,121-69,209-69s78,35,155,35"
         }, {
             name: "HI-PASS",
@@ -26447,7 +26447,7 @@ const aT = `
         }
     }),
     qT = `
-    <input type="text" class="screen" placeholder="INGRESAR" maxlength="8"/>
+    <input type="text" class="screen" placeholder="DIGITE" maxlength="8"/>
 `,
     gT = je.View.extend({
         className: "gizmo gizmo-text",
@@ -26625,7 +26625,7 @@ const aT = `
                 observe: ["state", "participant", "captain"],
                 updateMethod: "html",
                 onGet([t, e, n]) {
-                    return t === "GizmosMechanicCaptain" ? `Estás configurando los aparatos. Pídele a <span class="player-name ${e.avatar}">${e.name}</span> los ajustes correctos.` : `Estos son los ajustes correctos del aparato. Descríbeselos a <span class="player-name ${n.avatar}">${n.name}</span>.`
+                    return t === "GizmosMechanicCaptain" ? `Você está configurando os aparelhos. Peça a <span class="player-name ${e.avatar}">${e.name}</span> os ajustes certos.` : `Estes são os ajustes certos do aparelho. Descreva para <span class="player-name ${n.avatar}">${n.name}</span>.`
                 }
             },
             ".gizmo-panel": {
@@ -28014,7 +28014,7 @@ const CT = je.View.extend({
     <div class="info"></div>
     <div id="items-region"></div>
     <div id="gesture-ui"></div>
-    <button class="button found">¡LO ENCONTRÉ!<div class="selected-item item"></div></button>
+    <button class="button found">ACHEI!<div class="selected-item item"></div></button>
 </div>
 <button class="leave"></button>
 <div class="instructions-container">
@@ -28066,7 +28066,7 @@ const CT = je.View.extend({
                 observe: "participant",
                 updateMethod: "html",
                 onGet(t) {
-                    return t ? `Pídele a <span class="player-name ${t.avatar}">${t.name}</span> que describa el artículo que necesitas encontrar.` : ""
+                    return t ? `Peça para <span class="player-name ${t.avatar}">${t.name}</span> descrever o item que você precisa encontrar.` : ""
                 }
             },
             ".found": {
@@ -28269,7 +28269,7 @@ const CT = je.View.extend({
                 observe: "captain",
                 updateMethod: "html",
                 onGet(t) {
-                    return t ? `Descríbele este artículo a <span class="player-name ${t.avatar}">${t.name}</span>.` : ""
+                    return t ? `Descreva este item para <span class="player-name ${t.avatar}">${t.name}</span>.` : ""
                 }
             },
             ".item": {
@@ -28314,7 +28314,7 @@ const CT = je.View.extend({
             ".instructions": {
                 observe: "name",
                 onGet(t) {
-                    return `Reúne artículos para ${t}`
+                    return `Reúna itens para ${t}`
                 }
             },
             ".score": {
@@ -28339,7 +28339,7 @@ const CT = je.View.extend({
                     }), e.forEach(V => {
                         let A = "item";
                         n.find(c => c.id === V.id) && (A += " selected"), i += `<div class="${A}">${V.name} <em>${V.location||""}</em></div>`
-                    }), o.length && (i += `<div class="extra-title">${o.length} ${o.length===1?"artículo innecesario debe ser deveulto":"artículos innecesarios deben ser deveultos"}</div>`, i += `<div class="item extra">${o.join(", ")}</div>`), i
+                    }), o.length && (i += `<div class="extra-title">${o.length} ${o.length===1?"item desnecessário precisa ser devolvido":"itens desnecessários precisam ser devolvidos"}</div>`, i += `<div class="item extra">${o.join(", ")}</div>`), i
                 }
             }
         },
@@ -28442,7 +28442,7 @@ const CT = je.View.extend({
             ".instructions": {
                 observe: "name",
                 onGet(t) {
-                    return `Recolecta artículos para ${t}`
+                    return `Recolha itens para ${t}`
                 }
             },
             ".score": {
@@ -28457,7 +28457,7 @@ const CT = je.View.extend({
                 observe: ["locationName", "captain"],
                 updateMethod: "html",
                 onGet([t, e]) {
-                    return e ? `Pídele a <span class="player-name ${e.avatar}">${e.name}</span> lo que necesitas reunir de ${t}` : ""
+                    return e ? `Peça para <span class="player-name ${e.avatar}">${e.name}</span> o que você precisa reunir de ${t}` : ""
                 }
             },
             ".location": {
@@ -46446,11 +46446,11 @@ const L0 = E.extend({
                 ease: "none"
             }, "<").add(() => {
                 this.model.setUpdate({
-                    infoText: "TOCA Y MANTÉN"
+                    infoText: "TOQUE E SEGURE"
                 })
             }).add(() => {
                 this.model.setUpdate({
-                    infoText: "SUPÉRALO"
+                    infoText: "SUPERE"
                 })
             }).to(".e.shades", {
                 y: 400
@@ -48498,12 +48498,12 @@ const L0 = E.extend({
                 class: "text-0",
                 type: "div",
                 pos: [400, 1200],
-                html: "DESVÍA LA MIRADA"
+                html: "DESVIE O OLHAR"
             }, {
                 class: "text-1",
                 type: "div",
                 pos: [300, 2200],
-                html: "NADIE QUIERE<br/>VER ESTO"
+                html: "NINGUÉM QUER<br/>VER ISSO"
             }, {
                 class: "pants",
                 type: "img",
@@ -52182,7 +52182,7 @@ const bc = E.extend({
     }),
     J0 = E.extend({
         className: "hide-magazine",
-        titles: ["CIUDAD<br/>PECADORA", "CUERNOS<br/>CALIENTES", "DIABÓLICO", "GRANDES<br/>TRIDENTES", "PEZUÑAS<br/>GRANDES", "FANTASÍAS<br/>DE COLMILLO", "FORO DEL<br/>PENTAGRAMA", "CHIVITAS<br/>ELEGANTES"],
+        titles: ["CIUDAD<br/>PECADORA", "CUERNOS<br/>CALIENTES", "DIABÓLICO", "GRANDES<br/>TRIDENTES", "PEZUÑAS<br/>GRANDES", "FANTASIAS<br/>DE PRESAS", "FÓRUM DO<br/>PENTAGRAMA", "CHIVITAS<br/>ELEGANTES"],
         imageManifest: {
             magazine: new URL("main/pp7/everyday/assets/b3ffaf51.png", self.location).href,
             pillow: new URL("main/pp7/everyday/assets/41a235d5.png", self.location).href
@@ -58688,7 +58688,7 @@ const bc = E.extend({
             class: "text",
             type: "div",
             pos: [564, 198],
-            html: "<p>¡¡¡Noticias de última hora!!! El gronking continúa plagando a la juventud mundial. Nadie entiende nada.</p>"
+            html: "<p>Últimas notícias!!! O gronking continua assolando a juventude mundial. Ninguém entende nada.</p>"
         }, ...a.elementsFromSprite("sprite", ["tv"])],
         onLoadComplete() {
             s.set(".e.text", {
@@ -58713,7 +58713,7 @@ const bc = E.extend({
                 class: "text",
                 type: "div",
                 pos: [564, 198],
-                html: "<p>¡¡¡Noticias de última hora!!! El gronking continúa plagando a la juventud mundial. Nadie entiende nada.</p>"
+                html: "<p>Últimas notícias!!! O gronking continua assolando a juventude mundial. Ninguém entende nada.</p>"
             }, ...a.elementsFromSprite("sprite", ["tv"])]
         }],
         onLoadComplete() {
@@ -74874,7 +74874,7 @@ const Yse = E.extend({
         className: "search-scene",
         progressCounter: 0,
         cloudCounter: 0,
-        mistakeText: ["NO ESTÁ<br/>AQUÍ", "NO HUBO<br/>SUERTE", "NO LO<br/>ENCONTRÉ", "NOUP"],
+        mistakeText: ["NÃO ESTÁ<br/>AQUI", "NO HUBO<br/>SUERTE", "NÃO<br/>ACHEI", "NOUP"],
         imageManifest: {
             sprite: new URL("main/pp7/everyday/assets/43bbeef4.png", self.location).href
         },
@@ -75185,7 +75185,7 @@ const Yse = E.extend({
             class: "text",
             type: "div",
             pos: [50, 50],
-            html: "<span>¡TOCA Y MANTÉN!</span>"
+            html: "<span>TOQUE E SEGURE!</span>"
         }],
         initializeTimeline() {
             const t = this.model.get("durationInMs");
@@ -75354,13 +75354,13 @@ const Yse = E.extend({
             class: "text",
             type: "div",
             pos: [50, 50],
-            html: '<span class="message">¡NO HAGAS NADA!</span>'
+            html: '<span class="message">NÃO FAÇA NADA!</span>'
         }],
         onLoadComplete() {
             s.set(".e.text", {
                 rotation: -10
             }), this.model.setUpdate({
-                message: "¡NO HAGAS NADA!"
+                message: "NÃO FAÇA NADA!"
             })
         }
     }),
@@ -75383,12 +75383,12 @@ const Yse = E.extend({
             class: "text",
             type: "div",
             pos: [50, 50],
-            html: "<span>¡GIRA!</span>"
+            html: "<span>GIRE!</span>"
         }],
         onLoadComplete() {
             const t = this.model.get("direction");
-            let e = "¡GIRA!";
-            t && t.toLowerCase() === "clockwise" && (e = "¡GIRA EN<br/>SENTIDO HORARIO!"), t && t.toLowerCase() === "counter" && (e = "¡GIRA EN<br/>SENTIDO ANTIHORARIO!"), this.model.setUpdate({
+            let e = "GIRE!";
+            t && t.toLowerCase() === "clockwise" && (e = "GIRE NO<br/>SENTIDO<br/>HORÁRIO!"), t && t.toLowerCase() === "counter" && (e = "GIRE NO<br/>SENTIDO<br/>ANTI-HORÁRIO!"), this.model.setUpdate({
                 message: e
             })
         },
@@ -75405,12 +75405,12 @@ const Yse = E.extend({
             class: "text background",
             type: "div",
             pos: [50, 50],
-            html: "<span>¡FREGA!</span>"
+            html: "<span>ESFREGUE!</span>"
         }, {
             class: "text foreground",
             type: "div",
             pos: [50, 50],
-            html: "<span>¡FREGA!</span>"
+            html: "<span>ESFREGUE!</span>"
         }],
         initializeTimeline() {
             s.set(".e.foreground", {
@@ -75514,7 +75514,7 @@ const Yse = E.extend({
             ".text span": {
                 observe: "isWaiting",
                 onGet(t) {
-                    return t ? "¡ESPERA!" : "¡TOCA!"
+                    return t ? "ESPERE!" : "TOQUE!"
                 }
             }
         },
@@ -75522,7 +75522,7 @@ const Yse = E.extend({
             class: "text",
             type: "div",
             pos: [50, 50],
-            html: "<span>¡TOCA!</span>"
+            html: "<span>TOQUE!</span>"
         }]
     }),
     joe = E.extend({
@@ -77452,7 +77452,7 @@ const zoe = `<div id="gesture-ui" class="gestures scene-box-wrapper">
         tapTimeoutLength: 500,
         rotateTimeout: null,
         rotateTimeoutLength: 150,
-        successText: ["BIEN HECHO", "LO HICISTE", "BUEN TRABAJO", "GRAN TRABAJO", "MUY BIEN"],
+        successText: ["BEM FEITO", "VOCÊ FEZ", "BOM TRABALHO", "ÓTIMO TRABALHO", "MUITO BEM"],
         bindings: {
             ".leave": {
                 observe: "canLeave",
@@ -77470,7 +77470,7 @@ const zoe = `<div id="gesture-ui" class="gestures scene-box-wrapper">
             ".info": {
                 observe: ["infoText", "isWaiting"],
                 onGet([t, e]) {
-                    return e ? "ESPERA" : t || ""
+                    return e ? "ESPERE" : t || ""
                 },
                 classes: {
                     waiting: "isWaiting",
@@ -77482,7 +77482,7 @@ const zoe = `<div id="gesture-ui" class="gestures scene-box-wrapper">
                 observe: "participant",
                 updateMethod: "html",
                 onGet(t) {
-                    return t ? `Pregúntale a <span class="player-name ${t.avatar}">${t.name}</span> qué hacer.` : ""
+                    return t ? `Pergunte a <span class="player-name ${t.avatar}">${t.name}</span> o que fazer.` : ""
                 },
                 classes: {
                     conceal: {
@@ -77725,7 +77725,7 @@ const zoe = `<div id="gesture-ui" class="gestures scene-box-wrapper">
                 observe: "captain",
                 updateMethod: "html",
                 onGet(t) {
-                    return t ? `Dale a <span class="player-name ${t.avatar}">${t.name}</span> estas instrucciones. Los pasos se tacharán a medida que se completen.` : ""
+                    return t ? `Dê a <span class="player-name ${t.avatar}">${t.name}</span> estas instruções. Os passos serão riscados conforme forem concluídos.` : ""
                 }
             },
             ".steps": {
@@ -77747,23 +77747,23 @@ const zoe = `<div id="gesture-ui" class="gestures scene-box-wrapper">
         getStepText(t) {
             switch (t.mechanic) {
                 case "ROTATE_CLOCK":
-                    return `${t.instructions} girando a la derecha dos veces`;
+                    return `${t.instructions} girando para a direita duas vezes`;
                 case "ROTATE_COUNTER":
-                    return `${t.instructions} girando a la izquierda dos veces`;
+                    return `${t.instructions} girando para a esquerda duas vezes`;
                 case "TAP":
-                    return `${t.instructions} tocando una vez`;
+                    return `${t.instructions} tocando uma vez`;
                 case "TAP_3":
                     return `${t.instructions} tocando tres veces`;
                 case "TAP_HOLD":
-                    return `${t.instructions} tocando y manteniendo por 3 segundos`;
+                    return `${t.instructions} tocando e segurando por 3 segundos`;
                 case "SWIPE_UP":
-                    return `${t.instructions} deslizando hacia arriba`;
+                    return `${t.instructions} deslizando para cima`;
                 case "SWIPE_DOWN":
-                    return `${t.instructions} deslizando hacia abajo`;
+                    return `${t.instructions} deslizando para baixo`;
                 case "SWIPE_LEFT":
-                    return `${t.instructions} deslizando hacia la izquierda`;
+                    return `${t.instructions} deslizando para a esquerda`;
                 case "SWIPE_RIGHT":
-                    return `${t.instructions} deslizando hacia la derecha`;
+                    return `${t.instructions} deslizando para a direita`;
                 default:
                     return ""
             }
@@ -77778,7 +77778,7 @@ const zoe = `<div id="gesture-ui" class="gestures scene-box-wrapper">
         tagName: "button",
         className: "button location",
         template: ke.template('<div class="name"></div>'),
-        prefixes: ["MIRA", "REVISA", "BUSCA"],
+        prefixes: ["OLHE", "CONFIRA", "PROCURE"],
         events: {
             click: "onClick"
         },
@@ -77816,7 +77816,7 @@ const zoe = `<div id="gesture-ui" class="gestures scene-box-wrapper">
             const t = this.model.get("distance"),
                 e = this.distanceMap[t] || 5e3;
             this.model.setUpdate({
-                infoText: "FREGA",
+                infoText: "ESFREGUE",
                 distanceInPx: e,
                 lastDistance: 0,
                 distanceScrubbed: 0
@@ -77944,7 +77944,7 @@ const zoe = `<div id="gesture-ui" class="gestures scene-box-wrapper">
             ".info": {
                 observe: "name",
                 onGet(t) {
-                    return `Toca cualquier lugar para buscar ${t}`
+                    return `Toque em qualquer lugar para procurar ${t}`
                 }
             },
             ".leave": {
@@ -78049,7 +78049,7 @@ const zoe = `<div id="gesture-ui" class="gestures scene-box-wrapper">
                 observe: "participant",
                 updateMethod: "html",
                 onGet(t) {
-                    return t ? `Léele a <span class="player-name ${t.avatar}">${t.name}</span> esta palabra. ¡La ortografía y los espacios cuentan!` : ""
+                    return t ? `Leia para <span class="player-name ${t.avatar}">${t.name}</span> esta palavra. A ortografia e os espaços contam!` : ""
                 }
             },
             ".word": "correctText"
@@ -78066,7 +78066,7 @@ const zoe = `<div id="gesture-ui" class="gestures scene-box-wrapper">
     iae = `<div class="clamp">
     <div class="info"></div>
     <form>
-        <input type="text" name="word" placeholder="INTRODUCE UNA PALABRA" maxlength=40
+        <input type="text" name="word" placeholder="DIGITE UMA PALAVRA" maxlength=40
             autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
         <button type="submit" class="button submit">ENVIAR</button>
     </form>
@@ -78105,7 +78105,7 @@ const zoe = `<div id="gesture-ui" class="gestures scene-box-wrapper">
                 observe: "captain",
                 updateMethod: "html",
                 onGet(t) {
-                    return t ? `Pregúntale a <span class="player-name ${t.avatar}">${t.name}</span> la palabra que necesitas.` : ""
+                    return t ? `Pergunte a <span class="player-name ${t.avatar}">${t.name}</span> a palavra de que você precisa.` : ""
                 }
             },
             "input[name=word]": "word",
@@ -81109,7 +81109,7 @@ const rae = je.View.extend({
                 observe: ["participant", "destination"],
                 updateMethod: "html",
                 onGet([t, e]) {
-                    return !t || !e ? "" : `Pregúntale a <span class="player-name ${t.avatar}">${t.name}</span> cómo llegar a ${e.name}`
+                    return !t || !e ? "" : `Pergunte a <span class="player-name ${t.avatar}">${t.name}</span> como chegar a ${e.name}`
                 }
             },
             ".scene-box-wrapper": {
@@ -84368,7 +84368,7 @@ const lae = je.View.extend({
         useTaps: !0,
         setup() {
             this.model.setUpdate({
-                infoText: "TOCA Y MANTÉN",
+                infoText: "TOQUE E SEGURE",
                 elapsedInMs: 0
             }), this.listenTo(this.model, "change:isPaused", this.onIsPausedChange)
         },
@@ -84454,13 +84454,13 @@ const lae = je.View.extend({
         getMistakeMessage(t) {
             switch (t) {
                 case "key":
-                    return "¡TOCASTE UNA TECLA!";
+                    return "VOCÊ TOCOU EM UMA TECLA!";
                 case "mouse":
-                    return "¡MOVISTE EL CURSOR!";
+                    return "VOCÊ MEXEU O CURSOR!";
                 case "touch":
-                    return "¡TOCASTE!";
+                    return "VOCÊ TOCOU!";
                 case "move":
-                    return "¡TE MOVISTE!";
+                    return "VOCÊ SE MEXEU!";
                 default:
                     return ""
             }
@@ -84494,7 +84494,7 @@ const lae = je.View.extend({
         isRotating: !1,
         setup() {
             const t = this.model.get("direction").toLowerCase() || "clockwise",
-                e = t === "clockwise" ? "GIRA HACIA LA DERECHA" : "GIRA HACIA LA IZQUIERDA";
+                e = t === "clockwise" ? "GIRE PARA A DIREITA" : "GIRE PARA A ESQUERDA";
             this.model.setUpdate({
                 demoClass: t,
                 infoText: e,
@@ -84518,7 +84518,7 @@ const lae = je.View.extend({
             let r = 0;
             if (n === "clockwise" ? r = o / i * 100 : n === "counter" && o !== 0 ? r = -o / i * 100 : r = Math.abs(o) / i * 100, r < 0) {
                 this.sceneView.onMistake(), this.model.set({
-                    mistakeText: "DIRECCIÓN EQUIVOCADA",
+                    mistakeText: "DIREÇÃO ERRADA",
                     mistake: !0
                 });
                 return
@@ -84591,13 +84591,13 @@ const lae = je.View.extend({
                 n = e[t];
             if (t === e.length) {
                 this.model.setUpdate({
-                    infoText: "¡HECHO!"
+                    infoText: "PRONTO!"
                 });
                 return
             }
             this.model.setUpdate({
                 demoClass: n ? `swipe-${n.toLowerCase()}` : "",
-                infoText: n ? `DESLIZA HACIA ${n.replace("UP", "ARRIBA").replace("DOWN", "ABAJO").replace("RIGHT", "LA DERECHA").replace("LEFT", "LA IZQUIERDA")}` : ""
+                infoText: n ? `DESLIZE PARA ${n.replace("UP", "CIMA").replace("DOWN", "BAIXO").replace("RIGHT", "A DIREITA").replace("LEFT", "A ESQUERDA")}` : ""
             })
         },
         onSwipeEnd(t) {
@@ -84673,7 +84673,7 @@ const lae = je.View.extend({
         setup() {
             let t = this.model.get("wait") || 0;
             this.model.get("category") === "EMERGENCY" && (t = 500), this.throttledTap = X.exports.throttle(this.onTap, t, !0), this.listenTo(this.model, "change:tapsLeft", this.onTapsLeftChange), this.model.setUpdate({
-                infoText: "TOCA",
+                infoText: "TOQUE",
                 isWaiting: !1,
                 isWaitingForTimer: !1,
                 isWaitingForServer: !1
@@ -84734,7 +84734,7 @@ const lae = je.View.extend({
         useTaps: !0,
         setup() {
             this.model.setUpdate({
-                infoText: "TOCA",
+                infoText: "TOQUE",
                 isWaiting: !1,
                 tapsLeft: this.model.get("tapsRequired")
             })
@@ -84907,9 +84907,9 @@ const mae = `${_1}
             if (t.playerInfo = {
                     avatar: "Audience",
                     role: {
-                        id: "EL GATO"
+                        id: "O GATO"
                     },
-                    name: t.catName || "EL GATO"
+                    name: t.catName || "O GATO"
                 }, t.state !== "AudienceMechanic") return;
             const e = this.model.get("blob"),
                 n = e ? e.catTaskWorkingOn : null;
