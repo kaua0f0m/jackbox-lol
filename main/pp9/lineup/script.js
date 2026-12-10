@@ -12914,129 +12914,129 @@ ${r.message}`,
     se(co, "isPolyfilled", !1);
     let Gh = co;
     const h6 = {
-            BACK: "Back",
-            CANCEL: "Cancel",
-            CLOSE: "Close",
-            CONFIRM: "Confirm",
-            CREATE: "Create",
-            DELETE: "Delete",
-            DONE: "Done",
-            EDIT: "Edit",
+            BACK: "Voltar",
+            CANCEL: "Cancelar",
+            CLOSE: "Fechar",
+            CONFIRM: "Confirmar",
+            CREATE: "Criar",
+            DELETE: "Excluir",
+            DONE: "Pronto",
+            EDIT: "Editar",
             OK: "OK",
-            NEXT: "Next",
-            NO: "No",
-            PLAY: "Play",
-            PUBLISH: "Publish",
-            REMOVE: "Remove",
-            RESET: "Reset",
-            SUBMIT: "Submit",
-            TRY_AGAIN: "Try Again",
-            UNDO: "Undo",
-            YES: "Yes"
+            NEXT: "Próximo",
+            NO: "Não",
+            PLAY: "Jogar",
+            PUBLISH: "Publicar",
+            REMOVE: "Remover",
+            RESET: "Redefinir",
+            SUBMIT: "Enviar",
+            TRY_AGAIN: "Tentar de novo",
+            UNDO: "Desfazer",
+            YES: "Sim"
         },
         p6 = {
             UGC: {
-                VISIBILITY_CONTROLLER_OFF: "prompts hidden on players’ devices",
-                VISIBILITY_CONTROLLER_ON: "prompts shown on players’ devices",
-                VISIBILITY_SCREEN_OFF: "prompts hidden on game screen",
-                VISIBILITY_SCREEN_ON: "prompts shown on game screen"
+                VISIBILITY_CONTROLLER_OFF: "prompts ocultos nos dispositivos dos jogadores",
+                VISIBILITY_CONTROLLER_ON: "prompts exibidos nos dispositivos dos jogadores",
+                VISIBILITY_SCREEN_OFF: "prompts ocultos na tela do jogo",
+                VISIBILITY_SCREEN_ON: "prompts exibidos na tela do jogo"
             }
         },
         g6 = {
-            DISCONNECTED: "You have been disconnected.",
-            DRAWING_NOTHING: "You have to draw something!",
-            PLAYER_KICKED: "You have been kicked from the game by a moderator.",
-            ROOM_DESTROYED: "Thanks for playing!",
-            ROOM_DISCONNECTED: "Disconnected",
-            TEXT_NAUGHTY: "I’m afraid you can’t write that. Please be respectful of other players.",
-            TEXT_NOTHING: "You can’t enter nothing!",
-            TITLE: "Error"
+            DISCONNECTED: "Você foi desconectado.",
+            DRAWING_NOTHING: "Você precisa desenhar alguma coisa!",
+            PLAYER_KICKED: "Você foi expulso do jogo por um moderador.",
+            ROOM_DESTROYED: "Obrigado por jogar!",
+            ROOM_DISCONNECTED: "Desconectado",
+            TEXT_NAUGHTY: "Sinto muito, mas você não pode escrever isso. Respeite os outros jogadores.",
+            TEXT_NOTHING: "Você não pode enviar em branco!",
+            TITLE: "Erro"
         },
-        _6 = "LOADING",
+        _6 = "CARREGANDO",
         m6 = {
-            JOINED_COUNT: "{count} of {maxPlayers} players joined",
-            PLAYERS_NEEDED: "1 player needed to start | {count} players needed to start",
-            WAITING_FOR_VIP: "Waiting for {name} to start the game",
-            WAITING_FOR_GAMEPAD: "Waiting for the game to start",
-            GAME_STARTING: "Game is starting",
-            BUTTON_START: "Press to Start",
-            BUTTON_CANCEL: "Press to Cancel"
+            JOINED_COUNT: "{count} de {maxPlayers} jogadores entraram",
+            PLAYERS_NEEDED: "Falta 1 jogador para começar | Faltam {count} jogadores para começar",
+            WAITING_FOR_VIP: "Aguardando {name} iniciar o jogo",
+            WAITING_FOR_GAMEPAD: "Aguardando o início do jogo",
+            GAME_STARTING: "O jogo está começando",
+            BUTTON_START: "Toque para começar",
+            BUTTON_CANCEL: "Toque para cancelar"
         },
         v6 = {
-            GALLERY_LINK: "Visit the Gallery",
-            PLAY_AGAIN: "Play again?",
-            BUTTON_SAME_PLAYERS: "Same Players",
-            BUTTON_NEW_PLAYERS: "New Players"
+            GALLERY_LINK: "Visitar a Galeria",
+            PLAY_AGAIN: "Jogar de novo?",
+            BUTTON_SAME_PLAYERS: "Mesmos jogadores",
+            BUTTON_NEW_PLAYERS: "Novos jogadores"
         },
         y6 = {
-            AND: "AND",
-            OR: "OR"
+            AND: "E",
+            OR: "OU"
         },
         O6 = {
-            BUTTON_SKIP: "Skip",
-            BUTTON_NEXT: "Next",
-            BUTTON_DONE: "Let’s Go!"
+            BUTTON_SKIP: "Pular",
+            BUTTON_NEXT: "Próximo",
+            BUTTON_DONE: "Vamos lá!"
         },
         E6 = {
-            NAME: "AUDIENCE"
+            NAME: "PLATEIA"
         },
         b6 = {
-            EPISODE_REPORT: "Report Episode",
-            EPISODE_UNLOAD: "Unload Episode",
-            EPISODE_VIEW_AUTHOR: "View Author",
-            EPISODES_LOAD: "Load an episode by id:",
-            EPISODES_MENU: "Episodes Menu",
-            EPISODES_SELECT: "Or select an epsiode:",
-            EPISODES_WARNING: "Warning: user generated content is not rated",
+            EPISODE_REPORT: "Denunciar episódio",
+            EPISODE_UNLOAD: "Descarregar episódio",
+            EPISODE_VIEW_AUTHOR: "Ver autor",
+            EPISODES_LOAD: "Carregue um episódio pelo ID:",
+            EPISODES_MENU: "Menu de episódios",
+            EPISODES_SELECT: "Ou escolha um episódio:",
+            EPISODES_WARNING: "Aviso: conteúdo criado por usuários não tem classificação indicativa",
             INSTRUCTION: {
-                CREATE_TITLE: "first things first, enter a name for the episode that will contain all your prompts and hit create.",
-                LOAD: "create or load?",
-                PUBLISH: "publish your episode",
-                TITLE: "name your episode",
-                TOGGLE_VISIBILITY: "tap to show/hide prompts",
-                WRITE: "write your prompts"
+                CREATE_TITLE: "primeiro, dê um nome ao episódio que vai reunir todos os seus prompts e toque em criar.",
+                LOAD: "criar ou carregar?",
+                PUBLISH: "publique seu episódio",
+                TITLE: "dê um nome ao seu episódio",
+                TOGGLE_VISIBILITY: "toque para mostrar/ocultar os prompts",
+                WRITE: "escreva seus prompts"
             },
             WARNING: {
-                DELETE: "Are you sure you want to delete this episode?",
-                TOS: "By sharing content, you agree to our [tos]Terms of Service[/tos]",
-                TOS_AGREE: "agree and share"
+                DELETE: "Tem certeza de que quer excluir este episódio?",
+                TOS: "Ao compartilhar conteúdo, você concorda com nossos [tos]Termos de Serviço[/tos]",
+                TOS_AGREE: "concordar e compartilhar"
             },
-            BACK_TO_EPISODES: "back to episodes",
-            BACK_TO_MENU: "back to menu",
-            CREATE_NEW_EPISODE: "create a new episode",
-            PREVIOUS_EPISODES: "previous episodes",
-            PROMPT_ADD: "add prompt",
-            PROMPT_PLACEHOLDER: "enter a prompt",
-            PROMPTS_COUNT_HIDDEN: "({count} hidden)",
-            TITLE_PLACEHOLDER: "enter a title"
+            BACK_TO_EPISODES: "voltar aos episódios",
+            BACK_TO_MENU: "voltar ao menu",
+            CREATE_NEW_EPISODE: "criar um novo episódio",
+            PREVIOUS_EPISODES: "episódios anteriores",
+            PROMPT_ADD: "adicionar prompt",
+            PROMPT_PLACEHOLDER: "digite um prompt",
+            PROMPTS_COUNT_HIDDEN: "({count} ocultos)",
+            TITLE_PLACEHOLDER: "digite um título"
         },
         T6 = {
             BROADCASTER: {
-                SUBTEXT: "You have successfully connected your account to the Jackbox Audience Kit Twitch Extension.",
-                WARNING: "THIS ROOM DOESN'T HAVE THE AUDIENCE SETTING ENABLED"
+                SUBTEXT: "Você conectou sua conta à Extensão Jackbox Audience Kit da Twitch com sucesso.",
+                WARNING: "ESTA SALA NÃO TEM A OPÇÃO DE PLATEIA ATIVADA"
             },
             RECONNECTED: {
-                TEXT: "RECONNECTED",
-                SUBTEXT: "Have fun!"
+                TEXT: "RECONECTADO",
+                SUBTEXT: "Divirta-se!"
             },
             RECONNECTING: {
                 CONTROLLER: {
-                    TEXT: "CONNECTION INTERRUPTED",
-                    SUBTEXT: "Attempting to reconnect ({attempt} of 5)"
+                    TEXT: "CONEXÃO INTERROMPIDA",
+                    SUBTEXT: "Tentando reconectar ({attempt} de 5)"
                 },
                 GAME: {
-                    TEXT: "GAME CONNECTION INTERRUPTED",
-                    SUBTEXT: "Please wait while we attempt to reconnect"
+                    TEXT: "CONEXÃO DO JOGO INTERROMPIDA",
+                    SUBTEXT: "Aguarde enquanto tentamos reconectar"
                 }
             },
             PAUSED: {
-                TEXT: "THE GAME IS PAUSED",
-                SUBTEXT: "Anything you submit will still be sent to the game."
+                TEXT: "O JOGO ESTÁ PAUSADO",
+                SUBTEXT: "Tudo o que você enviar ainda será enviado ao jogo."
             }
         },
         S6 = {
-            SHARE: "Share",
-            COPY_TO_CLIPBOARD: "Copy to clipboard"
+            SHARE: "Compartilhar",
+            COPY_TO_CLIPBOARD: "Copiar para a área de transferência"
         },
         A6 = {
             ACTION: h6,
@@ -24435,7 +24435,7 @@ Url: ${fu(e)}`), !0)
                     const e = ((i = (n = this.fatalError) == null ? void 0 : n.event) == null ? void 0 : i.event_id) ?? "Unknown";
                     let t = "";
                     const r = (c = (o = this.fatalError) == null ? void 0 : o.hint) == null ? void 0 : c.originalException;
-                    return r ? typeof r == "string" ? t = r : t = r.message : t = "An unknown error occured", `Version:
+                    return r ? typeof r == "string" ? t = r : t = r.message : t = "Ocorreu um erro desconhecido", `Version:
 ${window.tv.manifest.loader.version}
 
 Event ID:
@@ -24468,9 +24468,9 @@ ${t}`
         pre = {
             class: "content"
         },
-        gre = cc(() => W("h1", null, "Se ha producido un error", -1)),
-        _re = cc(() => W("p", null, "¡Algo salió mal! Pero no te preocupes, puedes probar algunas cosas para seguir.", -1)),
-        mre = cc(() => W("ul", null, [W("li", null, "Refresh the page"), W("li", null, "Desactiva los bloqueadores de anuncios u otras extensiones del navegador."), W("li", null, "Comprueba tu conexión a Internet."), W("li", null, "Asegúrate de estar utilizando un navegador actualizado."), W("li", null, "Si eso no funciona, háznoslo saber.")], -1)),
+        gre = cc(() => W("h1", null, "Ocorreu um erro", -1)),
+        _re = cc(() => W("p", null, "Algo deu errado! Mas fique tranquilo: você pode tentar algumas coisas para continuar.", -1)),
+        mre = cc(() => W("ul", null, [W("li", null, "Atualize a página"), W("li", null, "Desative bloqueadores de anúncios ou outras extensões do navegador."), W("li", null, "Verifique sua conexão com a internet."), W("li", null, "Confira se você está usando um navegador atualizado."), W("li", null, "Se nada disso funcionar, avise a gente.")], -1)),
         vre = cc(() => W("hr", null, null, -1)),
         yre = {
             class: "error"
@@ -24479,7 +24479,7 @@ ${t}`
     function Ore(e, t, r, n, i, o) {
         return z(), ne("div", fre, [W("div", dre, [hre, W("div", pre, [gre, _re, mre, W("button", {
             onClick: t[0] || (t[0] = (...c) => e.onFeedbackClick && e.onFeedbackClick(...c))
-        }, "Dinos qué pasó"), vre, W("pre", yre, ut(e.message), 1)])])])
+        }, "Conte o que aconteceu"), vre, W("pre", yre, ut(e.message), 1)])])])
     }
     const Ere = ct(ure, [
             ["render", Ore],
@@ -28068,94 +28068,94 @@ ${t}`
             })
         },
         Sse = {
-            FROM: "from",
-            TO: "{left} to {right}",
-            TO_WITH_TRASH: "{left} to {right}, over the trash",
-            UNABLE: "blocked",
-            DROPPING: "{player} is dropping {text}",
-            PLACED: "{player} placed {text} at {left} to {right}",
-            PLACED_IN_TRASH: "{player} placed {text} in the trash"
+            FROM: "de",
+            TO: "de {left} a {right}",
+            TO_WITH_TRASH: "de {left} a {right}, em cima do lixo",
+            UNABLE: "bloqueado",
+            DROPPING: "{player} está soltando {text}",
+            PLACED: "{player} colocou {text} de {left} a {right}",
+            PLACED_IN_TRASH: "{player} jogou {text} no lixo"
         },
         Ase = {
-            LEFT: "left",
-            RIGHT: "right",
-            SLAM: "slam",
-            FEED: "feed",
-            YOU_UP_NEXT: "you are[line]up next[/line]",
-            IS_UP_NEXT: "up next[line]{name}[/line]",
-            OTHER_TEAM: "up now[line]{team}[/line]",
-            TOO_LATE: "this round is already in progress",
-            UP_NEXT: "up next",
-            QUIXORTING: "quixorting",
+            LEFT: "esquerda",
+            RIGHT: "direita",
+            SLAM: "jogar",
+            FEED: "alimentar",
+            YOU_UP_NEXT: "você é[line]o próximo[/line]",
+            IS_UP_NEXT: "próximo[line]{name}[/line]",
+            OTHER_TEAM: "agora[line]{team}[/line]",
+            TOO_LATE: "esta rodada já está em andamento",
+            UP_NEXT: "a seguir",
+            QUIXORTING: "quixortando",
             FINAL: "final",
-            MUTE: "mute",
-            UNMUTE: "unmute",
-            TRASH: "trash",
-            ATTENTION: "! woah there !",
-            ATTENTION_MESSAGE: "you are at capacity and must trash a block before placing another one"
+            MUTE: "silenciar",
+            UNMUTE: "reativar som",
+            TRASH: "lixo",
+            ATTENTION: "! calma aí !",
+            ATTENTION_MESSAGE: "você está no limite e precisa jogar um bloco no lixo antes de colocar outro"
         },
         wse = {
-            CIRCUS_ACTION: "blow up",
-            CIRCUS_TITLE: "Blow up the balloon[i](and keep your device awake)[/i]",
-            FEYTWEE_ACTION: "water",
-            FEYTWEE_TITLE: "Water the flower[i](and keep your device awake)[/i]",
-            LAMPOON_ACTION: "feed",
-            LAMPOON_TITLE: "Feed the Jester[i](and keep your device awake)[/i]",
-            HECTOR_ACTION: "drop",
-            HECTOR_TITLE: "Drop a Science Pellet[i](and keep your device awake)[/i]",
-            TRASH_ACTION: "feed",
-            TRASH_TITLE: "Feed the Trash Monster[i](and keep your device awake)[/i]"
+            CIRCUS_ACTION: "encher",
+            CIRCUS_TITLE: "Encha o balão[i](e mantenha seu dispositivo ativo)[/i]",
+            FEYTWEE_ACTION: "regar",
+            FEYTWEE_TITLE: "Regue a flor[i](e mantenha seu dispositivo ativo)[/i]",
+            LAMPOON_ACTION: "alimentar",
+            LAMPOON_TITLE: "Alimente o Bobo da Corte[i](e mantenha seu dispositivo ativo)[/i]",
+            HECTOR_ACTION: "soltar",
+            HECTOR_TITLE: "Solte uma Pílula de Ciência[i](e mantenha seu dispositivo ativo)[/i]",
+            TRASH_ACTION: "alimentar",
+            TRASH_TITLE: "Alimente o Monstro do Lixo[i](e mantenha seu dispositivo ativo)[/i]"
         },
         Ise = {
-            BOGO_TITLE: "bogo-a-go-go",
-            BUBBLE_TITLE: "bubbly bubblesort",
-            HEAP_TITLE: "heaps of fun",
-            INSERTION_TITLE: "insertion excursion",
-            MERGE_TITLE: "meep meep merge",
-            QUICK_TITLE: "quick! sort!",
-            RADIX_TITLE: "rad radix",
-            SELECTION_TITLE: "super selection"
+            BOGO_TITLE: "bogo-vai-e-vem",
+            BUBBLE_TITLE: "bubblesort borbulhante",
+            HEAP_TITLE: "diversão aos montes",
+            INSERTION_TITLE: "excursão por inserção",
+            MERGE_TITLE: "bip-bip mescla",
+            QUICK_TITLE: "rápido! ordene!",
+            RADIX_TITLE: "radix radical",
+            SELECTION_TITLE: "seleção super"
         },
         Cse = {
-            GET_READY: "GET READY",
-            TAP_TO_TRASH: "TAP TO TRASH"
+            GET_READY: "PREPARE-SE",
+            TAP_TO_TRASH: "TOQUE PARA JOGAR NO LIXO"
         },
         $se = {
-            AVATAR_BEE: "a bee like robot shaped like a pill with rapidly flapping wings and a drill bit for a tail",
-            AVATAR_BOX: "a sad upside-down cardboard box that seems to also be a robot who flaps its flaps to fly",
-            AVATAR_CLAMP: "a stout geometric robot with a pointy head and an opening/closing clamp for a mouth",
-            AVATAR_CRAB: "a big robot with a screen for a head and large crab pinchers for hands",
-            AVATAR_DRONE: "a long skinny drone robot with wide eyes and two propellers for flying",
-            AVATAR_GOOP: "a liquidy robot with a spinning head and one big light for an eye",
-            AVATAR_MAGNET: "a large horseshoe magnet with a human mouth and one big eye on top",
-            AVATAR_SPIDER: "a sneaky spider robot with 4 creepy eyes and a web coming out of it's head",
-            AVATAR_STAR: "a super cool robot with sunglasses, drills for hands and big bright smile",
-            AVATAR_TOP: "a derpy top robot with two googly eyes and a fast spinning body to hover",
-            AVATAR_TOY: "a spherical robot with hexagonal pipes for arms and a nose",
-            AVATAR_TV: "a tv screen robot that has a face on the front and various tools poking out of its head",
-            CHOOSE_AVATAR: "Choose your avatar",
-            CHOOSE_TEAM: "Choose your team",
-            CHOOSE_TEAM_AUDIENCE: "Choose the team you would like to join"
+            AVATAR_BEE: "um robô parecido com abelha, em formato de pílula, com asas batendo rapidamente e uma broca no lugar da cauda",
+            AVATAR_BOX: "uma caixa de papelão triste de cabeça para baixo que parece ser também um robô e bate as abas para voar",
+            AVATAR_CLAMP: "um robô geométrico atarracado, com cabeça pontuda e uma garra que abre e fecha no lugar da boca",
+            AVATAR_CRAB: "um robô grande com uma tela no lugar da cabeça e grandes pinças de caranguejo no lugar das mãos",
+            AVATAR_DRONE: "um robô drone longo e fino, com olhos arregalados e duas hélices para voar",
+            AVATAR_GOOP: "um robô líquido com a cabeça girando e uma luz grande no lugar de um olho",
+            AVATAR_MAGNET: "um grande ímã em formato de ferradura com uma boca humana e um olho grande em cima",
+            AVATAR_SPIDER: "um robô aranha furtivo com 4 olhos assustadores e uma teia saindo da cabeça",
+            AVATAR_STAR: "um robô superdescolado com óculos escuros, brocas no lugar das mãos e um sorriso enorme e brilhante",
+            AVATAR_TOP: "um robô pião desengonçado com dois olhos arregalados e o corpo girando rápido para pairar",
+            AVATAR_TOY: "um robô esférico com canos hexagonais no lugar dos braços e um nariz",
+            AVATAR_TV: "um robô de tela de TV com um rosto na frente e várias ferramentas saindo da cabeça",
+            CHOOSE_AVATAR: "Escolha seu avatar",
+            CHOOSE_TEAM: "Escolha seu time",
+            CHOOSE_TEAM_AUDIENCE: "Escolha o time em que você quer entrar"
         },
         Rse = {
-            TITLE: "QUIXTIPS",
-            STACKED: "Blocks placed right smack dab on top of each other are ordered bottom to top!",
-            BREAK: "Undisposed trash breaks your streaks!",
-            DECOY: "Watch out for wrong answers! Trash 'em!",
-            BLOCKING: "Careful not to block the trash!",
-            MUTE: "You can mute the turn notifications!",
-            LAG: "Battling lag? Your device has real-time positions!",
-            KEYBOARD: "On a computer? Use your keyboard!",
-            CLEARING: "Streaks clear any crystal block they touch!",
-            CRYSTALIZED: "Blocks not in a streak become crystallized!"
+            TITLE: "DICAS DE QUIXORT",
+            STACKED: "Blocos colocados exatamente um em cima do outro são ordenados de baixo para cima!",
+            BREAK: "Lixo não descartado quebra suas sequências!",
+            DECOY: "Cuidado com as respostas erradas! Jogue-as no lixo!",
+            BLOCKING: "Cuidado para não bloquear o lixo!",
+            MUTE: "Você pode silenciar as notificações de vez!",
+            LAG: "Lutando contra o lag? Seu dispositivo tem as posições em tempo real!",
+            KEYBOARD: "Está no computador? Use o teclado!",
+            CLEARING: "As sequências limpam qualquer bloco de cristal que tocarem!",
+            CRYSTALIZED: "Blocos fora de uma sequência viram cristal!"
         },
         Nse = {
-            THANKS: "Thanks for playing!",
-            NOT_READY: "The gallery for this Quixort game is not quite ready :(",
-            PAGE_TITLE: "Quixort Gallery"
+            THANKS: "Obrigado por jogar!",
+            NOT_READY: "A galeria deste jogo de Quixort ainda não está pronta :(",
+            PAGE_TITLE: "Galeria do Quixort"
         },
-        kse = "trash",
-        Lse = "wait",
+        kse = "lixo",
+        Lse = "aguarde",
         Pse = {
             ARIA: Sse,
             FALLING: Ase,
