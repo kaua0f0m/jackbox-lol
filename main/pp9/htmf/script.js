@@ -19645,143 +19645,143 @@ class iy {
     }
 }
 const zK = {
-        BACK: "Back",
-        CANCEL: "Cancel",
-        CLOSE: "Close",
-        CONFIRM: "Confirm",
-        CREATE: "Create",
-        DELETE: "Delete",
-        DONE: "Done",
-        EDIT: "Edit",
+        BACK: "Voltar",
+        CANCEL: "Cancelar",
+        CLOSE: "Fechar",
+        CONFIRM: "Confirmar",
+        CREATE: "Criar",
+        DELETE: "Excluir",
+        DONE: "Pronto",
+        EDIT: "Editar",
         OK: "OK",
-        NEXT: "Next",
-        NO: "No",
-        PLAY: "Play",
-        PUBLISH: "Publish",
-        REMOVE: "Remove",
-        RESET: "Reset",
-        SUBMIT: "Submit",
-        TRY_AGAIN: "Try Again",
-        UNDO: "Undo",
-        YES: "Yes"
+        NEXT: "Próximo",
+        NO: "Não",
+        PLAY: "Jogar",
+        PUBLISH: "Publicar",
+        REMOVE: "Remover",
+        RESET: "Redefinir",
+        SUBMIT: "Enviar",
+        TRY_AGAIN: "Tentar de novo",
+        UNDO: "Desfazer",
+        YES: "Sim"
     },
     JK = {
         UGC: {
-            VISIBILITY_CONTROLLER_OFF: "prompts hidden on players’ devices",
-            VISIBILITY_CONTROLLER_ON: "prompts shown on players’ devices",
-            VISIBILITY_SCREEN_OFF: "prompts hidden on game screen",
-            VISIBILITY_SCREEN_ON: "prompts shown on game screen"
+            VISIBILITY_CONTROLLER_OFF: "prompts ocultos nos dispositivos dos jogadores",
+            VISIBILITY_CONTROLLER_ON: "prompts exibidos nos dispositivos dos jogadores",
+            VISIBILITY_SCREEN_OFF: "prompts ocultos na tela do jogo",
+            VISIBILITY_SCREEN_ON: "prompts exibidos na tela do jogo"
         }
     },
     ZK = {
-        DISCONNECTED: "You have been disconnected.",
-        DRAWING_NOTHING: "You have to draw something!",
-        PLAYER_KICKED: "You have been kicked from the game by a moderator.",
-        ROOM_DESTROYED: "Thanks for playing!",
-        ROOM_DISCONNECTED: "Disconnected",
-        TEXT_NAUGHTY: "I’m afraid you can’t write that. Please be respectful of other players.",
-        TEXT_NOTHING: "You can’t enter nothing!",
-        TITLE: "Error"
+        DISCONNECTED: "Você foi desconectado.",
+        DRAWING_NOTHING: "Você precisa desenhar alguma coisa!",
+        PLAYER_KICKED: "Você foi expulso do jogo por um moderador.",
+        ROOM_DESTROYED: "Obrigado por jogar!",
+        ROOM_DISCONNECTED: "Desconectado",
+        TEXT_NAUGHTY: "Sinto muito, mas você não pode escrever isso. Respeite os outros jogadores.",
+        TEXT_NOTHING: "Você não pode enviar em branco!",
+        TITLE: "Erro"
     },
-    QK = "LOADING",
+    QK = "CARREGANDO",
     eM = {
-        JOINED_COUNT: "{count} of {maxPlayers} players joined",
-        PLAYERS_NEEDED: "1 player needed to start | {count} players needed to start",
-        WAITING_FOR_VIP: "Waiting for {name} to start the game",
-        WAITING_FOR_GAMEPAD: "Waiting for the game to start",
-        WAITING_FOR_NEW_GAME: "Waiting for a new game to start",
-        GAME_STARTING: "Game is starting",
-        BUTTON_START: "Press to Start",
-        BUTTON_CANCEL: "Press to Cancel"
+        JOINED_COUNT: "{count} de {maxPlayers} jogadores entraram",
+        PLAYERS_NEEDED: "Falta 1 jogador para começar | Faltam {count} jogadores para começar",
+        WAITING_FOR_VIP: "Aguardando {name} iniciar o jogo",
+        WAITING_FOR_GAMEPAD: "Aguardando o início do jogo",
+        WAITING_FOR_NEW_GAME: "Aguardando o início de um novo jogo",
+        GAME_STARTING: "O jogo está começando",
+        BUTTON_START: "Toque para começar",
+        BUTTON_CANCEL: "Toque para cancelar"
     },
     tM = {
-        GALLERY_LINK: "Visit the Gallery",
-        NEW_GAME_STARTED: "A new game has started",
-        PLAY_AGAIN: "Play again?",
-        THANKS_FOR_PLAYING: "Thanks for playing!",
-        BUTTON_GO_TO_GAME: "Go to game",
-        BUTTON_GO_TO_JACKBOX: "Back to jackbox.lol",
-        BUTTON_SAME_PLAYERS: "Same players",
-        BUTTON_NEW_PLAYERS: "New players"
+        GALLERY_LINK: "Visitar a Galeria",
+        NEW_GAME_STARTED: "Um novo jogo começou",
+        PLAY_AGAIN: "Jogar de novo?",
+        THANKS_FOR_PLAYING: "Obrigado por jogar!",
+        BUTTON_GO_TO_GAME: "Ir para o jogo",
+        BUTTON_GO_TO_JACKBOX: "Voltar ao jackbox.lol",
+        BUTTON_SAME_PLAYERS: "Mesmos jogadores",
+        BUTTON_NEW_PLAYERS: "Novos jogadores"
     },
     rM = {
-        AND: "AND",
-        OR: "OR"
+        AND: "E",
+        OR: "OU"
     },
     nM = {
-        BUTTON_SKIP: "Skip",
-        BUTTON_NEXT: "Next",
-        BUTTON_DONE: "Let’s Go!"
+        BUTTON_SKIP: "Pular",
+        BUTTON_NEXT: "Próximo",
+        BUTTON_DONE: "Vamos lá!"
     },
     iM = {
-        NAME: "AUDIENCE"
+        NAME: "PLATEIA"
     },
     sM = {
         CART: {
-            CHECK_OUT: "Check out",
-            EMPTY: "Your cart is empty",
-            TITLE: "Shopping Cart",
+            CHECK_OUT: "Finalizar compra",
+            EMPTY: "Seu carrinho está vazio",
+            TITLE: "Carrinho de compras",
             TOTAL: "Total"
         }
     },
     aM = {
-        EPISODE_REPORT: "Report Episode",
-        EPISODE_UNLOAD: "Unload Episode",
-        EPISODE_VIEW_AUTHOR: "View Author",
-        EPISODES_LOAD: "Load an episode by id:",
-        EPISODES_MENU: "Episodes Menu",
-        EPISODES_SELECT: "Or select an epsiode:",
-        EPISODES_WARNING: "Warning: user generated content is not rated",
+        EPISODE_REPORT: "Denunciar episódio",
+        EPISODE_UNLOAD: "Descarregar episódio",
+        EPISODE_VIEW_AUTHOR: "Ver autor",
+        EPISODES_LOAD: "Carregue um episódio pelo ID:",
+        EPISODES_MENU: "Menu de episódios",
+        EPISODES_SELECT: "Ou escolha um episódio:",
+        EPISODES_WARNING: "Aviso: conteúdo criado por usuários não tem classificação indicativa",
         INSTRUCTION: {
-            CREATE_TITLE: "first things first, enter a name for the episode that will contain all your prompts and hit create.",
-            LOAD: "create or load?",
-            PUBLISH: "publish your episode",
-            TITLE: "name your episode",
-            TOGGLE_VISIBILITY: "tap to show/hide prompts",
-            WRITE: "write your prompts"
+            CREATE_TITLE: "primeiro, dê um nome ao episódio que vai reunir todos os seus prompts e toque em criar.",
+            LOAD: "criar ou carregar?",
+            PUBLISH: "publique seu episódio",
+            TITLE: "dê um nome ao seu episódio",
+            TOGGLE_VISIBILITY: "toque para mostrar/ocultar os prompts",
+            WRITE: "escreva seus prompts"
         },
         WARNING: {
-            DELETE: "Are you sure you want to delete this episode?",
-            TOS: "By sharing content, you agree to our [tos]Terms of Service[/tos]",
-            TOS_AGREE: "agree and share"
+            DELETE: "Tem certeza de que quer excluir este episódio?",
+            TOS: "Ao compartilhar conteúdo, você concorda com nossos [tos]Termos de Serviço[/tos]",
+            TOS_AGREE: "concordar e compartilhar"
         },
-        BACK_TO_EPISODES: "back to episodes",
-        BACK_TO_MENU: "back to menu",
-        CREATE_NEW_EPISODE: "create a new episode",
-        PREVIOUS_EPISODES: "previous episodes",
-        PROMPT_ADD: "add prompt",
-        PROMPT_PLACEHOLDER: "enter a prompt",
-        PROMPTS_COUNT_HIDDEN: "({count} hidden)",
-        TITLE_PLACEHOLDER: "enter a title"
+        BACK_TO_EPISODES: "voltar aos episódios",
+        BACK_TO_MENU: "voltar ao menu",
+        CREATE_NEW_EPISODE: "criar um novo episódio",
+        PREVIOUS_EPISODES: "episódios anteriores",
+        PROMPT_ADD: "adicionar prompt",
+        PROMPT_PLACEHOLDER: "digite um prompt",
+        PROMPTS_COUNT_HIDDEN: "({count} ocultos)",
+        TITLE_PLACEHOLDER: "digite um título"
     },
     oM = {
         BROADCASTER: {
-            SUBTEXT: "You have successfully connected your account to the Jackbox Audience Kit Twitch Extension.",
-            WARNING: "THIS ROOM DOESN'T HAVE THE AUDIENCE SETTING ENABLED"
+            SUBTEXT: "Você conectou sua conta à Extensão Jackbox Audience Kit da Twitch com sucesso.",
+            WARNING: "ESTA SALA NÃO TEM A OPÇÃO DE PLATEIA ATIVADA"
         },
         RECONNECTED: {
-            TEXT: "RECONNECTED",
-            SUBTEXT: "Have fun!"
+            TEXT: "RECONECTADO",
+            SUBTEXT: "Divirta-se!"
         },
         RECONNECTING: {
             CONTROLLER: {
-                TEXT: "CONNECTION INTERRUPTED",
-                SUBTEXT: "Attempting to reconnect ({attempt} of 5)"
+                TEXT: "CONEXÃO INTERROMPIDA",
+                SUBTEXT: "Tentando reconectar ({attempt} de 5)"
             },
             GAME: {
-                TEXT: "GAME CONNECTION INTERRUPTED",
-                SUBTEXT: "Please wait while we attempt to reconnect"
+                TEXT: "CONEXÃO DO JOGO INTERROMPIDA",
+                SUBTEXT: "Aguarde enquanto tentamos reconectar"
             }
         },
         PAUSED: {
-            TEXT: "THE GAME IS PAUSED",
-            SUBTEXT: "Anything you submit will still be sent to the game."
+            TEXT: "O JOGO ESTÁ PAUSADO",
+            SUBTEXT: "Tudo o que você enviar ainda será enviado ao jogo."
         }
     },
     lM = {
-        SHARE: "Share",
-        COPY_TO_CLIPBOARD: "Copy to clipboard",
-        COPIED: "Copied"
+        SHARE: "Compartilhar",
+        COPY_TO_CLIPBOARD: "Copiar para a área de transferência",
+        COPIED: "Copiado"
     },
     uM = {
         ACTION: zK,
@@ -31667,7 +31667,7 @@ const eie = gt({
                 const t = ((s = (n = this.fatalError) == null ? void 0 : n.event) == null ? void 0 : s.event_id) ?? "Unknown";
                 let e = "";
                 const r = (u = (a = this.fatalError) == null ? void 0 : a.hint) == null ? void 0 : u.originalException;
-                return r ? typeof r == "string" ? e = r : e = r.message : e = "An unknown error occured", `Version:
+                return r ? typeof r == "string" ? e = r : e = r.message : e = "Ocorreu um erro desconhecido", `Version:
 ${window.tv.manifest.loader.version}
 
 Event ID:
@@ -31700,9 +31700,9 @@ ${e}`
     iie = {
         class: "content"
     },
-    sie = gl(() => P("h1", null, "Se ha producido un error", -1)),
-    aie = gl(() => P("p", null, "¡Algo salió mal! Pero no te preocupes, puedes probar algunas cosas para seguir.", -1)),
-    oie = gl(() => P("ul", null, [P("li", null, "Refresh the page"), P("li", null, "Desactiva los bloqueadores de anuncios u otras extensiones del navegador."), P("li", null, "Comprueba tu conexión a Internet."), P("li", null, "Asegúrate de estar utilizando un navegador actualizado."), P("li", null, "Si eso no funciona, háznoslo saber.")], -1)),
+    sie = gl(() => P("h1", null, "Ocorreu um erro", -1)),
+    aie = gl(() => P("p", null, "Algo deu errado! Mas fique tranquilo: você pode tentar algumas coisas para continuar.", -1)),
+    oie = gl(() => P("ul", null, [P("li", null, "Atualize a página"), P("li", null, "Desative bloqueadores de anúncios ou outras extensões do navegador."), P("li", null, "Verifique sua conexão com a internet."), P("li", null, "Confira se você está usando um navegador atualizado."), P("li", null, "Se nada disso funcionar, avise a gente.")], -1)),
     lie = gl(() => P("hr", null, null, -1)),
     uie = {
         class: "error"
@@ -31711,7 +31711,7 @@ ${e}`
 function fie(t, e, r, n, s, a) {
     return G(), X("div", tie, [P("div", rie, [nie, P("div", iie, [sie, aie, oie, P("button", {
         onClick: e[0] || (e[0] = (...u) => t.onFeedbackClick && t.onFeedbackClick(...u))
-    }, "Dinos qué pasó"), lie, P("pre", uie, ve(t.message), 1)])])])
+    }, "Conte o que aconteceu"), lie, P("pre", uie, ve(t.message), 1)])])])
 }
 const cie = at(eie, [
         ["render", fie],
@@ -35302,133 +35302,131 @@ const doe = t => {
         })
     },
     goe = {
-        BANNER: "Advantage",
-        INSTRUCTIONS: "Make a Choice"
+        BANNER: "Vantagem",
+        INSTRUCTIONS: "Faça uma escolha"
     },
     _oe = {
         AVATAR: {
-            AUDIENCE: "blocky television with antenna and on-screen eyeball",
-            BLUE: "blue, masculine face with glasses and mustache covering mouth",
-            BROWN: "brown, masculine face with age wrinkles and bushy beard",
-            CYAN: "cyan, feminine face with half-lidded eyes and hair swooped to one side",
-            GENE: "gray, androgynous face of the loveably milquetoast figure, Gene",
-            GRAY: "gray, alien face with oval-shaped eyes and vertical nostrils",
-            GREEN: "green, masculine face with short hair, cleft chin, and rounded trim mustache",
-            MAGENTA: "magenta, feminine face with prominent nose and right eye covered by hair",
-            ORANGE: "orange, feminine face with beauty mark and left eye covered by hair",
-            PINK: "pink, androgynous face with spiky rockstar hair and nose ring",
-            PURPLE: "purple, androgynous face with round glasses and sleepy expression",
-            RED: "red, feminine face with headband and hair ending in curl",
-            TEAL: "teal, feminine face with mop of hair and pleasant expression",
-            YELLOW: "yellow, masculine face with square shape and slight smile"
+            AUDIENCE: "televisão quadrada com antena e um globo ocular na tela",
+            BLUE: "rosto azul masculino com óculos e bigode cobrindo a boca",
+            BROWN: "rosto marrom masculino com rugas de idade e barba espessa",
+            CYAN: "rosto ciano feminino com olhos entreabertos e cabelo jogado para um lado",
+            GENE: "rosto cinza andrógino da figura adoravelmente sem graça, Gene",
+            GRAY: "rosto cinza alienígena com olhos ovais e narinas verticais",
+            GREEN: "rosto verde masculino com cabelo curto, queixo fendido e bigode redondo aparado",
+            MAGENTA: "rosto magenta feminino com nariz proeminente e o olho direito coberto pelo cabelo",
+            ORANGE: "rosto laranja feminino com pinta e o olho esquerdo coberto pelo cabelo",
+            PINK: "rosto rosa andrógino com cabelo espetado de roqueiro e piercing no nariz",
+            PURPLE: "rosto roxo andrógino com óculos redondos e expressão sonolenta",
+            RED: "rosto vermelho feminino com tiara e cabelo terminando em cacho",
+            TEAL: "rosto verde-azulado feminino com um monte de cabelo e expressão agradável",
+            YELLOW: "rosto amarelo masculino de formato quadrado e leve sorriso"
         },
-        DOOR: "open door with an arrow pointing away from it",
+        DOOR: "porta aberta com uma seta apontando para fora",
         ENVELOPE: {
-            CLOSED: "closed envelope",
-            EMPTY: "faded, inactive envelope",
-            NEW: "closed envelope with new results inside",
-            OPEN: "open envelope"
+            CLOSED: "envelope fechado",
+            EMPTY: "envelope apagado e inativo",
+            NEW: "envelope fechado com novos resultados dentro",
+            OPEN: "envelope aberto"
         },
-        NOTIFICATION: "notification circle"
+        NOTIFICATION: "círculo de notificação"
     },
     moe = {
-        BANNER: "Challenge",
+        BANNER: "Desafio",
         INSTRUCTIONS: {
-            ANSWER: "Submit Your Answer",
-            INTRO: "Introduce Yourself",
-            CONNECTION: "Connect with Somebody",
-            QUICKIE: "Answer Anonymously",
-            FIRESTARTER: "Start Some Drama",
-            FINALE: "Make Your Case"
+            ANSWER: "Envie sua resposta",
+            INTRO: "Apresente-se",
+            CONNECTION: "Conecte-se com alguém",
+            QUICKIE: "Responda anonimamente",
+            FIRESTARTER: "Arranje uma confusão",
+            FINALE: "Defenda seu caso"
         }
     },
     Toe = {
-        BANNER: "Elimination"
+        BANNER: "Eliminação"
     },
-    Roe = "1 character remaining | {num} characters remaining",
+    Roe = "1 personagem restante | {num} personagens restantes",
     voe = {
-        PICKS: "picks",
-        WITH: "with"
+        PICKS: "escolhe",
+        WITH: "com"
     },
     yoe = {
-        INSTRUCTIONS: "Who should leave?",
-        PLACEHOLDER: "What did they do to deserve this?"
+        INSTRUCTIONS: "Quem deve sair?",
+        PLACEHOLDER: "O que eles fizeram para merecer isso?"
     },
-    boe = "Finale",
-    xoe = "Finished",
+    boe = "Final",
+    xoe = "Terminou",
     Aoe = {
         ARIA: {
-            FLAIR: "Write your own detail"
+            FLAIR: "Escreva seu próprio detalhe"
         },
         BANNER: {
-            JOIN: "Join Game",
-            START: "Start Game"
+            JOIN: "Entrar no jogo",
+            START: "Iniciar jogo"
         },
         INSTRUCTIONS: {
-            AVATAR: "Choose your avatar",
-            FLAIR: "Choose a detail about your character",
+            AVATAR: "Escolha seu avatar",
+            FLAIR: "Escolha um detalhe sobre o seu personagem",
             NAME: {
-                HEADER: "Confirm Your Name",
-                DESCRIPTION: `Other players will see your name.
-Make sure you like it before the competition begins!`,
-                WARNING: `NOTE:
-Variations of the name you've chosen may also appear in the game.`
+                HEADER: "Confirme seu nome",
+                DESCRIPTION: "Os outros jogadores vão ver o seu nome.\\nConfira se você gosta dele antes de a competição começar!",
+                WARNING: "OBS:\\nVariações do nome que você escolheu também podem aparecer no jogo."
             },
-            PRONOUN: "Which pronouns should we use?"
+            PRONOUN: "Quais pronomes devemos usar?"
         },
         PLACEHOLDER: {
-            FLAIR: "Write your own..."
+            FLAIR: "Escreva o seu..."
         },
         PRONOUN: {
-            FEMININE: "she/her",
-            MASCULINE: "he/him",
-            NEUTER: "they/them"
+            FEMININE: "ela/dela",
+            MASCULINE: "ele/dele",
+            NEUTER: "elu/delu"
         },
-        USE_THIS: "Use This"
+        USE_THIS: "Usar este"
     },
-    Soe = "Points",
-    Loe = "Audience Poll",
+    Soe = "Pontos",
+    Loe = "Votação da plateia",
     Coe = {
         DESCRIPTION: {
-            NEW_PLAYERS: "New cast, fresh attitudes!",
-            SAME_PLAYERS: "Continue this journey where the season left off...",
-            RESET_SCORES: "with reset scores!"
+            NEW_PLAYERS: "Elenco novo, atitudes novas!",
+            SAME_PLAYERS: "Continue esta jornada de onde a temporada parou...",
+            RESET_SCORES: "com as pontuações zeradas!"
         }
     },
     Noe = {
         CHALLENGE: {
-            WINNER: "Challenge Winner",
-            WHO_VOTED: "Who Voted For Me?"
+            WINNER: "Vencedor do desafio",
+            WHO_VOTED: "Quem votou em mim?"
         },
         ELIMINATION: {
             WHO_VOTED: {
-                LAST_ROUND: "Who Tried To Eliminate Me Last Round?",
-                THIS_ROUND: "Who Voted To Eliminate Me?"
+                LAST_ROUND: "Quem tentou me eliminar na rodada passada?",
+                THIS_ROUND: "Quem votou para me eliminar?"
             }
         },
-        EVERYONE: "EVERYONE",
-        NO_ONE: "NO ONE",
+        EVERYONE: "TODO MUNDO",
+        NO_ONE: "NINGUÉM",
         SUFFIX: {
             CHALLENGE: {
-                EVERYONE: ["You're a star!", "Don't get cocky.", "Nailing it.", "You're having a moment."],
-                NO_ONE: ["Deal with it.", "Time to get noticed!", "Step it up.", "Get on the radar!", "You're blowing it.", "Fix this.", "Scared?", "Change it up!", "😢"]
+                EVERYONE: ["Você é uma estrela!", "Não se ache.", "Mandando bem.", "Você está num bom momento."],
+                NO_ONE: ["Aceite isso.", "Hora de ser notado!", "Melhore.", "Entre no radar!", "Você está estragando tudo.", "Conserte isso.", "Com medo?", "Mude o jogo!", "😢"]
             },
             ELIMINATION: {
-                EVERYONE: ["You're the villain.", "Literally everyone.", "Think about that.", "Figure it out.", "😢"],
-                NO_ONE: ["Enjoy it.", "Exhale.", "You're safe for now."]
+                EVERYONE: ["Você é o vilão.", "Literalmente todo mundo.", "Pense nisso.", "Descubra o que fazer.", "😢"],
+                NO_ONE: ["Aproveite.", "Respire fundo.", "Você está a salvo por enquanto."]
             }
         }
     },
     Ioe = {
-        SKIP: "Press to Skip Tutorials"
+        SKIP: "Toque para pular os tutoriais"
     },
     Ooe = {
         GOODBYE: {
-            DONE: "I'm Done"
+            DONE: "Terminei"
         },
         PLACEHOLDER: {
-            GOODBYE: "Say goodbye... or don't!",
-            WRITE: "Write your answer..."
+            GOODBYE: "Diga adeus... ou não!",
+            WRITE: "Escreva sua resposta..."
         }
     },
     woe = {
