@@ -9384,6 +9384,38 @@ const VK = [{
         directory: "ppad/captcha",
         categoryId: "CaptchaGame",
         features: ["moderation", "kicking"]
+    }, {
+        name: "Doominate",
+        tag: "you-ruined-it",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/you-ruined-it",
+        categoryId: "YouRuinedItGame",
+        features: ["moderation", "kicking"]
+    }, {
+        name: "Hear Say",
+        tag: "mic-game",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/sfx",
+        categoryId: "MicGameGame",
+        features: ["moderation", "kicking"]
+    }, {
+        name: "Cookie Haus",
+        tag: "cookies",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/cookies",
+        categoryId: "CookiesGameGame",
+        features: ["moderation", "kicking"]
+    }, {
+        name: "Suspectives",
+        tag: "dirty-detectives",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/dirty-detectives",
+        categoryId: "DirtyDetectivesGame",
+        features: ["moderation", "kicking"]
     }],
     fS = t => VK.find(e => e.tag === t || e.galleryId === t || e.categoryId === t);
 

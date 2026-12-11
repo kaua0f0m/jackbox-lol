@@ -15538,6 +15538,50 @@ const N3 = [{
         directory: "ppad/captcha",
         categoryId: "CAPTCHAGame",
         features: ["moderation", "kicking"]
+    }, {
+        name: "Doominate",
+        tag: "you-ruined-it",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/you-ruined-it",
+        features: ["moderation", "kicking"],
+        categoryId: "YouRuinedItGame",
+        galleryId: "doominate"
+    }, {
+        name: "Legends of Trivia",
+        tag: "trivia-rpg",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/trivia-rpg",
+        features: ["kicking"],
+        galleryId: "legends-of-trivia"
+    }, {
+        name: "Hear Say",
+        tag: "mic-game",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/sfx",
+        features: ["moderation", "kicking", "microphone"],
+        categoryId: "MicGameGame",
+        galleryId: "hear-say"
+    }, {
+        name: "Cookie Haus",
+        tag: "cookies",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/cookies",
+        features: ["moderation", "kicking", "gpu"],
+        categoryId: "CookiesGameGame",
+        galleryId: "cookie-haus"
+    }, {
+        name: "Suspectives",
+        tag: "dirty-detectives",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/dirty-detectives",
+        features: ["moderation", "kicking"],
+        categoryId: "DirtyDetectivesGame",
+        galleryId: "suspectives"
     }],
     eu = t => N3.find(e => e.tag === t || e.galleryId === t || e.categoryId === t);
 

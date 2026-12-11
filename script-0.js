@@ -3049,6 +3049,50 @@ const Fu = [{
         directory: "ppad/captcha",
         categoryId: "CAPTCHAGame",
         features: ["moderation", "kicking"]
+    }, {
+        name: "Doominate",
+        tag: "you-ruined-it",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/you-ruined-it",
+        features: ["moderation", "kicking"],
+        categoryId: "YouRuinedItGame",
+        galleryId: "doominate"
+    }, {
+        name: "Legends of Trivia",
+        tag: "trivia-rpg",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/trivia-rpg",
+        features: ["kicking"],
+        galleryId: "legends-of-trivia"
+    }, {
+        name: "Hear Say",
+        tag: "mic-game",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/sfx",
+        features: ["moderation", "kicking", "microphone"],
+        categoryId: "MicGameGame",
+        galleryId: "hear-say"
+    }, {
+        name: "Cookie Haus",
+        tag: "cookies",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/cookies",
+        features: ["moderation", "kicking", "gpu"],
+        categoryId: "CookiesGameGame",
+        galleryId: "cookie-haus"
+    }, {
+        name: "Suspectives",
+        tag: "dirty-detectives",
+        wrapper: "vue",
+        isPublic: !0,
+        directory: "pp11/dirty-detectives",
+        features: ["moderation", "kicking"],
+        categoryId: "DirtyDetectivesGame",
+        galleryId: "suspectives"
     }],
     Pi = t => Fu.find(e => e.tag === t || e.galleryId === t || e.categoryId === t);
 
@@ -14134,6 +14178,36 @@ const _g = "production",
                     css: ["assets/style-0.css"],
                     base: "main/pp9/fourbage",
                     version: "5.94.0"
+                },
+                "mic-game": {
+                    file: "script.js",
+                    css: ["assets/style-0.css"],
+                    base: "main/pp11/sfx",
+                    version: "5.1266.660"
+                },
+                "you-ruined-it": {
+                    file: "script.js",
+                    css: ["assets/style-0.css"],
+                    base: "main/pp11/you-ruined-it",
+                    version: "5.1266.660"
+                },
+                "cookies": {
+                    file: "script.js",
+                    css: ["assets/style-0.css"],
+                    base: "main/pp11/cookies",
+                    version: "5.1266.660"
+                },
+                "dirty-detectives": {
+                    file: "script.js",
+                    css: ["assets/style-0.css"],
+                    base: "main/pp11/dirty-detectives",
+                    version: "5.1266.660"
+                },
+                "trivia-rpg": {
+                    file: "script.js",
+                    css: ["assets/style-0.css"],
+                    base: "main/pp11/trivia-rpg",
+                    version: "5.1246.654"
                 },
                 htmf: {
                     file: "script.js",
