@@ -10856,6 +10856,7 @@ class tu {
     (this.locale = this.getPreferredDeviceLocale()), this.setDocumentLanguage();
   }
   static getPreferredDeviceLocale() {
+    return "pt-BR";
     const e = navigator.languages;
     for (let n = 0; n < e.length; n++) if (this.isSupported(e[n])) return e[n];
     return this.supported[0];
@@ -35469,11 +35470,11 @@ const gP = ns(KW),
       },
     },
   }),
-  qw = "/main/pp11/sfx/assets/DLGomgNm.png",
-  Gw = "/main/pp11/sfx/assets/B8C13_5i.png",
-  VW = "/main/pp11/sfx/assets/DaAsZ-1o.png",
-  FW = "/main/pp11/sfx/assets/C0nA0hrp.png",
-  qW = "/main/pp11/sfx/assets/_LZDgMYc.png",
+  qw = "/jackbox-lol/main/pp11/sfx/assets/DLGomgNm.png",
+  Gw = "/jackbox-lol/main/pp11/sfx/assets/B8C13_5i.png",
+  VW = "/jackbox-lol/main/pp11/sfx/assets/DaAsZ-1o.png",
+  FW = "/jackbox-lol/main/pp11/sfx/assets/C0nA0hrp.png",
+  qW = "/jackbox-lol/main/pp11/sfx/assets/_LZDgMYc.png",
   GW = { class: "jbg" },
   jW = { key: 0, class: "options" },
   WW = { key: 1, class: "feedback" },
@@ -37370,9 +37371,9 @@ const dH = {
       dismissText: String,
     },
   }),
-  mH = "/main/pp11/sfx/assets/Bwlnl62i.png",
-  gH = "/main/pp11/sfx/assets/DN8YV_ih.png",
-  EH = "/main/pp11/sfx/assets/Dv-2T4fF.png",
+  mH = "/jackbox-lol/main/pp11/sfx/assets/Bwlnl62i.png",
+  gH = "/jackbox-lol/main/pp11/sfx/assets/DN8YV_ih.png",
+  EH = "/jackbox-lol/main/pp11/sfx/assets/Dv-2T4fF.png",
   vH = { key: 0, class: "image", src: mH, alt: "Kicked" },
   yH = { key: 1, class: "image", src: gH, alt: "Thank You" },
   TH = { key: 2, class: "image", src: EH, alt: "Error" },
@@ -57475,8 +57476,8 @@ const Vse = rt(Mse, [
       },
     },
   }),
-  qse = "/main/pp11/sfx/assets/BZIcutwF.png",
-  Gse = "/main/pp11/sfx/assets/DyCDT6Kv.png",
+  qse = "/jackbox-lol/main/pp11/sfx/assets/BZIcutwF.png",
+  Gse = "/jackbox-lol/main/pp11/sfx/assets/DyCDT6Kv.png",
   jse = { class: "constrain" },
   Wse = { key: 1, class: "constrain" },
   Xse = ["alt"],
