@@ -20902,7 +20902,7 @@ var rd = {
                 confirmButtonText: "OK",
                 confirmButtonAriaLabel: "",
                 confirmButtonColor: void 0,
-                denyButtonText: "No",
+                denyButtonText: "Não",
                 denyButtonAriaLabel: "",
                 denyButtonColor: void 0,
                 cancelButtonText: "Cancelar",
@@ -21762,16 +21762,16 @@ const wR = `<div class="canvasContainer">\r
                     this.currentStream = r, this.video.srcObject = r, await this.video.play(), this.gotDevices(a)
                 } catch (r) {
                     console.error(r), Tt.show("alert", {
-                        titleText: "No se pudo acceder a la cámara",
-                        text: `Parece que no tenemos acceso a la cámara de tu dispositivo. Puedes refrescar y volver a intentarlo, o elegir la opción de ${t} en su lugar.`,
+                        titleText: "Não foi possível acessar a câmera",
+                        text: `Parece que não temos acesso à câmera do seu dispositivo. Você pode atualizar a página e tentar de novo, ou escolher a opção de ${t}.`,
                         willClose: () => {
                             this.cameraAccessDenied()
                         }
                     })
                 }
             } else Tt.show("alert", {
-                titleText: "No hay acceso a la cámara",
-                text: `Parece que el acceso a la cámara no está disponible desde este navegador. Prueba la opción de ${t} en su lugar.`,
+                titleText: "Sem acesso à câmera",
+                text: `Parece que o acesso à câmera não está disponível neste navegador. Experimente a opção de ${t}.`,
                 willClose: () => {
                     this.cameraAccessDenied()
                 }
@@ -22548,7 +22548,7 @@ const KR = `<canvas id="fullLayer" class="sketchpad fullLayer" width='480' heigh
             <div id="submit">\r
                 <button id='submitdrawing' class="button submitDrawing">Enviar</button><br/>\r
             </div>\r
-            <button id='censorOptions' class='button'>Opciones de censura</button>\r
+            <button id='censorOptions' class='button'>Opções de censura</button>\r
             <div class="footer"></div>\r
         </div>\r
         </div>\r
@@ -22582,9 +22582,9 @@ const KR = `<canvas id="fullLayer" class="sketchpad fullLayer" width='480' heigh
             disabled: !1,
             debug: !1,
             strings: {
-                drawing_empty: "¡Tienes que dibujar algo!",
+                drawing_empty: "Você precisa desenhar alguma coisa!",
                 submit: "enviar",
-                ERROR_REJECTED_OBJECT: "Eso no está permitido, ¡ingresa otra cosa!"
+                ERROR_REJECTED_OBJECT: "Isso não é permitido, digite outra coisa!"
             }
         }
     }),
@@ -22806,8 +22806,8 @@ const KR = `<canvas id="fullLayer" class="sketchpad fullLayer" width='480' heigh
             inlineSubmitText: "Enviar",
             error: "",
             strings: {
-                ERROR_NOTHING_ENTERED: "¡Tienes que ingresar algo!",
-                ERROR_REJECTED_TEXT: "¡Eso no está permitido, ingresa otra cosa! (Puedes cambiar el nivel del filtro en el menú de ajustes del juego)"
+                ERROR_NOTHING_ENTERED: "Você precisa digitar alguma coisa!",
+                ERROR_REJECTED_TEXT: "Isso não é permitido, digite outra coisa! (Você pode mudar o nível do filtro no menu de configurações do jogo)"
             }
         }
     }),
@@ -23033,7 +23033,7 @@ lt.View.extend({
     },
     showTwitchBroadcasterDialog(t) {
         let e = `<div class='icon-${this.client.roles.broadcaster.platform}'>${this.client.roles.broadcaster.name}</div>`;
-        e += "<div class='success'>Has conectado correctamente tu cuenta a la Extensión de Twitch del Kit de Público de Jackbox.</div>", this.lacksAudience ? e += "<div class='warning'>ESTE JUEGO NO TIENE FUNCIÓN DE PÚBLICO</div>" : this.client.roomInfo.audienceEnabled || (e += "<div class='warning'>ESTA SALA NO TIENE LA OPCIÓN DE PÚBLICO HABILITADA</div>"), Tt.show("custom", {
+        e += "<div class='success'>Você conectou sua conta à extensão Jackbox Audience Kit para Twitch.</div>", this.lacksAudience ? e += "<div class='warning'>ESTE JOGO NÃO TEM O RECURSO DE PLATEIA</div>" : this.client.roomInfo.audienceEnabled || (e += "<div class='warning'>A CONFIGURAÇÃO DE PLATEIA NÃO ESTÁ ATIVA NESTA SALA</div>"), Tt.show("custom", {
             html: e,
             position: "bottom",
             timer: t,
@@ -23073,7 +23073,7 @@ lt.View.extend({
     onRoomWasDestroyed() {
         fi.remove("roomCode"), fi.remove("reconnect"), Tt.show("error", {
             titleText: "Desconectado",
-            text: "¡Gracias por jugar!",
+            text: "Obrigado por jogar!",
             willClose: () => {
                 window.location.reload(!0)
             }
@@ -23082,7 +23082,7 @@ lt.View.extend({
     onDisconnected() {
         Tt.show("error", {
             titleText: "Desconectado",
-            text: "Has sido desconectado.",
+            text: "Você foi desconectado.",
             willClose: () => {
                 window.location.reload(!0)
             }
@@ -23117,7 +23117,7 @@ const GR = `<div id="controller" class="state-controller controller-content">
         <div id="characters" class="charactersContainer"></div>
     </div>
     <div id="artifactId" class="artifactContainer text">
-        <a id="artifactLink" aria-label="Visita la galería" class="artifactLink" target="_blank">
+        <a id="artifactLink" aria-label="Visitar a galeria" class="artifactLink" target="_blank">
             <button id="artifactButton" class="artifactButton"></button>
         </a>
     </div>
@@ -23151,28 +23151,28 @@ const GR = `<div id="controller" class="state-controller controller-content">
             formattedActiveContentId: null,
             isLocal: !1,
             strings: {
-                wait: "¡Siéntate y relájate!",
-                vip_waiting: "Esperando a que todos los jugadores se unan",
-                vip_canStart: "Pulsa este botón cuando todos se hayan unido",
-                vip_cancel: "Pulsa este botón para cancelar el inicio de la partida",
-                vip_postgame: "¿Qué quieres hacer ahora?",
-                vip_episodes_menu: "Menú de episodios",
-                vip_episodes_unload: "Retirar episodio",
-                vip_episodes_report: "Reportar episodio",
-                vip_episodes_warning: "Aviso: El contenido de los usuarios no tiene clasificación de edad",
-                vip_episodes_load: "Cargar un episodio por id:",
-                vip_episodes_select: "O selecciona un episodio:",
-                vip_episodes_back: "Atrás",
+                wait: "Sente e relaxe!",
+                vip_waiting: "Aguardando todos os jogadores entrarem",
+                vip_canStart: "Aperte este botão quando todos tiverem entrado",
+                vip_cancel: "Aperte este botão para cancelar o início da partida",
+                vip_postgame: "O que você quer fazer agora?",
+                vip_episodes_menu: "Menu de episódios",
+                vip_episodes_unload: "Excluir cópia local do episódio",
+                vip_episodes_report: "Denunciar episódio",
+                vip_episodes_warning: "Aviso: os conteúdos gerados pelos usuários não têm classificação indicativa",
+                vip_episodes_load: "Carregar um episódio por ID:",
+                vip_episodes_select: "Ou selecione um episódio:",
+                vip_episodes_back: "Voltar",
                 vip_episodes_submit: "ENVIAR",
-                vip_episodes_view_author: "Ver autor",
+                vip_episodes_view_author: "Visualizar autor",
                 button_start: "Estamos todos",
                 button_cancel: "Cancelar",
-                button_changename: "Cambiar el nombre",
-                button_sameplayers: "Mismos jugadores",
-                button_newplayers: "Nuevos jugadores",
-                prompt_entername: "Ingresa tu nombre",
-                prompt_choosecharacter: "Selecciona tu personaje",
-                button_censorOptions: "Opciones de censura",
+                button_changename: "Mudar o nome",
+                button_sameplayers: "Mesmos jogadores",
+                button_newplayers: "Outros jogadores",
+                prompt_entername: "Digite seu nome",
+                prompt_choosecharacter: "Escolha seu personagem",
+                button_censorOptions: "Opções de censura",
                 censor_prompt: ""
             }
         }
@@ -23397,7 +23397,7 @@ const GR = `<div id="controller" class="state-controller controller-content">
                             inputAttributes: {
                                 maxlength: 12
                             },
-                            inputValidator: o => o ? o.length > 12 ? "Límite de 12 caracteres" : null : "¡Tienes que escribir algo!"
+                            inputValidator: o => o ? o.length > 12 ? "Limite de 12 caracteres" : null : "Você precisa escrever alguma coisa!"
                         });
                         if (a.dismiss) return;
                         this.triggerMethod("client:message", {
@@ -23521,7 +23521,7 @@ const GR = `<div id="controller" class="state-controller controller-content">
 <div id="message" class="message"><h2 class="messageText"></h2></div>
 <div id="action" class="action"></div>
 <div id="artifactId" class="artifactContainer text">
-    <a id="artifactLink" aria-label="Visita la galería" class="artifactLink" target="_blank">
+    <a id="artifactLink" aria-label="Visitar a galeria" class="artifactLink" target="_blank">
         <button id="artifactButton" class="artifactButton"></button>
     </a>
 </div>
@@ -23612,7 +23612,7 @@ const GR = `<div id="controller" class="state-controller controller-content">
             LANGUAGE: "Idioma",
             LOGIN: "Iniciar sesi\xF3n",
             STRING_ERROR_SERVER_ROOM_DISCONNECTED: "Desconectado",
-            STRING_ERROR_SERVER_ROOM_DESTROYED: "¡Gracias por jugar!"
+            STRING_ERROR_SERVER_ROOM_DESTROYED: "Obrigado por jogar!"
         },
         fr: {
             LANGUAGE_NAME: "Français",
@@ -23732,10 +23732,10 @@ const GR = `<div id="controller" class="state-controller controller-content">
             announcePrompt: !1,
             countGroupName: null,
             strings: {
-                your_choice: "Gracias. Tu elección: ",
-                censor_prompt: "¿Censurar esto?",
-                censor_confirm: "¡Sí, censurarlo!",
-                censor_cancel: "¡No!"
+                your_choice: "Obrigado. Sua escolha: ",
+                censor_prompt: "Censurar isto?",
+                censor_confirm: "Sim, censurar!",
+                censor_cancel: "Não!"
             }
         }
     }),
@@ -23874,7 +23874,7 @@ const GR = `<div id="controller" class="state-controller controller-content">
             })), !1
         },
         displayAudienceChoice(t) {
-            let e = "Gracias.";
+            let e = "Obrigado.";
             const i = t.map(a => {
                 const o = this.choicesList.children.find(g => g.model.get("index") === a);
                 return o ? o.model.get("html") || o.model.get("text") : ""
@@ -25344,10 +25344,10 @@ const Cw = `<div id="controller" class="state-controller controller-content">\r
             doneText: {},
             announcePrompt: !1,
             strings: {
-                your_choice: "Gracias. Tu elección: ",
-                censor_prompt: "¿Censurar esto?",
-                censor_confirm: "¡Sí, censurarlo!",
-                censor_cancel: "¡No!"
+                your_choice: "Obrigado. Sua escolha: ",
+                censor_prompt: "Censurar isto?",
+                censor_confirm: "Sim, censurar!",
+                censor_cancel: "Não!"
             }
         }
     }),
@@ -25382,7 +25382,7 @@ const Cw = `<div id="controller" class="state-controller controller-content">\r
         className: "SorterView",
         template: $e.template(`
         <div id="rankedChoicesRegion"></div>
-        <div class="instructions">Elige dónde se posiciona este artículo:</div>
+        <div class="instructions">Escolha onde posicionar este item:</div>
         <div id="unrankedChoicesRegion"></div>
         <div id="lockInRegion"></div>
     `),
@@ -25428,7 +25428,7 @@ const Cw = `<div id="controller" class="state-controller controller-content">\r
                 block: !1,
                 model: new We.Model({
                     action: "lock",
-                    html: "Bloquear"
+                    html: "Travar"
                 })
             }), this.listenTo(this.model, "change:choices", this.update, this)
         },
@@ -25586,29 +25586,29 @@ const Cw = `<div id="controller" class="state-controller controller-content">\r
             text: "",
             validActions: [],
             strings: {
-                tos_warning: "Al compartir contenido, aceptas nuestros Términos de servicio",
-                tos_warning_agree: "aceptar y compartir",
-                tos_warning_back: "volver al menú",
-                create_new_episode: "crear un nuevo episodio",
-                create_new_name_prompt: "primero lo primero, ingresa un nombre para el episodio que contendrá todos tus enunciados y pulsa crear.",
-                create_new_button: "crear",
-                button_back_to_episodes: "volver a los episodios",
-                button_back_to_menu: "volver al menú",
-                previous_episodes: "episodios anteriores:",
-                toggle_prompts_prompt: "toca para mostrar/ocultar los enunciados",
-                button_close: "cerrar",
-                button_done: "listo",
-                button_add: "añadir enunciado",
-                input_placeholder: "ingresa un enunciado",
+                tos_warning: "Ao compartilhar conteúdo, você concorda com nossos Termos de Serviço",
+                tos_warning_agree: "concordar e compartilhar",
+                tos_warning_back: "voltar ao menu",
+                create_new_episode: "criar novo episódio",
+                create_new_name_prompt: "para começar, insira o nome do episódio que conterá todos os seus enunciados e aperte “Criar”.",
+                create_new_button: "criar",
+                button_back_to_episodes: "voltar aos episódios",
+                button_back_to_menu: "voltar ao menu",
+                previous_episodes: "episódios anteriores:",
+                toggle_prompts_prompt: "toque para exibir/ocultar enunciados",
+                button_close: "fechar",
+                button_done: "pronto",
+                button_add: "adicionar enunciado",
+                input_placeholder: "insira um enunciado",
                 label_hidden: "oculto",
                 button_edit: "editar",
-                button_save: "guardar",
+                button_save: "salvar",
                 button_publish: "publicar",
-                button_play: "jugar",
-                button_delete: "borrar",
-                delete_warning: "¿Seguro que quieres eliminar este episodio?",
-                delete_warning_confirm: "Sí",
-                delete_warning_cancel: "No"
+                button_play: "jogar",
+                button_delete: "excluir",
+                delete_warning: "Deseja mesmo excluir este episódio?",
+                delete_warning_confirm: "Sim",
+                delete_warning_cancel: "Não"
             }
         }
     }),
@@ -26686,8 +26686,8 @@ const Cw = `<div id="controller" class="state-controller controller-content">\r
             </div>`;
             e += `
             <div class='success'>
-Has conectado correctamente tu cuenta a la Extensión de Twitch del Kit de Público de Jackbox.
-            </div>`, this.lacksAudience ? e += "<div class='warning'>ESTE JUEGO NO TIENE FUNCIÓN DE PÚBLICO</div>" : this.client.roomInfo.audienceEnabled || (e += "<div class='warning'>ESTA SALA NO TIENE LA OPCIÓN DE PÚBLICO HABILITADA</div>"), Tt.show("custom", {
+Você conectou sua conta à extensão Jackbox Audience Kit para Twitch.
+            </div>`, this.lacksAudience ? e += "<div class='warning'>ESTE JOGO NÃO TEM O RECURSO DE PLATEIA</div>" : this.client.roomInfo.audienceEnabled || (e += "<div class='warning'>A CONFIGURAÇÃO DE PLATEIA NÃO ESTÁ ATIVA NESTA SALA</div>"), Tt.show("custom", {
                 html: e,
                 position: "bottom",
                 timer: t,
@@ -27340,7 +27340,7 @@ const Mw = lt.View.extend({
     </div>
     <div id="playericon" class="playerIcon"></div>
     <div id="playername" class="playerName controller-text glitchable glitch-header"></div>
-    <div class="captain-indicator off glitchable glitch-text">CAPITÁN</div>
+    <div class="captain-indicator off glitchable glitch-text">CAPITÃO</div>
 </div>
 `,
     Xw = Xl.extend({
@@ -27367,11 +27367,11 @@ const Mw = lt.View.extend({
 </div>
 
 <div class="the-button">
-    <button class="the-button-circle circle glitchable glitch-button">EL<br />BOTÓN</button>
+    <button class="the-button-circle circle glitchable glitch-button">O<br />BOTÃO</button>
 </div>
 
 <div class="hurry-button">
-    <button class="hurry-button-circle circle glitchable glitch-hurry">¡RÁPIDO!</button>
+    <button class="hurry-button-circle circle glitchable glitch-hurry">RÁPIDO!</button>
 </div>`,
     jw = lt.View.extend({
         tagName: "div",
@@ -27445,15 +27445,15 @@ const Mw = lt.View.extend({
             })
         },
         startInterval() {
-            this.intervalCount = 0, this.model.set("message", "MANTÉN PARA ACUSAR"), this.model.set("shake", "none"), this.interval = setInterval(this.onInterval.bind(this), 1e3)
+            this.intervalCount = 0, this.model.set("message", "SEGURE PARA ACUSAR"), this.model.set("shake", "none"), this.interval = setInterval(this.onInterval.bind(this), 1e3)
         },
         onInterval() {
             if (this.intervalCount += 1, this.intervalCount === 1) {
-                this.model.set("message", "¿ESTÁS SEGURO?"), this.model.set("shake", "light");
+                this.model.set("message", "TEM CERTEZA?"), this.model.set("shake", "light");
                 return
             }
             if (this.intervalCount === 2) {
-                this.model.set("message", "¡ESTO ES SERIO!"), this.model.set("shake", "heavy");
+                this.model.set("message", "É SÉRIO!"), this.model.set("shake", "heavy");
                 return
             }
             this.triggerMethod("client:message", {
@@ -27518,7 +27518,7 @@ const Mw = lt.View.extend({
             ".count": {
                 observe: "numTimesTested",
                 onGet(t) {
-                    return t === 1 ? "Probado/a 1 vez" : `Probado/a ${t} veces`
+                    return t === 1 ? "Testado 1 vez" : `Testado ${t} vezes`
                 },
                 classes: {
                     hidden: {
@@ -27546,10 +27546,10 @@ const Mw = lt.View.extend({
             Fa.prototype.onRender.apply(this), this.model.get("choiceId") === "ConfirmedIdentity" && this.model.get("chosen") === null && this.createConfirmDelay()
         },
         createConfirmDelay() {
-            this.model.get("choices")[0].html = "CONFIRMAR EN 5", this.model.get("choices")[0].disabled = !0;
+            this.model.get("choices")[0].html = "CONFIRMAR EM 5", this.model.get("choices")[0].disabled = !0;
             let t = 4,
                 e = window.setInterval(() => {
-                    t ? this.model.get("choices")[0].html = `CONFIRMAR EN ${t}` : (this.model.get("choices")[0].html = "CONFIRMAR", this.model.get("choices")[0].disabled = !1, window.clearInterval(e), e = void 0), t -= 1, this.update()
+                    t ? this.model.get("choices")[0].html = `CONFIRMAR EM ${t}` : (this.model.get("choices")[0].html = "CONFIRMAR", this.model.get("choices")[0].disabled = !1, window.clearInterval(e), e = void 0), t -= 1, this.update()
                 }, 1e3)
         }
     }),
@@ -27853,12 +27853,12 @@ const Mw = lt.View.extend({
                 <polygon class="inner-3" points="34.4,57.8 20.5,57.8 13.5,69.8 20.5,81.9 34.4,81.9 41.3,69.8"/>
                 <polygon class="outer-3" points="39.1,49.6 15.8,49.6 4.1,69.8 15.8,90 39.1,90 50.7,69.8"/>
             </svg>
-            <p class="title in">Informe del bioescaneo</p>
-            <p class="prompt in">Depende de ti decidir qué hacer con esta información.</p>
+            <p class="title in">Relatório do bioscan</p>
+            <p class="prompt in">Cabe a você decidir o que fazer com essa informação.</p>
             <p class="result in">
-                <span class="username"></span> es <span class="role"></span>
+                <span class="username"></span> é <span class="role"></span>
             </p>
-            <p class="help in">AVISO: Los aliens quizás deberían mentir.</p>
+            <p class="help in">AVISO: Os aliens talvez devessem mentir.</p>
         </div>
     </div>
 </div>`,
@@ -28166,7 +28166,7 @@ const Mw = lt.View.extend({
         idAttribute: "username",
         responsesText() {
             const t = this.get("responses");
-            return t ? t.length === 1 ? "Probado/a 1 vez" : `Probado/a ${t.length} veces` : ""
+            return t ? t.length === 1 ? "Testado 1 vez" : `Probado/a ${t.length} veces` : ""
         },
         captainTimeText() {
             const t = this.get("durationAsCaptain");
@@ -28183,7 +28183,7 @@ const Mw = lt.View.extend({
             return t ? t.username : null
         },
         hackMessage() {
-            return this.isHacked() ? this.hackedBy() === this.get("playerName") ? "Hackeado/a por TI" : `Hackeado/a por ${this.hackedBy()}` : null
+            return this.isHacked() ? this.hackedBy() === this.get("playerName") ? "Hackeado por VOCÊ" : `Hackeado por ${this.hackedBy()}` : null
         },
         hackState() {
             return this.get("canTrap") === void 0 || this.get("canTrap") === null ? "decoy" : this.isHacked() && this.hackedBy() ? this.hackedBy() === this.get("playerName") ? "unhack" : "hacked" : this.get("canTrap") ? "hack" : "disabled"
@@ -28299,7 +28299,7 @@ const Mw = lt.View.extend({
             this.triggerMethod("button:censor", this.model)
         }
     }),
-    y1 = '<p class="empty glitchable glitch-text glitch-element">NO HAY RESPUESTAS PARA INVESTIGAR</p>',
+    y1 = '<p class="empty glitchable glitch-text glitch-element">NÃO HÁ RESPOSTAS PARA INVESTIGAR</p>',
     _1 = lt.View.extend({
         className: "response active",
         template: $e.template(y1)
@@ -28381,7 +28381,7 @@ const Mw = lt.View.extend({
             ".count": {
                 observe: "responses",
                 onGet(t) {
-                    return t ? `${this.model.responsesText()} | ${this.model.captainTimeText()} Tiempo de capitán` : ""
+                    return t ? `${this.model.responsesText()} | ${this.model.captainTimeText()} Tempo de capitão` : ""
                 }
             },
             ".hack-button": {
